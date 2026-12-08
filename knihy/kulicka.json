@@ -1,0 +1,633 @@
+{
+  "id": "kulicka",
+  "nazev": "Kulička",
+  "autor": "Guy de Maupassant",
+  "rok_vydani": 1880,
+  "zeme": "Francie",
+  "obdobi": "Francouzský realismus a naturalismus 2. poloviny 19. století",
+  "zakladni": {
+    "literarni_druh": "Epika",
+    "literarni_zanr": "Novela (delší povídka)",
+    "literarni_forma": "Próza; jeden souvislý text bez kapitol, děj plyne chronologicky",
+    "smer": "Realismus s prvky naturalismu"
+  },
+  "analyza": {
+    "tema": "Pokrytectví „slušné“ společnosti. Skupina bohatých a vážených lidí nejdřív prostitutkou Kuličkou pohrdá, pak jí sní jídlo, donutí ji obětovat se za ně Prusovi – a nakonec se jí znovu štítí. Jediná, kdo se zachová čestně, je ta, kterou ostatní považují za nejnižší.",
+    "motivy": [
+      "pokrytectví a dvojí morálka měšťanů a šlechty",
+      "prusko-francouzská válka a okupace",
+      "jídlo a hlad (Kuliččin košík)",
+      "vlastenectví – skutečné i předstírané",
+      "oběť jednotlivce pro pohodlí ostatních",
+      "manipulace a nátlak skupiny",
+      "náboženství zneužité k ospravedlnění",
+      "opovržení a ponížení",
+      "Marseillaisa jako výsměch"
+    ],
+    "casoprostor": {
+      "misto": "Okupovaný Rouen v Normandii, cesta dostavníkem zasněženou krajinou směrem k Le Havru a hostinec v městečku Tôtes.",
+      "cas": "Zima 1870–1871, prusko-francouzská válka po porážce Francie. Děj trvá jen několik dní."
+    },
+    "kompozice": {
+      "popis": "Chronologická a uzavřená, takřka „rámcová“: dvě cesty dostavníkem zrcadlí jedna druhou. Na první cestě má jídlo jen Kulička a dělí se s ostatními, na druhé mají jídlo jen ostatní a jí nedají nic. Mezi nimi je zastávka v Tôtes, kde se odehraje hlavní konflikt. Úvod o okupaci Rouenu dává příběhu historické pozadí.",
+      "struktura": [
+        {
+          "faze": "Expozice",
+          "kde": "Rouen",
+          "co": "Pruská armáda obsadí Rouen. Deset cestujících dostane povolení a vyrazí dostavníkem k Le Havru."
+        },
+        {
+          "faze": "Kolize",
+          "kde": "Cesta a příjezd do Tôtes",
+          "co": "Hladoví cestující přijmou Kuliččino jídlo. V Tôtes si pruský důstojník Kuličku zavolá a pak nechce nikoho pustit dál."
+        },
+        {
+          "faze": "Krize",
+          "kde": "Hostinec v Tôtes",
+          "co": "Kulička odmítá vyspat se s Prusem. Spolucestující se od soucitu postupně obrátí k nátlaku."
+        },
+        {
+          "faze": "Peripetie",
+          "kde": "Hostinec v Tôtes",
+          "co": "Po rozhovorech o obětavých ženách, slovech jeptišky a přemlouvání hraběte se Kulička podvolí."
+        },
+        {
+          "faze": "Rozuzlení",
+          "kde": "Cesta dál",
+          "co": "Cestující smějí odjet. Kuličkou opovrhují, jedí před ní a nedají jí nic. Ona pláče, Cornudet si píská Marseillaisu."
+        }
+      ]
+    },
+    "vypravec": "Er-forma. Vypravěč stojí mimo děj, je vševědoucí a zdánlivě nestranný – nehodnotí přímo, ale ironie vychází z toho, jak postavy popisuje a co nechá říct je samotné.",
+    "typy_promluv": [
+      "pásmo vypravěče – převažuje, popisuje a vypráví",
+      "přímá řeč – dialogy v dostavníku a v hostinci",
+      "nepřímá řeč – zprostředkované rozhovory, např. vzkazy důstojníka",
+      "polopřímá řeč – Kuliččiny pocity a myšlenky",
+      "popis – krajina, sníh, postavy a jejich vzhled",
+      "charakteristika – ironické představení každého cestujícího"
+    ],
+    "jazyk": {
+      "popis": "Spisovný, věcný a úsporný jazyk. Maupassant píše přesně a stručně, bez zbytečných slov. Postavy charakterizuje tím, co dělají a říkají, ne komentářem. Hodně pracuje s ironií a s kontrastem – co postavy o sobě tvrdí a jak se ve skutečnosti chovají.",
+      "prostredky": [
+        {
+          "nazev": "Ironie",
+          "priklad": "„Ctihodní“ cestující mluví o cti a vlastenectví, zatímco sami jen hlídají své peníze a pohodlí."
+        },
+        {
+          "nazev": "Kontrast",
+          "priklad": "Kulička (prostitutka) se chová čestněji než šlechtici a měšťané; první cesta (dělí se o jídlo) proti druhé (nikdo jí nic nedá)."
+        },
+        {
+          "nazev": "Přezdívka",
+          "priklad": "„Kulička“ – podle jejího kulatého, plného těla. Ve francouzštině Boule de suif, doslova „koule z loje“."
+        },
+        {
+          "nazev": "Přirovnání",
+          "priklad": "Kuliččin vzhled je popisován přirovnáními k jídlu – kyprá, růžová, s prsty jako buřtíky."
+        },
+        {
+          "nazev": "Symbol",
+          "priklad": "Marseillaisa, kterou si Cornudet na konci píská – francouzská hymna o svobodě zní jako výsměch zbabělosti spolucestujících."
+        },
+        {
+          "nazev": "Eufemismus a narážky",
+          "priklad": "Nikdo neřekne přímo, co důstojník chce. Dámy o tom mluví v jemných náznacích – a přitom se tím baví."
+        },
+        {
+          "nazev": "Gradace",
+          "priklad": "Nátlak na Kuličku postupně sílí: soucit → nuda a mrzutost → výčitky → promyšlený plán."
+        },
+        {
+          "nazev": "Satira a karikatura",
+          "priklad": "Loiseau jako vtipálek a šejdíř s vínem, Carré-Lamadon jako vážený továrník, hrabě jako uhlazený aristokrat."
+        },
+        {
+          "nazev": "Naturalistický popis",
+          "priklad": "Detailní popis jídla, hladu, těl a chování lidí, kteří myslí hlavně na žaludek."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Kulička (Élisabeth Roussetová)",
+      "role": "hlavni",
+      "popis": "Mladá prostitutka z Rouenu, malá, kyprá a svěží, proto ta přezdívka. Uprchla z města, protože napadla pruského vojáka, který k ní přišel do domu.",
+      "povaha": "Dobrosrdečná, štědrá, upřímná a hrdá. Opravdová vlastenka a bonapartistka. Je naivní – věří, že když bude k ostatním hodná, budou hodní i oni k ní.",
+      "vyvoj": "Zpočátku odstrčená, díky jídlu na chvíli přijatá. Nejdřív Prusa hrdě odmítá, pod tlakem se obětuje. Nakonec je ponížená, opovrhovaná a v slzách."
+    },
+    {
+      "jmeno": "Cornudet",
+      "role": "vedlejsi",
+      "popis": "„Demokrat“ s velkým zrzavým plnovousem, postrach slušných lidí. Prohýřil dědictví po otci a čeká na republiku. V Rouenu chystal obranu města, pak odjel.",
+      "povaha": "Hlasitý republikán, ale hlavně v řečech. Pije pivo, vede vlastenecké proslovy. Sám Kuličku chtěl a ona ho odmítla.",
+      "vyvoj": "Jediný odsoudí, co ostatní udělali, a na konci jim na protest píská Marseillaisu. Kuličce ale nijak nepomůže – zůstane u gest."
+    },
+    {
+      "jmeno": "Pan Loiseau",
+      "role": "vedlejsi",
+      "popis": "Velkoobchodník s vínem. Obchod koupil po zkrachovalém majiteli a zbohatl na prodeji špatného vína venkovským hostinským.",
+      "povaha": "Šejdíř, vtipálek a mazaný obchodník. Hrubý, rád si dělá legraci, ale jde mu jen o vlastní prospěch.",
+      "vyvoj": "Jako první přijme od Kuličky jídlo, jako první navrhne, aby ji Prusovi prostě vydali, a nakonec slaví šampaňským."
+    },
+    {
+      "jmeno": "Paní Loiseauová",
+      "role": "vedlejsi",
+      "popis": "Manželka Loiseaua, vysoká, silná a rázná. Vede účetnictví obchodu.",
+      "povaha": "Praktická, hrubá a lakomá. Kuličkou pohrdá nejhlasitěji.",
+      "vyvoj": "Proti Kuličce mluví nejostřeji – říká, že je to přece její řemeslo."
+    },
+    {
+      "jmeno": "Pan Carré-Lamadon",
+      "role": "vedlejsi",
+      "popis": "Bohatý továrník, majitel přádelen, nositel Řádu čestné legie a člen krajské rady.",
+      "povaha": "Vážený, opatrný, politicky obratný. Zastupuje bohaté měšťanstvo, které se přizpůsobí každé vládě.",
+      "vyvoj": "Stejně jako ostatní se od soucitu s Kuličkou rychle obrátí k nátlaku."
+    },
+    {
+      "jmeno": "Paní Carré-Lamadonová",
+      "role": "vedlejsi",
+      "popis": "Mnohem mladší a hezká manželka továrníka, „útěcha“ důstojníků z rouenské posádky.",
+      "povaha": "Půvabná, povrchní, sama nijak počestná – přesto se na Kuličku dívá svrchu.",
+      "vyvoj": "Pokrytectví: Kuličku odsuzuje, a přitom ji pruský důstojník sám přitahuje."
+    },
+    {
+      "jmeno": "Hrabě Hubert de Bréville",
+      "role": "vedlejsi",
+      "popis": "Starý normandský šlechtic, statkář. Představitel aristokracie.",
+      "povaha": "Uhlazený, zdvořilý, diplomatický. Umí s lidmi mluvit, ale hájí jen zájmy své třídy.",
+      "vyvoj": "Rozhodující přemlouvání vede on – při procházce mluví s Kuličkou otcovsky a laskavě, aby ji přiměl podvolit se."
+    },
+    {
+      "jmeno": "Hraběnka de Bréville",
+      "role": "vedlejsi",
+      "popis": "Hraběcí manželka, dáma z vyšší společnosti.",
+      "povaha": "Povýšená a chladná, zdvořilá jen navenek.",
+      "vyvoj": "U oběda nenápadně vyzpovídá starou jeptišku tak, aby její slova posloužila nátlaku na Kuličku."
+    },
+    {
+      "jmeno": "Starší jeptiška",
+      "role": "vedlejsi",
+      "popis": "Řeholnice s obličejem zjizveným od neštovic. Jede do Le Havru ošetřovat nemocné vojáky.",
+      "povaha": "Zbožná, rozhodná, oddaná své službě.",
+      "vyvoj": "Řekne, že Bůh odpustí čin, který je konán s dobrým úmyslem. Ostatní toho využijí jako ospravedlnění."
+    },
+    {
+      "jmeno": "Mladší jeptiška",
+      "role": "vedlejsi",
+      "popis": "Druhá řeholnice, mladá, bledá a slabá.",
+      "povaha": "Tichá, nenápadná, skoro nemluví.",
+      "vyvoj": "Spolu se starší jeptiškou celou dobu jen přihlíží a modlí se."
+    },
+    {
+      "jmeno": "Pruský důstojník",
+      "role": "vedlejsi",
+      "popis": "Mladý, štíhlý, světlovlasý důstojník v přiléhavé uniformě, který velí v Tôtes.",
+      "povaha": "Arogantní, panovačný a samolibý. Svou moc si užívá.",
+      "vyvoj": "Zadrží celý dostavník, dokud Kulička nesvolí. Pak cestující bez řečí pustí."
+    },
+    {
+      "jmeno": "Follenvie",
+      "role": "vedlejsi",
+      "popis": "Tlustý, sípavý majitel hostince v Tôtes.",
+      "povaha": "Ustrašený, poslušný – dělá prostředníka mezi důstojníkem a cestujícími.",
+      "vyvoj": "Každý večer tlumočí otázku důstojníka, zda si to Kulička rozmyslela."
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Spolucestující",
+      "k": "Kulička",
+      "vztah": "pohrdají jí, pak jí jedí jídlo, pak ji donutí k oběti a znovu jí pohrdají"
+    },
+    {
+      "od": "Kulička",
+      "k": "Pruský důstojník",
+      "vztah": "z vlastenectví ho odmítá, nakonec se mu pod nátlakem podvolí"
+    },
+    {
+      "od": "Cornudet",
+      "k": "Kulička",
+      "vztah": "chtěl ji, byl odmítnut; jediný se jí nakonec slovy zastane"
+    },
+    {
+      "od": "Loiseau",
+      "k": "Kulička",
+      "vztah": "první od ní vezme jídlo, první navrhne ji vydat"
+    },
+    {
+      "od": "Hrabě",
+      "k": "Kulička",
+      "vztah": "„otcovsky“ ji přemluví, aby se obětovala"
+    },
+    {
+      "od": "Starší jeptiška",
+      "k": "Kulička",
+      "vztah": "nevědomky dá ostatním náboženské ospravedlnění nátlaku"
+    }
+  ],
+  "dej_uvod": {
+    "text": "Je zima 1870 a Francie právě prohrála válku s Pruskem. Pruská armáda obsadila Normandii i město Rouen. Skupina bohatých a vážených obyvatel Rouenu chce odjet do Le Havru, který ještě drží Francouzi, aby zachránila své obchody. Jede s nimi i Kulička – prostitutka, kterou ostatní hned od začátku přehlížejí. Celý příběh je vlastně jedna cesta dostavníkem se zdržením v hostinci po cestě.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Rouen v Normandii → cesta dostavníkem → hostinec v Tôtes → dál k Le Havru"
+      },
+      {
+        "k": "Kdy",
+        "v": "Zima 1870, prusko-francouzská válka, Francie je poražená a obsazená"
+      },
+      {
+        "k": "Kdo jede",
+        "v": "10 cestujících: 3 bohaté manželské páry, 2 jeptišky, republikán Cornudet a Kulička"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "Prusové obsadili Rouen; cestující dostanou od pruského generála povolení k odjezdu"
+      },
+      {
+        "k": "O co jde",
+        "v": "Jak se „slušní“ lidé zachovají k prostitutce, když od ní něco potřebují – a když už ne"
+      }
+    ]
+  },
+  "dej_deleni": "Novela nemá kapitoly – rozdělení na části je jen pro přehlednost a v knize není.",
+  "dej": [
+    {
+      "cast": "Rouen pod okupací a odjezd",
+      "souhrn": "Francie prohrála, Prusové obsadí Rouen a skupina cestujících dostane povolení odjet do Le Havru.",
+      "shrnuti": [
+        "Městem Rouenem několik dní ustupují zbytky poražené francouzské armády – unavení, neukáznění vojáci a domobrana bez velení.",
+        "Po jejich odchodu zavládne ve městě tíživé ticho. Obchodníci se bojí o majetek a čekají, co přijde.",
+        "Do města vpochodují pruské oddíly. Vojáci jsou ubytováni v domech a obyvatelé je musí živit.",
+        "Na veřejnosti se Rouenští tváří odměřeně, doma se ale s okupanty často dobře snášejí. Pod povrchem přesto doutná nenávist – v řece se občas najde mrtvý Němec.",
+        "Několik bohatých obchodníků chce odjet do Le Havru, který ještě drží francouzská armáda, aby zachránili své obchody.",
+        "Přes známé mezi pruskými důstojníky získají od generála povolení k odjezdu.",
+        "Brzy ráno, ještě za tmy, se na nádvoří hotelu v Rouenu sejde deset cestujících. Je mráz a padá sníh.",
+        "Dostavník je velký, ale sníh cestu zpomaluje. Cestující se zabalí do kožichů a zprvu se v tmě ani pořádně nevidí."
+      ],
+      "klic": "Expozice: válka a okupace jsou pozadí, na kterém se ukáže skutečná povaha lidí. Už tady vidíme, že bohatým jde hlavně o peníze."
+    },
+    {
+      "cast": "Cesta dostavníkem a Kuliččin košík",
+      "souhrn": "Slušní cestující Kuličkou pohrdají, dokud nedostanou hlad – pak jí ochotně snědí jídlo.",
+      "shrnuti": [
+        "Za světla se cestující prohlédnou: manželé Loiseauovi (obchod s vínem), manželé Carré-Lamadonovi (továrník) a hrabě a hraběnka de Bréville.",
+        "Těchto šest bohatých a vážených lidí cítí, že k sobě patří. Dále jedou dvě jeptišky s růženci a „demokrat“ Cornudet.",
+        "Poslední cestující je Kulička, známá prostitutka. Jakmile ji dámy poznají, začnou si šeptat urážky a muži se proti ní spojí.",
+        "Sníh cestu hrozně zdržuje. V poledne nejsou otevřené žádné hostince a nikdo z bohatých si s sebou nevzal jídlo.",
+        "Hlad roste, Loiseau vtipkuje, že by za kus šunky dal celé jmění. Všichni jsou mrzutí a hladoví.",
+        "Kulička vytáhne zpod lavice velký košík: kuřata v rosolu, paštiku, ovoce, chléb a víno – jídlo na několik dní.",
+        "Ostatní se snaží nedívat, ale vůně je mučí. Kulička nabídne jídlo nejdřív Loiseauovi, který hned přijme.",
+        "Po něm se přidají jeptišky, Cornudet a nakonec i dámy a pánové – s velkou zdvořilostí, jako by jí prokazovali laskavost.",
+        "Při jídle Kulička vypráví, proč utekla: když k ní přišel pruský voják, chtěla ho uškrtit a musela se pak schovávat. Ostatní ji obdivují.",
+        "Kulička je bonapartistka a pohádá se s republikánem Cornudetem o Napoleona III. Večer dostavník dorazí do Tôtes, kde ho čeká pruský důstojník."
+      ],
+      "klic": "Klíčová scéna pro pokrytectví: když mají hlad, zapomenou na předsudky. Kulička je štědrá a vlastenecká – a ostatní jí to později nevrátí."
+    },
+    {
+      "cast": "Zadržení v Tôtes",
+      "souhrn": "Pruský důstojník chce Kuličku. Ona odmítne, a tak nesmí odjet nikdo.",
+      "shrnuti": [
+        "V Tôtes se ubytují v hostinci, který vede tlustý, sípavý hostinský Follenvie.",
+        "Pruský důstojník zkontroluje povolení. Pak si dá zavolat slečnu Élisabeth Roussetovou – Kuličku.",
+        "Kulička nejdřív jít nechce. Ostatní ji přemlouvají, aby kvůli ní neměli potíže. Vrátí se rozzlobená a jen řekne, že to nic není.",
+        "U večeře se mluví o válce. Kulička je zamlklá.",
+        "V noci se Cornudet na chodbě pokouší dostat ke Kuličce do pokoje. Ona ho odmítne – dokud je v domě Prus, nechce.",
+        "Loiseau to celé sleduje klíčovou dírkou a s chutí to vypráví manželce.",
+        "Ráno dostavník není zapřažený a kočí nikde. Ukáže se, že důstojník zakázal odjezd.",
+        "Muži jdou za důstojníkem. Ten je přijme s nohama na stole a s dýmkou, nic nevysvětlí a jen řekne, že nesmějí odjet.",
+        "Hostinský Follenvie jim pak tlumočí vzkaz: důstojník se ptá, zda si to slečna Roussetová rozmyslela.",
+        "Kulička vybuchne vzteky a Prusa sprostě zahrne nadávkami – nikdy. Všichni ostatní ji zatím podporují a jsou pobouření."
+      ],
+      "klic": "Kolize: Kulička jedná čestně a vlastenecky. Zatím jsou na její straně všichni – o to výraznější bude jejich obrat."
+    },
+    {
+      "cast": "Nátlak spolucestujících",
+      "souhrn": "Zdržení se táhne a slušní lidé se z obránců Kuličky stanou jejími vyděrači.",
+      "shrnuti": [
+        "Uplyne několik dní. Cestující se nudí, hrají karty a každý večer se Follenvie ptá na totéž. Kulička pokaždé odmítne.",
+        "Soucit se mění v mrzutost. Začnou si říkat, proč dělá takové fóry, když je to přece její řemeslo.",
+        "Paní Loiseauová je nejhrubší, Loiseau navrhne, aby Kuličku prostě svázali a Prusovi vydali.",
+        "Ostatní se k tomu nepřipojí otevřeně, ale tajně se dohodnou, že ji přemluví. Dámy probírají tu choulostivou věc jemnými náznaky – a přitom se skvěle baví.",
+        "Kulička jde do vesnického kostela na křtiny. Mezitím ostatní promyslí plán.",
+        "U oběda se schválně mluví o slavných ženách, které obětovaly své tělo pro vlast nebo pro dobro ostatních (Judita, Lukrécie a další).",
+        "Hraběnka se zeptá staré jeptišky na její názor. Ta odpoví, že Bůh odpustí čin, který je spáchán s čistým úmyslem.",
+        "Jeptiška také vypráví, že jedou ošetřovat vojáky nemocné neštovicemi – a že každý den zdržení může stát životy.",
+        "Odpoledne vezme hrabě Kuličku na procházku a laskavým, otcovským tónem ji přemlouvá, že by jim všem prokázala velkou službu.",
+        "Večer Kulička nepřijde k večeři. Hostinský oznámí, že je indisponovaná – tedy se podvolila."
+      ],
+      "klic": "Krize a peripetie: skupina používá manipulaci, historii i náboženství, aby si ulevila. Nikdo z nich neobětuje nic – obětuje se jen Kulička."
+    },
+    {
+      "cast": "Oslava a cesta dál",
+      "souhrn": "Cestující slaví, odjíždějí – a Kuličkou, která je zachránila, pohrdají ještě víc než předtím.",
+      "shrnuti": [
+        "Při večeři zavládne úleva a veselí. Loiseau objedná šampaňské, padají dvojsmyslné vtipy a smějí se i dámy.",
+        "Jediný Cornudet vstane a prohlásí, že se všichni dopustili hanebnosti. Pak odejde.",
+        "Ráno je dostavník připravený. Kulička přijde poslední, zahanbená a nejistá.",
+        "Ostatní se od ní odvracejí, jako by byla nakažlivá. Nikdo ji nepozdraví, dámy dělají, že ji nevidí.",
+        "V dostavníku se mlčí, pak si spolu ostatní okázale povídají. Kulička sedí stranou.",
+        "Tentokrát si všichni koupili zásoby jídla. Kulička v rychlosti a rozrušení nestihla vzít nic.",
+        "Ostatní vybalí jídlo a jedí přímo před ní. Nikdo jí nic nenabídne – ačkoli ona se s nimi na začátku cesty rozdělila o všechno.",
+        "Kulička je ponížená a rozzlobená, snaží se zadržet slzy, ale nakonec se rozpláče.",
+        "Cornudet si začne pískat Marseillaisu. Ostatní jsou nervózní, ale on neustává.",
+        "Příběh končí ve tmě: Kulička vzlyká a do toho stále zní Marseillaisa."
+      ],
+      "klic": "Rozuzlení: zrcadlo první cesty. Nevděk a pokrytectví „slušných“ lidí jsou odhalené naplno. Marseillaisa – píseň o svobodě a odvaze – zní jako výsměch."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Guy de Maupassant (1850–1893), francouzský prozaik, mistr krátké povídky.",
+      "Narodil se v Normandii, kde se odehrává i velká část jeho povídek včetně Kuličky.",
+      "Jeho literárním učitelem byl Gustave Flaubert, přítel jeho matky; s ním pečlivě pracoval na stylu.",
+      "Bojoval v prusko-francouzské válce, později byl úředníkem na ministerstvu. Napsal asi 300 povídek a šest románů.",
+      "Trpěl syfilidou a duševní nemocí, po pokusu o sebevraždu zemřel v ústavu v Paříži. Kulička mu přinesla slávu přes noc."
+    ],
+    "dalsi_dila": [
+      "Miláček (román)",
+      "Život (román)",
+      "Silný jako smrt (román)",
+      "Horla (povídka)",
+      "Náhrdelník (povídka)"
+    ],
+    "doba": [
+      "Prusko-francouzská válka 1870–1871: Francie je poražena u Sedanu, císař Napoleon III. zajat.",
+      "Pruská vojska obsadí sever Francie včetně Normandie a obléhají Paříž.",
+      "Konec druhého císařství, vznik Třetí republiky; v roce 1871 Pařížská komuna.",
+      "Novela vyšla ve sborníku Médanské večery (1880), kde přispěli Émile Zola a jeho okruh – všichni psali o této válce."
+    ],
+    "smer": "Realismus a naturalismus – zobrazuje skutečnost pravdivě, bez přikrášlování, včetně nepěkných stránek člověka. Naturalismus zdůrazňuje vliv prostředí, pudů a tělesných potřeb (hlad).",
+    "podobna_dila": [
+      {
+        "autor": "Gustave Flaubert",
+        "dilo": "Paní Bovaryová"
+      },
+      {
+        "autor": "Émile Zola",
+        "dilo": "Zabiják"
+      },
+      {
+        "autor": "Honoré de Balzac",
+        "dilo": "Otec Goriot"
+      },
+      {
+        "autor": "F. M. Dostojevskij",
+        "dilo": "Zločin a trest"
+      },
+      {
+        "autor": "N. V. Gogol",
+        "dilo": "Revizor"
+      }
+    ]
+  },
+  "smysl_dila": "Maupassant ukazuje, že morálka neodpovídá společenskému postavení. Ti, kdo se považují za ctihodné, jsou sobečtí, zbabělí a nevděční; prostitutka, kterou odsuzují, je ve skutečnosti nejčestnější a nejobětavější z nich. Kritika míří na pokrytectví měšťanstva, šlechty i církve.",
+  "rychle_opakovani": [
+    "Epika, novela, realismus s prvky naturalismu (1880, sborník Médanské večery)",
+    "Téma: pokrytectví „slušné“ společnosti a oběť prostitutky",
+    "Doba a místo: prusko-francouzská válka, zima 1870; Rouen → Tôtes → Le Havre",
+    "Kompozice: chronologická, dvě cesty dostavníkem se zrcadlí (Kulička dává jídlo × nikdo jí nedá)",
+    "Er-forma, vševědoucí a zdánlivě nestranný vypravěč, silná ironie",
+    "Postavy: Kulička, Cornudet, Loiseauovi, Carré-Lamadonovi, hrabě a hraběnka, 2 jeptišky, pruský důstojník",
+    "Klíčový symbol: Marseillaisa na konci"
+  ],
+  "kviz": [
+    {
+      "otazka": "Jaký je literární druh a žánr Kuličky?",
+      "moznosti": [
+        "Drama, tragédie",
+        "Epika, novela",
+        "Epika, román",
+        "Lyrika, poéma"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Za jaké války se příběh odehrává?",
+      "moznosti": [
+        "Napoleonské války",
+        "Krymská válka",
+        "Prusko-francouzská válka",
+        "První světová válka"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Odkud a kam cestující jedou?",
+      "moznosti": [
+        "Z Paříže do Lyonu",
+        "Z Rouenu do Le Havru",
+        "Z Le Havru do Paříže",
+        "Z Rouenu do Paříže"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Proč jsou ostatní cestující ke Kuličce na začátku cesty najednou milí?",
+      "moznosti": [
+        "Zjistí, že je bohatá",
+        "Ochrání je před vojáky",
+        "Mají hlad a ona má košík s jídlem",
+        "Hrabě ji pozná jako příbuznou"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jak se jmenuje městečko, kde pruský důstojník zadrží dostavník?",
+      "moznosti": [
+        "Tôtes",
+        "Médan",
+        "Sedan",
+        "Croisset"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "Proč Kulička důstojníka zpočátku odmítá?",
+      "moznosti": [
+        "Je vdaná",
+        "Je vlastenka a Prusy nenávidí",
+        "Je nemocná",
+        "Zakázal jí to Cornudet"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co řekne stará jeptiška, když se jí hraběnka zeptá na názor?",
+      "moznosti": [
+        "Že je to smrtelný hřích",
+        "Že se má Kulička modlit",
+        "Že Bůh odpustí čin konaný s čistým úmyslem",
+        "Že s tím nechce nic mít"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Kdo Kuličku při procházce „otcovsky“ přemluví?",
+      "moznosti": [
+        "Loiseau",
+        "Cornudet",
+        "Hrabě de Bréville",
+        "Carré-Lamadon"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Co dělá Cornudet na konci novely?",
+      "moznosti": [
+        "Zastane se Kuličky a dá jí jídlo",
+        "Píská si Marseillaisu",
+        "Vystoupí z dostavníku",
+        "Spí"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak je novela kompozičně postavená?",
+      "moznosti": [
+        "Retrospektivně, od konce",
+        "Ve formě dopisů",
+        "Chronologicky, dvě cesty dostavníkem se zrcadlí",
+        "Rámcově, jako vyprávění u ohně"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "V jakém sborníku Kulička poprvé vyšla?",
+      "moznosti": [
+        "Médanské večery",
+        "Povídky malostranské",
+        "Pařížské obrázky",
+        "Normandské povídky"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "Kdo byl Maupassantovým literárním učitelem?",
+      "moznosti": [
+        "Victor Hugo",
+        "Émile Zola",
+        "Gustave Flaubert",
+        "Honoré de Balzac"
+      ],
+      "spravne": 2
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Kulička je přezdívka hlavní hrdinky podle její kyprosti (franc. Boule de suif – koule z loje). Ostatní ji nevidí jako člověka, jen jako tělo a „řemeslo“ – tak s ní také zacházejí. Přitom právě ona je jediná opravdu morální postava.",
+    "body": [
+      {
+        "tema": "Kdo je v novele skutečně morální?",
+        "text": "Kulička – je štědrá, vlastenecká a nakonec se obětuje. „Slušní“ lidé jsou sobečtí, zbabělí a nevděční. Morálka nesouvisí s postavením ve společnosti."
+      },
+      {
+        "tema": "Proč se Kulička podvolí?",
+        "text": "Ne kvůli sobě, ale kvůli ostatním. Je dobrosrdečná a uvěří jejich řečem o oběti a o vojácích, kteří čekají na jeptišky. Ostatní zneužijí její dobrotu."
+      },
+      {
+        "tema": "Je Cornudet kladná postava?",
+        "text": "Jen částečně. Jako jediný řekne pravdu, ale sám Kuličku chtěl, k nátlaku nejdřív mlčel a na konci jí nepomůže – zůstane u pískání. Vlastenectví v řečech, ne v činech."
+      },
+      {
+        "tema": "Jakou roli hraje náboženství?",
+        "text": "Slova jeptišky o dobrém úmyslu ostatní zneužijí, aby ospravedlnili vlastní sobectví. Maupassant tím kritizuje, jak se víra dá ohnout pro pohodlí."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Kuliččin košík s jídlem",
+      "kde": "Cesta dostavníkem z Rouenu – hladoví cestující a Kulička, která jako jediná má jídlo",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Začátek cesty. Sníh je zdržuje, hostince jsou zavřené a nikdo z bohatých nemá jídlo. Kulička, kterou předtím ponižovali, vytáhne košík a rozdělí se."
+        },
+        {
+          "q": "Jak se v této scéně chovají ostatní cestující?",
+          "a": "Nejdřív dělají, že nevidí, pak jídlo přijmou – Loiseau hned, dámy se strojenou zdvořilostí. Hlad je silnější než jejich předsudky."
+        },
+        {
+          "q": "Jaký význam má scéna pro celé dílo?",
+          "a": "Je zrcadlem závěru: tady Kulička dává, na konci jí nikdo nedá nic. Kontrast odhaluje nevděk a pokrytectví."
+        },
+        {
+          "q": "Jaké prostředky v ukázce najdeš?",
+          "a": "Naturalistický popis jídla a hladu, ironie (vážení lidé se snižují kvůli kuřeti), kontrast, přirovnání."
+        }
+      ]
+    },
+    {
+      "nazev": "Večeře se šampaňským",
+      "kde": "Hostinec v Tôtes – večer poté, co se Kulička podvolila",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Po několika dnech nátlaku se Kulička podvolí pruskému důstojníkovi. Ostatní slaví, že mohou ráno odjet."
+        },
+        {
+          "q": "Jak se chovají cestující?",
+          "a": "Jsou veselí a uvolnění, Loiseau objedná šampaňské, padají oplzlé vtipy. Kuliččina oběť je pro ně jen zábava."
+        },
+        {
+          "q": "Jakou roli tu má Cornudet?",
+          "a": "Jediný řekne, že se dopustili hanebnosti, a odejde. Je to jediný hlas svědomí – ale přichází pozdě a nic nezmění."
+        },
+        {
+          "q": "Co tím autor kritizuje?",
+          "a": "Pokrytectví a bezohlednost „slušné“ společnosti, která si ulevila na úkor druhého a ještě se tím baví."
+        }
+      ]
+    },
+    {
+      "nazev": "Závěr s Marseillaisou",
+      "kde": "Cesta dostavníkem z Tôtes – konec novely",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Druhý den po oběti Kuličky. Ostatní jí pohrdají, jedí před ní své jídlo a nedají jí nic. Ona pláče."
+        },
+        {
+          "q": "Proč Cornudet píská Marseillaisu?",
+          "a": "Aby ostatní provokoval a připomněl jim jejich zbabělost. Hymna o svobodě a odvaze zní ironicky vedle toho, co udělali."
+        },
+        {
+          "q": "Jak závěr souvisí se začátkem?",
+          "a": "Zrcadlí první cestu – tehdy se o jídlo dělila Kulička, teď jí nikdo nedá ani kousek. Kruh se uzavírá."
+        },
+        {
+          "q": "Jaký pocit závěr zanechává?",
+          "a": "Hořkost a nespravedlnost. Dobro je potrestáno, pokrytci vyjdou bez úhony. Autor nic nekomentuje, nechá mluvit situaci."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Proč je hlavní hrdinkou zrovna prostitutka?",
+      "a": "Aby kontrast vynikl co nejvíc: žena z nejnižšího postavení je nejčestnější, ti „nejvyšší“ jsou nejhorší."
+    },
+    {
+      "q": "Jak kompozice podporuje hlavní myšlenku?",
+      "a": "Dvě cesty dostavníkem se zrcadlí – na první Kulička jídlo dává, na druhé jí ho nikdo nedá. Nevděk je vidět bez komentáře."
+    },
+    {
+      "q": "Jak autor charakterizuje postavy?",
+      "a": "Nepřímo – jejich jednáním a řečí. Každý cestující zastupuje jednu společenskou vrstvu: šlechtu, velkoburžoazii, obchodníky, církev, republikány."
+    },
+    {
+      "q": "Jaký význam má válka v novele?",
+      "a": "Je zkouškou charakterů. Ukáže, že vlastenectví bohatých je jen v řečech a že jim jde hlavně o majetek a pohodlí."
+    },
+    {
+      "q": "Proč se Kulička řadí k realismu a naturalismu?",
+      "a": "Pravdivě a bez přikrášlování zobrazuje společnost, kritizuje ji a zdůrazňuje tělesné potřeby a pudy (hlad, sexualita)."
+    }
+  ]
+}

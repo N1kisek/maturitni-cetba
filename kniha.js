@@ -50,11 +50,12 @@
 
     /* ---------- ROZBOR ---------- */
     const komp = a.kompozice || {}, jaz = a.jazyk || {}, interp = k.interpretace || {};
-    const steps = has(komp.struktura_dramatu) ? `<div class="card"><ol class="steps">${komp.struktura_dramatu.map(s =>
+    const stavba = komp.struktura_dramatu || komp.struktura; // drama, or the same phases for prose
+    const steps = has(stavba) ? `<div class="card"><ol class="steps">${stavba.map(s =>
       `<li><b>${esc(s.faze)}</b><em>${esc(s.kde)}</em><p>${esc(s.co)}</p></li>`).join("")}</ol></div>` : "";
     $("rozbor").innerHTML =
       sec("Kompozice", card(komp.popis)) +
-      sec("Stavba dramatu", steps) +
+      sec(komp.struktura_dramatu ? "Stavba dramatu" : "Stavba děje", steps) +
       sec("Vypravěč", card(a.vypravec)) +
       sec("Typy promluv", list(a.typy_promluv)) +
       sec("Jazyk", card(jaz.popis)) +
@@ -69,7 +70,12 @@
         <ol>${(d.shrnuti || []).map(s => `<li>${esc(s)}</li>`).join("")}</ol>
         ${has(d.klic) ? `<p class="why"><b>Proč je to důležité</b>${esc(d.klic)}</p>` : ""}
       </details>`).join("");
-    $("dej").innerHTML = `<div class="tools"><button class="btn small" type="button" id="acts-all">Rozbalit vše</button></div>` + `<div class="sec">${acts}</div>`;
+    // orientation before the plot: where, when, who, and what's going on
+    const uvod = k.dej_uvod || {};
+    const uvodHtml = sec("Než začneš: o co jde",
+      (has(uvod.text) ? `<div class="card recap"><p>${esc(uvod.text)}</p></div>` : "") +
+      (has(uvod.udaje) ? `<div class="facts">${uvod.udaje.map(f => `<div class="fact"><span>${esc(f.k)}</span><b>${esc(f.v)}</b></div>`).join("")}</div>` : ""));
+    $("dej").innerHTML = uvodHtml + `<div class="tools">${has(k.dej_deleni) ? `<p class="note">${esc(k.dej_deleni)}</p>` : ""}<button class="btn small" type="button" id="acts-all">Rozbalit vše</button></div>` + `<div class="sec">${acts}</div>`;
     $("acts-all").onclick = () => {
       const all = [...document.querySelectorAll("#dej .act")], open = all.some(d => !d.open);
       all.forEach(d => d.open = open);

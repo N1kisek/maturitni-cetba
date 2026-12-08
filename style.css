@@ -176,3 +176,6 @@ ul.plain li::marker{color:var(--muted)}
   .book .title{font-size:26px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* how the plot is divided, next to "Rozbalit vše" */
+.tools .note{margin:0 auto 0 0;color:var(--muted);font-size:14px;align-self:center}

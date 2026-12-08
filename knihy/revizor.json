@@ -228,6 +228,32 @@
       "vztah": "přinesou mu zprávu o „revizorovi“"
     }
   ],
+  "dej_uvod": {
+    "text": "Ruské okresní město ve 30. letech 19. století, daleko od Petrohradu. Úředníci v čele s hejtmanem tu dlouhá léta kradou, berou úplatky a o nic se nestarají. Pak přijde zpráva, že z Petrohradu přijede tajný revizor, který má všechno zkontrolovat. Úředníci zpanikaří – a za revizora omylem považují mladíka Chlestakova, který v místním hostinci jen nemá na zaplacení účtu.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Zapadlé okresní město v Rusku – hejtmanův dům a městský hostinec"
+      },
+      {
+        "k": "Kdy",
+        "v": "30. léta 19. století, carské Rusko; děj trvá jen pár dní"
+      },
+      {
+        "k": "Kdo proti komu",
+        "v": "Zkorumpovaní úředníci města × domnělý revizor Chlestakov"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "Hejtman dostane dopis, že do města inkognito přijede revizor"
+      },
+      {
+        "k": "O co jde",
+        "v": "Úředníci chtějí revizora uplatit a zakrýt své hříchy – jenže si spletli osobu"
+      }
+    ]
+  },
+  "dej_deleni": "Části odpovídají pěti dějstvím hry.",
   "dej": [
     {
       "cast": "1. dějství – v hejtmanově domě",
