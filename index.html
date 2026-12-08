@@ -32,7 +32,8 @@
    id = název souboru ve složce knihy/ (bez .json) */
 const KNIHY = [
   { id: "revizor", nazev: "Revizor", autor: "N. V. Gogol", rok: 1836, tagy: ["Drama", "Komedie", "Kritický realismus"] },
-  { id: "kulicka", nazev: "Kulička", autor: "Guy de Maupassant", rok: 1880, tagy: ["Epika", "Novela", "Realismus"] }
+  { id: "kulicka", nazev: "Kulička", autor: "Guy de Maupassant", rok: 1880, tagy: ["Epika", "Novela", "Realismus"] },
+  { id: "zlocin-a-trest", nazev: "Zločin a trest", autor: "F. M. Dostojevskij", rok: 1866, tagy: ["Epika", "Psychologický román", "Realismus"] }
 ];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

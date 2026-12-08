@@ -1,0 +1,443 @@
+{
+  "id": "zlocin-a-trest",
+  "nazev": "Zločin a trest",
+  "autor": "Fjodor Michajlovič Dostojevskij",
+  "rok_vydani": 1866,
+  "zeme": "Rusko",
+  "obdobi": "Ruský realismus 2. poloviny 19. století",
+  "zakladni": {
+    "literarni_druh": "Epika",
+    "literarni_zanr": "Psychologický a filozofický román (s prvky detektivky)",
+    "literarni_forma": "Próza; 6 dílů a epilog, každý díl má několik kapitol",
+    "smer": "Realismus (psychologický realismus)"
+  },
+  "analyza": {
+    "tema": "Chudý student Raskolnikov zabije starou lichvářku, aby si dokázal, že je „výjimečný člověk“, který smí překročit morální zákon. Román ale není o vraždě, nýbrž o trestu: o vnitřních mukách, svědomí, vině a o cestě k přiznání, pokání a znovuzrození skrze lásku Soni.",
+    "motivy": [
+      "vražda a vina",
+      "svědomí a vnitřní trest",
+      "teorie obyčejných a výjimečných lidí (Napoleon)",
+      "chudoba a bída Petrohradu",
+      "oběť (Soňa, Duňa)",
+      "víra, pokání a vzkříšení (Lazar)",
+      "osamění a odcizení",
+      "nemoc, horečka a sny",
+      "láska jako vykoupení"
+    ],
+    "casoprostor": {
+      "misto": "Petrohrad – chudinské čtvrti kolem Seněho náměstí, Raskolnikovův pokojík pod střechou, krčmy, policejní stanice, byt lichvářky. V epilogu trestanecký tábor na Sibiři.",
+      "cas": "Léto 1865 (horké a dusné červencové dny), hlavní děj trvá asi dva týdny. Epilog se odehrává o rok a půl později na Sibiři."
+    },
+    "kompozice": {
+      "popis": "Chronologická, 6 dílů a epilog. Zločin se odehraje už na konci 1. dílu – zbylých pět dílů je „trest“: Raskolnikovův vnitřní boj, souboj s vyšetřovatelem Porfirijem a cesta k přiznání. Román stojí na dialozích a vnitřních monolozích; vrah je čtenáři znám od začátku, napětí je psychologické, ne detektivní. Epilog ukazuje začátek Raskolnikovovy proměny.",
+      "struktura": [
+        { "faze": "Expozice", "kde": "I. díl, kap. 1–6", "co": "Raskolnikov v bídě, setkání s Marmeladovem, dopis od matky, rozhodování o vraždě." },
+        { "faze": "Kolize", "kde": "I. díl, kap. 7", "co": "Raskolnikov zabije lichvářku Aljonu Ivanovnu a nečekaně i její sestru Lizavetu." },
+        { "faze": "Krize", "kde": "II.–IV. díl", "co": "Horečka, strach, výslechy u Porfirije, téměř přiznání Zametovovi, setkání se Soňou a Svidrigajlovem." },
+        { "faze": "Peripetie", "kde": "V. díl", "co": "Raskolnikov se přizná Soně. Ona ho přemlouvá, aby vzal trest na sebe." },
+        { "faze": "Rozuzlení", "kde": "VI. díl a epilog", "co": "Porfirij mu nabídne dobrovolné přiznání, Svidrigajlov se zastřelí, Raskolnikov se přizná na policii. Na Sibiři se díky Soně začne proměňovat." }
+      ]
+    },
+    "vypravec": "Er-forma. Vypravěč je vševědoucí, ale drží se hlavně Raskolnikova – vidíme jeho myšlenky, pocity, horečku a sny zevnitř. Často přechází do polopřímé řeči a vnitřního monologu.",
+    "typy_promluv": [
+      "vnitřní monolog – Raskolnikovovy myšlenky a pochybnosti",
+      "polopřímá řeč – splývání hlasu vypravěče a postavy",
+      "přímá řeč – dlouhé dialogy, hlavně s Porfirijem a Soňou",
+      "pásmo vypravěče – popisy Petrohradu a událostí",
+      "dopis – matčin dopis Raskolnikovovi, Lužinův dopis",
+      "zpověď – Marmeladovova zpověď v krčmě, přiznání Soně"
+    ],
+    "jazyk": {
+      "popis": "Spisovný jazyk s hovorovými prvky, rychlý, nervózní a vzrušený styl odpovídající duševnímu stavu hrdiny. Dlouhé dialogy plné myšlenkových sporů, opakování, výkřiky a nedokončené věty. Každá postava mluví po svém – román je „polyfonní“ (mnohohlasý): žádný názor nemá automaticky pravdu.",
+      "prostredky": [
+        { "nazev": "Vnitřní monolog", "priklad": "Raskolnikovovy úvahy před vraždou i po ní, kdy se sám se sebou hádá, zda je „veš“, nebo Napoleon." },
+        { "nazev": "Sny jako symboly", "priklad": "Sen o utlučeném koni (soucit a násilí), sen o smějící se lichvářce, v epilogu sen o moru, po kterém si každý myslí, že má pravdu." },
+        { "nazev": "Biblický symbol", "priklad": "Soňa čte Raskolnikovovi o vzkříšení Lazara – předznamenává jeho vlastní duchovní vzkříšení." },
+        { "nazev": "Symbol předmětu", "priklad": "Kříž, který Soňa dá Raskolnikovovi před přiznáním; sekera jako nástroj „teorie“." },
+        { "nazev": "Barevná symbolika", "priklad": "Žlutá barva – žluté tapety v Raskolnikovově pokoji i u lichvářky, „žlutá knížka“ prostitutek – barva nemoci a úpadku." },
+        { "nazev": "Mluvící jména", "priklad": "Raskolnikov (raskol = rozkol, rozpolcenost), Razumichin (razum = rozum), Lužin (luža = louže)." },
+        { "nazev": "Kontrast", "priklad": "Soňa (hřešící, ale čistá a věřící) × Raskolnikov (vzdělaný, ale pyšný a bez víry); bohatý Lužin × chudí Marmeladovovi." },
+        { "nazev": "Dvojník (paralela postav)", "priklad": "Svidrigajlov je temný dvojník Raskolnikova – i on „překračuje“ morálku, ale nenajde cestu zpět a zastřelí se." },
+        { "nazev": "Gradace napětí v dialogu", "priklad": "Rozhovory s Porfirijem: vyšetřovatel otázkami a narážkami Raskolnikova postupně zahání do kouta." }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Rodion Romanovič Raskolnikov (Roďa)",
+      "role": "hlavni",
+      "popis": "Asi třiadvacetiletý bývalý student práv, který kvůli bídě přerušil studium. Bydlí v malém pokojíku pod střechou, je zadlužený a hladový. Je chytrý a pohledný.",
+      "povaha": "Pyšný, uzavřený, rozpolcený – zároveň soucitný a štědrý (dá poslední peníze Marmeladovovým) i chladně krutý. Věří své teorii o výjimečných lidech.",
+      "vyvoj": "Po vraždě se zhroutí – horečka, strach, odcizení od všech. Přes Soňu a vlastní svědomí dojde k přiznání. Na Sibiři se zpočátku necítí vinen, nakonec ho promění láska k Soně."
+    },
+    {
+      "jmeno": "Sofja Semjonovna Marmeladovová (Soňa)",
+      "role": "hlavni",
+      "popis": "Asi osmnáctiletá dcera Marmeladova. Aby uživila rodinu, šla „na žlutou knížku“ – stala se prostitutkou.",
+      "povaha": "Tichá, plachá, pokorná a hluboce věřící. Obětuje se pro druhé bez nároku na odměnu. Má obrovskou vnitřní sílu.",
+      "vyvoj": "Jako první se dozví pravdu o vraždě. Raskolnikova neodsoudí, ale přiměje ho k přiznání a následuje ho na Sibiř, kde se stane jeho záchranou."
+    },
+    {
+      "jmeno": "Porfirij Petrovič",
+      "role": "vedlejsi",
+      "popis": "Vyšetřovatel, příbuzný Razumichina. Asi pětatřicetiletý, zavalitý, s nenápadným vzhledem.",
+      "povaha": "Mimořádně inteligentní psycholog. Hraje s Raskolnikovem hru „kočky a myši“, ironický, ale lidsky chápavý.",
+      "vyvoj": "Nemá důkazy, ale ví, kdo je vrah. Nakonec Raskolnikovovi nabídne, aby se přiznal sám – dobrovolné přiznání mu sníží trest."
+    },
+    {
+      "jmeno": "Arkadij Ivanovič Svidrigajlov",
+      "role": "vedlejsi",
+      "popis": "Bohatý statkář, padesátník, dřív zaměstnával Duňu jako vychovatelku a obtěžoval ji. Kolem něj se šíří pověsti o zločinech.",
+      "povaha": "Cynický, zhýralý, ale vtipný a nevypočitatelný. Umí být i štědrý – pomůže Marmeladovovým dětem.",
+      "vyvoj": "Snaží se získat Duňu, ta ho odmítne a vystřelí na něj. Rozdá peníze a zastřelí se – temné zrcadlo Raskolnikova, který se nezachránil."
+    },
+    {
+      "jmeno": "Dmitrij Prokofjič Razumichin",
+      "role": "vedlejsi",
+      "popis": "Raskolnikovův spolužák a přítel, také chudý student, ale živí se překlady a kondicemi.",
+      "povaha": "Veselý, pracovitý, upřímný a dobrosrdečný, trochu hlučný. Věrný přítel.",
+      "vyvoj": "Stará se o nemocného Raskolnikova i o jeho matku a sestru. Zamiluje se do Duni a v epilogu si ji vezme."
+    },
+    {
+      "jmeno": "Avdoťja Romanovna Raskolnikovová (Duňa)",
+      "role": "vedlejsi",
+      "popis": "Raskolnikovova mladší sestra, krásná a vzdělaná. Pracovala jako vychovatelka u Svidrigajlových.",
+      "povaha": "Hrdá, rozhodná, statečná a obětavá – chtěla si vzít Lužina, aby pomohla bratrovi.",
+      "vyvoj": "Rozejde se s Lužinem, ubrání se Svidrigajlovovi. Nakonec si vezme Razumichina."
+    },
+    {
+      "jmeno": "Pulcherie Alexandrovna Raskolnikovová",
+      "role": "vedlejsi",
+      "popis": "Raskolnikovova matka, chudá vdova z venkova.",
+      "povaha": "Milující, úzkostná, celý život obětuje pro syna, kterého zbožňuje.",
+      "vyvoj": "Pravdu o synovi nakonec tuší, ale nepřizná si ji. V epilogu onemocní a zemře."
+    },
+    {
+      "jmeno": "Petr Petrovič Lužin",
+      "role": "vedlejsi",
+      "popis": "Pětačtyřicetiletý úspěšný advokát, Dunin snoubenec.",
+      "povaha": "Sobecký, vypočítavý, samolibý. Chce chudou nevěstu, která mu bude celý život vděčná.",
+      "vyvoj": "Duňa ho po hádce odmítne. Ze msty se pokusí obvinit Soňu z krádeže, ale je odhalen."
+    },
+    {
+      "jmeno": "Semjon Zacharovič Marmeladov",
+      "role": "vedlejsi",
+      "popis": "Bývalý úředník, alkoholik, Sonin otec. Propíjí všechno, i peníze, které vydělá Soňa.",
+      "povaha": "Slabý, sebelítostivý, ale upřímně trpí svou vinou. Věří v Boží odpuštění.",
+      "vyvoj": "V opilosti ho přejede kočár. Umírá doma a Raskolnikov dá rodině peníze na pohřeb."
+    },
+    {
+      "jmeno": "Kateřina Ivanovna Marmeladovová",
+      "role": "vedlejsi",
+      "popis": "Marmeladovova druhá žena, Sonina macecha. Má tři malé děti z prvního manželství. Trpí souchotinami.",
+      "povaha": "Hrdá, výbušná a zoufalá. Neustále vzpomíná na lepší minulost.",
+      "vyvoj": "Po skandálu na pohřební hostině ji vyhodí z bytu, v šílenství vyrazí s dětmi zpívat na ulici a umírá."
+    },
+    {
+      "jmeno": "Aljona Ivanovna",
+      "role": "vedlejsi",
+      "popis": "Stará lichvářka (zastavárnice), u které si chudí lidé zastavují věci.",
+      "povaha": "Lakomá, zlá, krutá ke své sestře Lizavetě.",
+      "vyvoj": "Raskolnikov ji zabije sekerou. Pro něj je to „veš“, jejíž smrt by prospěla ostatním."
+    },
+    {
+      "jmeno": "Lizaveta Ivanovna",
+      "role": "vedlejsi",
+      "popis": "Mladší nevlastní sestra lichvářky, pracuje pro ni jako služka.",
+      "povaha": "Mírná, pokorná, dobrá – přítelkyně Soni, četly spolu evangelium.",
+      "vyvoj": "Vrátí se domů nečekaně během vraždy a Raskolnikov zabije i ji – nevinnou oběť, která do jeho teorie vůbec nepatří."
+    }
+  ],
+  "vztahy": [
+    { "od": "Raskolnikov", "k": "Soňa", "vztah": "jí se jako první přizná; ona ho vede k pokání a následuje na Sibiř" },
+    { "od": "Porfirij", "k": "Raskolnikov", "vztah": "vyšetřovatel × podezřelý; psychologický souboj" },
+    { "od": "Svidrigajlov", "k": "Raskolnikov", "vztah": "temný dvojník; zná jeho tajemství" },
+    { "od": "Razumichin", "k": "Raskolnikov", "vztah": "věrný přítel, který se stará o něj i o rodinu" },
+    { "od": "Duňa", "k": "Lužin", "vztah": "snoubenci; chtěla se obětovat pro bratra, pak ho odmítne" },
+    { "od": "Svidrigajlov", "k": "Duňa", "vztah": "touží po ní, ona ho odmítne a vystřelí na něj" }
+  ],
+  "dej_uvod": {
+    "text": "Petrohrad v létě 1865, chudinské čtvrti plné krčem, dusna a bídy. Rusko je pár let po zrušení nevolnictví a mezi mladými se šíří radikální myšlenky. Bývalý student Raskolnikov musel kvůli chudobě odejít ze školy, živoří v pokojíku pod střechou a dluží za nájem. Už dlouho v sobě nosí myšlenku: zabít starou lichvářku, vzít její peníze – a dokázat si, že patří k výjimečným lidem, kteří smějí překročit morálku.",
+    "udaje": [
+      { "k": "Kde", "v": "Petrohrad – okolí Seněho náměstí; v epilogu Sibiř" },
+      { "k": "Kdy", "v": "Červenec 1865; hlavní děj zhruba dva týdny, epilog o rok a půl později" },
+      { "k": "Kdo proti komu", "v": "Raskolnikov × vyšetřovatel Porfirij – a hlavně Raskolnikov × vlastní svědomí" },
+      { "k": "Výchozí situace", "v": "Raskolnikov je v bídě a promýšlí vraždu lichvářky Aljony Ivanovny" },
+      { "k": "O co jde", "v": "Co se stane s člověkem, který zabije podle své teorie – a jak se z toho dostane" }
+    ]
+  },
+  "dej_deleni": "Části odpovídají šesti dílům románu a epilogu; každý díl má několik kapitol.",
+  "dej": [
+    {
+      "cast": "I. díl – Rozhodnutí a vražda",
+      "souhrn": "Raskolnikov v bídě dozrává k rozhodnutí a na konci dílu zabije lichvářku i její sestru.",
+      "shrnuti": [
+        "Raskolnikov vyjde ze svého pokojíku, aby se vyhnul bytné, které dluží. Jde k lichvářce Aljoně Ivanovně na „zkoušku“ – zastaví otcovy stříbrné hodinky a prohlíží si byt.",
+        "V krčmě potká opilého bývalého úředníka Marmeladova. Ten mu vypráví o své nemocné ženě Kateřině Ivanovně, o dětech v bídě a o dceři Soně, která kvůli rodině šla na ulici.",
+        "Raskolnikov doprovodí Marmeladova domů, vidí zoufalou Kateřinu Ivanovnu a hladové děti. Odchází a nenápadně jim na okně nechá pár drobných.",
+        "Druhý den dostane dopis od matky: sestra Duňa byla jako vychovatelka obtěžována statkářem Svidrigajlovem a teď se zasnoubila s bohatým Lužinem, aby pomohla bratrovi.",
+        "Raskolnikov pochopí, že se Duňa obětuje pro něj stejně jako Soňa pro rodinu. Rozhodne se, že tomu sňatku zabrání.",
+        "Ve snu vidí scénu z dětství: opilý sedlák ubije k smrti starou kobylu a malý Roďa ji s pláčem objímá. Probudí se zděšený a chce se myšlenky na vraždu vzdát.",
+        "Na Seném náměstí ale náhodou zaslechne, že lichvářčina sestra Lizaveta bude druhý den v sedm večer pryč. Bere to jako znamení osudu.",
+        "Vzpomene si, jak v krčmě slyšel studenta říkat, že zabít škodlivou lichvářku a jejími penězi pomoct stovkám lidí by bylo spravedlivé – přesně jeho myšlenka.",
+        "Připraví se: do kabátu si přišije smyčku na sekeru a vyrobí falešnou zástavu. Sekeru vezme z domovníkovy komůrky.",
+        "U lichvářky ji zabije sekerou a hledá peníze. Nečekaně se vrátí Lizaveta – zabije i ji. Unikne jen náhodou, když se na schodech schová v prázdném bytě, který malíři zrovna natírají."
+      ],
+      "klic": "Expozice a kolize: vidíme bídu, která Raskolnikova tlačí, i jeho soucit (Marmeladovovi, sen o koni). Vražda Lizavety ukazuje, že „rozumný“ zločin nejde mít pod kontrolou."
+    },
+    {
+      "cast": "II. díl – Horečka a strach",
+      "souhrn": "Po vraždě se Raskolnikov zhroutí; pomáhá mu Razumichin, ale on se všem vzdaluje.",
+      "shrnuti": [
+        "Ráno ho předvolají na policii. Má hrůzu, že je odhalen, ale jde jen o dluh bytné. Když tam slyší řeči o vraždě, omdlí.",
+        "Ukradené věci a měšec ukryje pod kámen na jednom dvoře – ani se nepodívá, kolik peněz v měšci je.",
+        "Několik dní leží v horečce a deliriu. Stará se o něj přítel Razumichin, služka Nastasja a lékař Zosimov.",
+        "Dozví se, že z vraždy podezírají malíře Mikolaje, u kterého se našly náušnice z bytu lichvářky. Razumichin ho hájí.",
+        "Přijde Lužin, Dunin snoubenec. Raskolnikov ho za jeho názory na chudou nevěstu urazí a vyhodí.",
+        "Raskolnikov vyrazí ven, v hospodě potká policejního úředníka Zametova a provokuje ho: co kdybych to byl já? Málem se přizná.",
+        "Vrátí se na místo činu, kde už dělníci opravují byt, zvoní zvonkem a ptá se na krev. Lidé ho mají za blázna.",
+        "Na ulici uvidí, jak kočár přejel opilého Marmeladova. Pomůže ho dopravit domů.",
+        "Marmeladov umírá v náručí Soni. Raskolnikov dá Kateřině Ivanovně všechny peníze, které mu poslala matka, na pohřeb. Malá Polenka ho obejme.",
+        "Raskolnikov odchází s pocitem nového života. Doma na něj čekají matka a Duňa, které právě přijely – a on omdlí."
+      ],
+      "klic": "Začátek „trestu“: ne zatčení, ale vnitřní muka, strach a odcizení. Raskolnikov se sám tlačí k odhalení – a zároveň v něm žije soucit."
+    },
+    {
+      "cast": "III. díl – Rodina a první výslech",
+      "souhrn": "Raskolnikov se odcizuje rodině a vyšetřovatel Porfirij začne svou hru.",
+      "shrnuti": [
+        "Raskolnikov je k matce a Duně chladný a podrážděný. Žádá, aby se Duňa s Lužinem rozešla.",
+        "Razumichin se do Duni na první pohled zamiluje a stará se o obě ženy.",
+        "Lužin pošle dopis: nechce Raskolnikova vidět a pomlouvá ho, že dal peníze „dceři pochybné pověsti“.",
+        "Soňa přijde pozvat Raskolnikova na pohřební hostinu svého otce. Poprvé se setká s jeho matkou a sestrou.",
+        "Raskolnikov jde s Razumichinem za vyšetřovatelem Porfirijem pod záminkou zastavených hodinek – chce zjistit, co policie ví.",
+        "Porfirij mluví o Raskolnikovově článku „O zločinu“: lidé se dělí na obyčejné a výjimečné a výjimeční (jako Napoleon) smějí překročit zákon.",
+        "Porfirij se mu chytře snaží nastražit past – ptá se, zda v den vraždy viděl malíře. Raskolnikov se jen tak tak nezradí.",
+        "Na ulici k němu přijde neznámý muž a řekne mu do očí: „Vrah!“",
+        "V noci se mu zdá, že znovu bije sekerou lichvářku – a ona se mu směje.",
+        "Probudí se a v pokoji sedí neznámý muž: Svidrigajlov."
+      ],
+      "klic": "Raskolnikovova teorie je poprvé řečena nahlas. Porfirij nemá důkazy, ale začíná psychologický souboj – a tlak sílí ze všech stran."
+    },
+    {
+      "cast": "IV. díl – Svidrigajlov, Lužin a Soňa",
+      "souhrn": "Duňa se rozejde s Lužinem, Raskolnikov se sbližuje se Soňou a u Porfirije se přizná malíř Mikolaj.",
+      "shrnuti": [
+        "Svidrigajlov řekne, že jeho žena Marfa Petrovna zemřela a odkázala Duně 3000 rublů. Chce Duně dát peníze, aby si nebrala Lužina. Raskolnikov ho odmítne.",
+        "Svidrigajlov mluví o přízracích své zemřelé ženy a o věčnosti jako o malé začouzené místnosti s pavouky. Působí děsivě.",
+        "Večer se u matky sejdou s Lužinem. Ten se ponižuje a vyhrožuje, ukáže se jeho sobectví – Duňa ho vyhodí a zasnoubení zruší.",
+        "Razumichin navrhne, že spolu založí nakladatelství. Raskolnikov ale řekne rodině, že s nimi nějakou dobu nechce být, a odejde.",
+        "Jde za Soňou do jejího chudého pokoje. Ptá se jí, jak může žít v takové bídě a hanbě a přitom věřit v Boha.",
+        "Soňa mu na jeho prosbu čte z evangelia o vzkříšení Lazara. Raskolnikov jí slíbí, že jí příště řekne, kdo zabil Lizavetu.",
+        "Za stěnou to všechno tajně poslouchá Svidrigajlov, který bydlí ve vedlejším pokoji.",
+        "Raskolnikov jde znovu k Porfirijovi. Ten ho mučivě dlouho napíná, mluví o tom, že vrah nakonec přijde sám „jako můra ke svíčce“.",
+        "Porfirij naznačuje, že má za dveřmi překvapení. Najednou vtrhne do místnosti malíř Mikolaj a přizná se k vraždě.",
+        "Doma za Raskolnikovem přijde neznámý muž, který mu řekl „Vrah“, a omluví se – byl to on, kdo byl Porfirijovým „překvapením“, ale ví jen málo."
+      ],
+      "klic": "Soňa a čtení o Lazarovi otevírají cestu ke spáse. Mikolajovo falešné přiznání Raskolnikovovi na chvíli uleví – ale jen navenek."
+    },
+    {
+      "cast": "V. díl – Pohřební hostina a přiznání Soně",
+      "souhrn": "Lužin se pomstí Soně, Raskolnikov se jí přizná k vraždě a Kateřina Ivanovna umírá.",
+      "shrnuti": [
+        "Lužin viní z rozchodu Raskolnikova a chce se pomstít. Bydlí u pokrokového mladíka Lebezjatnikova.",
+        "Na pohřební hostinu za Marmeladova skoro nikdo nepřijde. Kateřina Ivanovna se hádá s bytnou.",
+        "Lužin si zavolá Soňu, dá jí deset rublů a nenápadně jí do kapsy strčí storublovou bankovku.",
+        "Pak přijde na hostinu a obviní Soňu z krádeže. Bankovka se u ní najde a všichni jsou zděšení.",
+        "Lebezjatnikov ale řekne, že viděl, jak ji tam Lužin sám vložil. Raskolnikov vysvětlí motiv: Lužin chtěl Soňu očernit, aby se pomstil jemu. Lužin je ponížen.",
+        "Bytná vyhodí Kateřinu Ivanovnu s dětmi z bytu.",
+        "Raskolnikov jde za Soňou a přizná se jí k vraždě. Ona to pozná z jeho tváře, objme ho a řekne, že teď na celém světě není nešťastnějšího člověka.",
+        "Vysvětluje jí důvody: chtěl být Napoleonem, zkusit, zda je „veš“, nebo člověk – „nezabil jsem bábu, zabil jsem sebe“.",
+        "Soňa mu řekne: jdi na křižovatku, polib zem, kterou jsi poskvrnil, a řekni všem nahlas, že jsi zabil. Slíbí, že s ním půjde i na trest.",
+        "Kateřina Ivanovna v šílenství táhne děti zpívat a žebrat na ulici, zhroutí se a umírá u Soni. Svidrigajlov slíbí zaplatit pohřeb a postarat se o děti – a Raskolnikovovi prozradí, že slyšel jeho přiznání."
+      ],
+      "klic": "Peripetie: přiznání Soně je zlom. Raskolnikov poprvé řekne pravdu – a Soňa mu ukáže cestu: utrpením a přiznáním ke spáse."
+    },
+    {
+      "cast": "VI. díl – Svidrigajlovův konec a přiznání",
+      "souhrn": "Porfirij nabídne Raskolnikovovi dobrovolné přiznání, Svidrigajlov se zastřelí a Raskolnikov se přizná.",
+      "shrnuti": [
+        "Porfirij přijde za Raskolnikovem domů a otevřeně mu řekne, že ví, že vrahem je on. Mikolaj se přiznal jen proto, že chce trpět za hříchy.",
+        "Porfirij mu radí, aby se přiznal sám – dostane menší trest a může začít znovu. Dá mu pár dní.",
+        "Raskolnikov se sejde se Svidrigajlovem v hospodě. Ten mu vypráví o svém zhýralém životě a cynicky mluví o ženách.",
+        "Svidrigajlov vyláká Duňu do svého bytu pod záminkou, že jí řekne bratrovo tajemství. Prozradí, že Roďa je vrah, a zamkne dveře.",
+        "Duňa na něj vystřelí z revolveru a lehce ho škrábne, podruhé selže. Svidrigajlov pochopí, že ho nikdy nebude milovat, a pustí ji.",
+        "Svidrigajlov v noci rozdá peníze – své mladičké snoubence, Soně a na Marmeladovovy děti. Bloudí deštivým Petrohradem a spí v zapadlém hotelu, kde ho trápí kruté sny.",
+        "Ráno se na ulici před vojákem na stráži zastřelí se slovy, že jede „do Ameriky“.",
+        "Raskolnikov se rozloučí s matkou, která tuší, že se děje něco strašného, a s Duňou, která už pravdu zná.",
+        "Jde k Soně, vezme si od ní kříž. Na Seném náměstí poklekne a políbí zem, lidé se mu smějí.",
+        "Na policii se dozví o Svidrigajlovově sebevraždě a málem odejde. Venku uvidí Soňu, vrátí se a přizná se: „To já jsem tenkrát zabil tu starou lichvářku a její sestru Lizavetu sekerou a oloupil je.“"
+      ],
+      "klic": "Rozuzlení: Svidrigajlov ukazuje, kam vede cesta bez pokání – k sebevraždě. Raskolnikov si zvolí druhou cestu, přiznání."
+    },
+    {
+      "cast": "Epilog – Sibiř",
+      "souhrn": "Raskolnikov je odsouzen na Sibiř, Soňa ho následuje a láska ho začne měnit.",
+      "shrnuti": [
+        "Soud mu díky dobrovolnému přiznání, nemoci a jeho dřívějším dobrým skutkům (pomoc nemocnému spolužákovi, záchrana dětí z hořícího domu) dá jen osm let nucených prací na Sibiři.",
+        "Matka onemocní a zemře, aniž by se pravdu oficiálně dozvěděla. Duňa si vezme Razumichina.",
+        "Soňa odjede za Raskolnikovem na Sibiř, bydlí ve městě u věznice a píše o něm Duně a Razumichinovi.",
+        "Raskolnikov zpočátku necítí vinu – jen hanbu, že selhal a nedokázal být výjimečný. Je pyšný a odtažitý.",
+        "Ostatní trestanci ho nemají rádi, mají ho za bezvěrce. Soňu ale milují všichni.",
+        "Raskolnikov onemocní a v horečce se mu zdá o moru: lidé nakažení zvláštní nemocí si jsou jisti, že jen oni mají pravdu, a navzájem se vyvražďují.",
+        "Po nemoci jednoho rána na břehu řeky přijde Soňa. Raskolnikov se jí najednou vrhne k nohám a pláče – oba pochopí, že se milují.",
+        "Pod polštářem má evangelium od Soni. Zbývajících sedm let trestu se mu zdá jako sedm dní – začíná nový život a „nový příběh“."
+      ],
+      "klic": "Skutečný „trest“ i vykoupení: ne katorga, ale vnitřní proměna. Sen o moru je odsouzením jeho teorie; láska a víra (Lazar) přinášejí vzkříšení."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Fjodor Michajlovič Dostojevskij (1821–1881), jeden z největších ruských a světových romanopisců.",
+      "Za účast ve skupině kolem Petraševského byl roku 1849 odsouzen k smrti; na popravišti mu na poslední chvíli trest změnili.",
+      "Čtyři roky strávil na nucených pracích v Omsku a pak sloužil jako voják na Sibiři – zkušenost z katorgy promítl do epilogu.",
+      "Trpěl epilepsií, byl vášnivým hráčem a měl neustále dluhy; Zločin a trest psal i kvůli penězům.",
+      "Je zakladatelem psychologického a filozofického románu, zkoumá vinu, víru a svobodu člověka."
+    ],
+    "dalsi_dila": [
+      "Bratři Karamazovi (román)",
+      "Idiot (román)",
+      "Běsi (román)",
+      "Zápisky z mrtvého domu (próza ze sibiřské katorgy)",
+      "Hráč (novela)"
+    ],
+    "doba": [
+      "Rusko za cara Alexandra II., krátce po zrušení nevolnictví (1861) a dalších reformách.",
+      "Rychle rostoucí Petrohrad, chudinské čtvrti, alkoholismus, prostituce a bída.",
+      "Mezi mladými se šíří radikální myšlenky – nihilismus, utilitarismus („cíl světí prostředky“), kult Napoleona.",
+      "Román vyšel roku 1866 na pokračování v časopise Ruský věstník."
+    ],
+    "smer": "Realismus – pravdivé zobrazení společnosti a bídy. Dostojevskij ho prohlubuje o psychologii: hlavní je, co se děje v nitru postav, jejich myšlenky, sny a svědomí.",
+    "podobna_dila": [
+      { "autor": "Victor Hugo", "dilo": "Bídníci" },
+      { "autor": "Oscar Wilde", "dilo": "Obraz Doriana Graye" },
+      { "autor": "Albert Camus", "dilo": "Cizinec" },
+      { "autor": "Franz Kafka", "dilo": "Proces" },
+      { "autor": "Lev Nikolajevič Tolstoj", "dilo": "Anna Kareninová" }
+    ]
+  },
+  "smysl_dila": "Žádná teorie nedává člověku právo zabít jiného člověka. Raskolnikov chtěl rozumem dokázat, že stojí nad morálkou, ale svědomí ho potrestalo víc než jakýkoli soud. Cesta z viny nevede přes rozum, ale přes utrpení, přiznání, víru a lásku.",
+  "rychle_opakovani": [
+    "Epika, psychologický a filozofický román, realismus (1866)",
+    "Téma: vražda podle teorie výjimečných lidí a vnitřní trest svědomí",
+    "Místo a čas: Petrohrad, léto 1865; epilog na Sibiři",
+    "Kompozice: 6 dílů + epilog, vražda už v I. dílu, zbytek je „trest“",
+    "Er-forma, vypravěč sleduje hlavně Raskolnikova, hodně vnitřních monologů",
+    "Postavy: Raskolnikov, Soňa, Porfirij, Svidrigajlov, Razumichin, Duňa, Lužin, Marmeladovovi",
+    "Klíčové symboly: čtení o Lazarovi, kříž, sny, žlutá barva"
+  ],
+  "kviz": [
+    {
+      "otazka": "Jaký je literární žánr Zločinu a trestu?",
+      "moznosti": ["Historický román", "Psychologický a filozofický román", "Novela", "Román v dopisech"],
+      "spravne": 1
+    },
+    {
+      "otazka": "Koho Raskolnikov zabije?",
+      "moznosti": ["Lichvářku Aljonu Ivanovnu a její sestru Lizavetu", "Lužina", "Svidrigajlova", "Marmeladova"],
+      "spravne": 0
+    },
+    {
+      "otazka": "Kde se román odehrává?",
+      "moznosti": ["V Moskvě", "V Kyjevě", "V Petrohradu", "V Oděse"],
+      "spravne": 2
+    },
+    {
+      "otazka": "Co tvrdí Raskolnikovova teorie z článku „O zločinu“?",
+      "moznosti": ["Všichni lidé jsou si rovni", "Výjimeční lidé smějí překročit morální zákon", "Zločin je vždy důsledkem chudoby", "Trest smrti by měl být zrušen"],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdo je Soňa Marmeladovová?",
+      "moznosti": ["Raskolnikovova sestra", "Lichvářčina služka", "Dcera Marmeladova, která se kvůli rodině stala prostitutkou", "Svidrigajlovova snoubenka"],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jaký biblický příběh čte Soňa Raskolnikovovi?",
+      "moznosti": ["O Kainovi a Ábelovi", "O marnotratném synovi", "O vzkříšení Lazara", "O Jobovi"],
+      "spravne": 2
+    },
+    {
+      "otazka": "Kdo vede vyšetřování a hraje s Raskolnikovem psychologickou hru?",
+      "moznosti": ["Zametov", "Porfirij Petrovič", "Razumichin", "Lebezjatnikov"],
+      "spravne": 1
+    },
+    {
+      "otazka": "Komu se Raskolnikov přizná jako prvnímu?",
+      "moznosti": ["Matce", "Razumichinovi", "Soně", "Porfirijovi"],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jak skončí Svidrigajlov?",
+      "moznosti": ["Odjede do Ameriky", "Ožení se s Duňou", "Zastřelí se", "Je odsouzen na Sibiř"],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jak dlouhý trest Raskolnikov dostane?",
+      "moznosti": ["Doživotí", "8 let nucených prací na Sibiři", "Trest smrti", "2 roky vězení"],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co znamená jméno Raskolnikov?",
+      "moznosti": ["Rozkol, rozpolcenost", "Rozum", "Louže", "Vrah"],
+      "spravne": 0
+    },
+    {
+      "otazka": "Jak je román kompozičně rozdělen?",
+      "moznosti": ["5 dějství", "3 knihy", "6 dílů a epilog", "Bez dělení, souvislý text"],
+      "spravne": 2
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Samotný zločin zabere jen první díl. Celý zbytek románu je trest – ale ne ten soudní. Skutečným trestem jsou Raskolnikovova muka svědomí, strach, osamění a nemoc. Katorga na Sibiři je naopak začátek vykoupení.",
+    "body": [
+      { "tema": "Proč Raskolnikov zabil?", "text": "Ne hlavně kvůli penězům – ty ani nepoužil. Chtěl si dokázat, že je výjimečný člověk jako Napoleon a smí „překročit“. Zjistí, že není – a že teorie selhala už tím, že zabil i nevinnou Lizavetu." },
+      { "tema": "Proč se nakonec přizná?", "text": "Tlačí ho svědomí, Porfirij i Soňa. Zpočátku se přiznává spíš ze slabosti než z lítosti – skutečná lítost a proměna přijde až v epilogu díky lásce." },
+      { "tema": "Soňa a Raskolnikov – oba „překročili“", "text": "Soňa hřeší proti sobě, aby zachránila druhé; Raskolnikov zabil druhé kvůli své teorii. Proto se k ní cítí blízko – a proto ona může být jeho spásou." },
+      { "tema": "Svidrigajlov jako dvojník", "text": "Ukazuje, co by se stalo s Raskolnikovem bez pokání: člověk, pro kterého „je dovoleno všechno“, nakonec nenajde smysl a zastřelí se." }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Vražda lichvářky",
+      "kde": "I. díl, 7. kapitola – Raskolnikov u Aljony Ivanovny s falešnou zástavou a sekerou pod kabátem",
+      "text": "",
+      "otazky": [
+        { "q": "Zasaď úryvek do kontextu díla.", "a": "Konec I. dílu. Raskolnikov se po dlouhém váhání rozhodne, když slyší, že Lizaveta nebude doma. Přijde k lichvářce s falešnou zástavou a zabije ji – pak i nečekaně příchozí Lizavetu." },
+        { "q": "Jak autor zobrazuje Raskolnikovův stav?", "a": "Zevnitř – vidíme jeho třas, zmatek, chyby (nechá otevřené dveře), jedná skoro jako ve snu. Žádný chladný „výjimečný člověk“." },
+        { "q": "Proč je důležitá vražda Lizavety?", "a": "Lizaveta je nevinná, dobrá a do jeho teorie vůbec nepatří. Ukazuje, že zločin nejde ovládat rozumem a že teorie selhává hned na začátku." },
+        { "q": "Jaké prostředky v ukázce najdeš?", "a": "Vnitřní monolog, polopřímá řeč, gradace napětí, krátké úsečné věty, naturalistické detaily." }
+      ]
+    },
+    {
+      "nazev": "Čtení o vzkříšení Lazara",
+      "kde": "IV. díl, 4. kapitola – Raskolnikov poprvé u Soni v jejím pokoji",
+      "text": "",
+      "otazky": [
+        { "q": "Zasaď úryvek do kontextu díla.", "a": "Raskolnikov se rozejde s rodinou a jde za Soňou. Ptá se, jak může věřit, a požádá ji, aby mu přečetla z evangelia příběh o Lazarovi." },
+        { "q": "Proč zrovna příběh o Lazarovi?", "a": "Lazar vstal z mrtvých – Raskolnikov je „duchovně mrtvý“ a román směřuje k jeho vzkříšení. Předznamenává epilog." },
+        { "q": "Jak jsou v této scéně postavené obě postavy?", "a": "„Vrah a nevěstka“ u jedné svíčky nad Biblí. Oba jsou vyděděnci, oba „překročili“ – ale Soňa má víru, on ne." },
+        { "q": "Kdo scénu tajně poslouchá a proč je to důležité?", "a": "Svidrigajlov ve vedlejším pokoji. Později tak vyslechne i přiznání a použije ho proti Duně." }
+      ]
+    },
+    {
+      "nazev": "Přiznání Soně",
+      "kde": "V. díl, 4. kapitola – po skandálu na pohřební hostině, v Sonině pokoji",
+      "text": "",
+      "otazky": [
+        { "q": "Zasaď úryvek do kontextu díla.", "a": "Lužin se pokusil Soňu obvinit z krádeže a Raskolnikov ho odhalil. Hned potom jde za Soňou a přizná se jí, že zabil lichvářku a Lizavetu." },
+        { "q": "Jak Soňa reaguje?", "a": "Neodsoudí ho, ale lituje ho – objme ho a říká, že není nešťastnějšího člověka. Pak ho žádá, aby šel na křižovatku, políbil zem a přiznal se." },
+        { "q": "Jaké důvody vraždy Raskolnikov uvádí?", "a": "Postupně několik: peníze, pomoc matce, ale hlavně chtěl zjistit, zda je „veš“, nebo Napoleon. „Nezabil jsem bábu, zabil jsem sebe.“" },
+        { "q": "Proč je to zlom románu?", "a": "Raskolnikov poprvé řekne pravdu druhému člověku. Soňa mu ukáže cestu ke spáse – utrpení a přiznání." }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    { "q": "Proč se román jmenuje Zločin a trest, když zločin je jen v prvním dílu?", "a": "Hlavní je trest – vnitřní muka svědomí. Soudní trest na Sibiři je naopak začátek nápravy." },
+    { "q": "Vysvětli Raskolnikovovu teorii.", "a": "Lidé se dělí na obyčejné (materiál) a výjimečné (jako Napoleon), kteří smějí pro velký cíl překročit zákon i zabít. Román ji vyvrací." },
+    { "q": "Jakou roli hraje Soňa?", "a": "Je opakem Raskolnikova – pokorná, věřící, obětavá. Přivede ho k přiznání a láskou k vykoupení." },
+    { "q": "Proč je to psychologický román?", "a": "Hlavní děj se odehrává v nitru hrdiny – myšlenky, strach, horečka, sny, svědomí. Vrah je znám od začátku, napětí je duševní." },
+    { "q": "Co znamená sen o moru v epilogu?", "a": "Lidé nakažení „pravdou“ jsou si jisti, že mají pravdu jen oni, a ničí se navzájem – odsouzení Raskolnikovovy pýchy a jeho teorie." }
+  ]
+}
