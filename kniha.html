@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Rozbor knihy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" href="https://n1kisek.github.io/studyhub/#maturita"><i aria-hidden="true">←</i>Zpět</a>
+    <h1><small id="meta">Maturitní četba</small><span id="title">Načítám…</span></h1>
+  </header>
+
+  <nav class="tabs" role="tablist" id="tabs">
+    <button class="tab" role="tab" data-tab="prehled" aria-selected="true">Přehled</button>
+    <button class="tab" role="tab" data-tab="rozbor" aria-selected="false">Rozbor</button>
+    <button class="tab" role="tab" data-tab="dej" aria-selected="false">Děj</button>
+    <button class="tab" role="tab" data-tab="postavy" aria-selected="false">Postavy</button>
+    <button class="tab" role="tab" data-tab="kviz" aria-selected="false">Kvíz</button>
+    <button class="tab" role="tab" data-tab="ustni" aria-selected="false">K ústní</button>
+  </nav>
+
+  <main>
+    <section class="panel" id="prehled"></section>
+    <section class="panel" id="rozbor" hidden></section>
+    <section class="panel" id="dej" hidden></section>
+    <section class="panel" id="postavy" hidden></section>
+    <section class="panel" id="kviz" hidden>
+      <div class="sec">
+        <div class="quizbar">
+          <span>Otázka <b id="q-pos">1</b> / <b id="q-total">0</b></span>
+          <span>Správně <b id="q-ok">0</b> · Špatně <b id="q-bad">0</b></span>
+        </div>
+        <div class="progress"><i id="q-bar"></i></div>
+      </div>
+      <div class="card qcard" id="q-card">
+        <p class="prompt" id="q-prompt"></p>
+        <div class="opts" id="q-opts"></div>
+        <div class="nav">
+          <button class="btn" id="q-prev" type="button">← Předchozí</button>
+          <button class="btn" id="q-next" type="button">Další →</button>
+        </div>
+      </div>
+      <div class="card done" id="q-done" hidden>
+        <h2 id="q-score"></h2>
+        <p id="q-text"></p>
+        <div class="tools">
+          <button class="btn primary" id="q-wrong" type="button">Zopakovat chybné</button>
+          <button class="btn" id="q-again" type="button">Nové kolo</button>
+        </div>
+      </div>
+      <div class="tools"><button class="btn small" id="q-restart" type="button">Zamíchat a začít znovu</button></div>
+    </section>
+    <section class="panel" id="ustni" hidden></section>
+  </main>
+
+  <footer class="sig">NKSK</footer>
+</div>
+<script src="kniha.js"></script>
+</body>
+</html>

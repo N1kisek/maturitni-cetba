@@ -1,0 +1,609 @@
+{
+  "id": "revizor",
+  "nazev": "Revizor",
+  "autor": "Nikolaj Vasiljevič Gogol",
+  "rok_vydani": 1836,
+  "zeme": "Rusko",
+  "obdobi": "Ruský realismus 1. poloviny 19. století",
+  "zakladni": {
+    "literarni_druh": "Drama",
+    "literarni_zanr": "Satirická komedie (komedie charakterů a situační komedie)",
+    "literarni_forma": "Próza (nevázaná řeč), dialogy a scénické poznámky; 5 dějství (aktů) dělených na výstupy",
+    "smer": "Kritický realismus s prvky grotesky",
+    "motto": "Na začátku hry stojí ruské přísloví: nenadávej na zrcadlo, když máš křivý obličej. Hra je zrcadlo, ve kterém se má poznat celá společnost."
+  },
+  "analyza": {
+    "tema": "Satira na zkorumpované úřednictvo carského Ruska. Úředníci malého města si ze strachu spletou bezvýznamného mladíka s tajným revizorem, uplácejí ho a nakonec se sami zesměšní. Gogol neukazuje jednoho zloducha – zkažený je celý systém.",
+    "motivy": [
+      "strach z nadřízených a z odhalení",
+      "úplatky a korupce",
+      "lež, vychloubání, přetvářka",
+      "záměna osob (qui pro quo)",
+      "pokrytectví a podlézavost",
+      "dopis – otevírá i uzavírá děj",
+      "touha po kariéře a životě v Petrohradu",
+      "moc a zvůle vůči slabším",
+      "sen (hejtmanův sen o krysách jako předzvěst)"
+    ],
+    "casoprostor": {
+      "misto": "Bezejmenné zapadlé okresní město v Rusku – odsud by člověk podle hejtmana nedojel do žádné cizí země, ani kdyby jel tři roky. Hostinec a hejtmanův dům.",
+      "cas": "30. léta 19. století, Rusko za cara Mikuláše I. Děj se odehraje během pár dní."
+    },
+    "kompozice": {
+      "popis": "Chronologická, 5 dějství. Děj je zarámovaný dvěma dopisy (varování na začátku, Chlestakovův posměšný dopis na konci) a kruhově uzavřený: začíná zprávou o revizorovi a končí příjezdem skutečného revizora – všechno začíná znovu. Hra končí němou scénou, kterou Gogol podrobně předepsal ve scénické poznámce. Neobvyklé je, že v celé hře není jediná kladná postava.",
+      "struktura_dramatu": [
+        {
+          "faze": "Expozice",
+          "kde": "1. dějství",
+          "co": "Hejtman čte dopis, že do města přijede revizor inkognito. Úředníci panikaří."
+        },
+        {
+          "faze": "Kolize",
+          "kde": "1.–2. dějství",
+          "co": "Bobčinskij a Dobčinskij prohlásí za revizora mladíka z hostince. Hejtman za ním jde."
+        },
+        {
+          "faze": "Krize",
+          "kde": "3.–4. dějství",
+          "co": "Chlestakov se v hejtmanově domě vychloubá, úředníci mu „půjčují“ peníze, on se dvoří hejtmanově ženě i dceři a nakonec odjede."
+        },
+        {
+          "faze": "Peripetie",
+          "kde": "5. dějství",
+          "co": "Poštmistr přinese otevřený Chlestakovův dopis a pravda vyjde najevo."
+        },
+        {
+          "faze": "Katastrofa",
+          "kde": "5. dějství – konec",
+          "co": "Četník ohlásí příjezd skutečného revizora. Němá scéna."
+        }
+      ]
+    },
+    "vypravec": "Drama nemá vypravěče. Děj se odvíjí z promluv postav, scénické poznámky popisují prostředí a chování postav.",
+    "typy_promluv": [
+      "dialog – převažuje, nese děj",
+      "monolog – Osip na začátku 2. dějství, hejtmanův závěrečný výstup",
+      "promluva stranou (aside) – postava sdělí divákům, co si myslí, ostatní to „neslyší“; zdroj komiky (hejtman i Chlestakov se navzájem bojí)",
+      "přímé oslovení publika – hejtmanovo Sami sobě se smějete!",
+      "čtený dopis – vložený text",
+      "scénické poznámky – popis prostředí, gest a hlavně němé scény"
+    ],
+    "jazyk": {
+      "popis": "Spisovný jazyk s hovorovými a expresivními prvky; každá postava mluví podle svého postavení (hejtman hrubě k podřízeným, podlézavě k „revizorovi“, Osip lidově, Chlestakov zbrkle a nesouvisle). Komika vzniká z jazyka (přeřeky, nesmysly, nadsázka) i ze situací.",
+      "prostredky": [
+        {
+          "nazev": "Hyperbola (nadsázka)",
+          "priklad": "Chlestakovovo vychloubání – polévka v hrnci přivezená rovnou z Paříže, meloun za 700 rublů, tisíce kurýrů."
+        },
+        {
+          "nazev": "Ironie a sarkasmus",
+          "priklad": "Úředníci si říkají vážení pánové, přitom všichni kradou."
+        },
+        {
+          "nazev": "Mluvící jména",
+          "priklad": "Jména prozrazují povahu – např. Chlestakov (od slova pro švihání, lehkomyslnost), Zemljanika (jahoda), Ljapkin-Ťapkin."
+        },
+        {
+          "nazev": "Situační komika",
+          "priklad": "Chlestakov si myslí, že ho jdou zatknout za dluhy, hejtman si myslí, že mluví s revizorem – oba se navzájem bojí."
+        },
+        {
+          "nazev": "Apostrofa / oslovení publika",
+          "priklad": "Hejtman na konci obrací otázku na diváky: smějí se sami sobě."
+        },
+        {
+          "nazev": "Gradace",
+          "priklad": "Úplatky Chlestakovovi rostou s každým dalším úředníkem, jeho lži jsou čím dál větší."
+        },
+        {
+          "nazev": "Groteska",
+          "priklad": "Spojení směšného a děsivého – němá scéna, nemocní, kteří „se uzdravují jako mouchy“, vdova, která se „zbičovala sama“."
+        },
+        {
+          "nazev": "Komika charakterů",
+          "priklad": "Bobčinskij a Dobčinskij jako dvojice, kterou nejde rozlišit; soudce, který štěňata nepovažuje za úplatek."
+        },
+        {
+          "nazev": "Expresivní výrazy a nadávky",
+          "priklad": "Hejtmanovy nadávky v posledním dějství, kdy zjistí pravdu."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Ivan Alexandrovič Chlestakov",
+      "role": "hlavni",
+      "popis": "Asi třiadvacetiletý úředníček z Petrohradu s nejnižší úřednickou hodností. Jede k otci na statek v Saratovské gubernii, ale cestou prohrál peníze v kartách a uvízl v hostinci.",
+      "povaha": "Lehkomyslný, povrchní, marnivý, žije pro okamžik. Nemá žádný plán – nepodvádí promyšleně, jen bere, co mu nabízejí, a lže tak, jak ho to zrovna napadne. Právě proto je tak přesvědčivý.",
+      "vyvoj": "Zpočátku vyděšený a hladový, postupně se do role „velkého pána“ vžije. Ve 4. dějství už chápe, že ho mají za někoho jiného, a vědomě toho využije."
+    },
+    {
+      "jmeno": "Anton Antonovič Skvoznik-Dmuchanovskij",
+      "role": "hlavni",
+      "popis": "Městský hejtman, nejvyšší autorita ve městě.",
+      "povaha": "Zkušený úplatkář a zloděj, mazaný a sebejistý – chlubí se, že napálil i ty nejprohnanější kupce a guvernéry. Ke slabším hrubý, k mocnějším podlézavý.",
+      "vyvoj": "Od strachu přes úlevu k pýše (sní o generálské hodnosti a Petrohradu) až k pádu. Na konci se z něj stává tragikomická postava – největšího podvodníka ve městě napálil hlupák."
+    },
+    {
+      "jmeno": "Anna Andrejevna",
+      "role": "vedlejsi",
+      "popis": "Hejtmanova žena.",
+      "povaha": "Koketní, ješitná, provinční „dáma“, která touží po Petrohradu. Soupeří s vlastní dcerou.",
+      "vyvoj": "Po zasnoubení dcery se povyšuje nad celé město."
+    },
+    {
+      "jmeno": "Marja Antonovna",
+      "role": "vedlejsi",
+      "popis": "Hejtmanova dcera.",
+      "povaha": "Naivní, citově nezralá, v mnohém kopíruje matku.",
+      "vyvoj": "Chlestakov ji požádá o ruku – zasnoubení je jen další jeho improvizace."
+    },
+    {
+      "jmeno": "Osip",
+      "role": "vedlejsi",
+      "popis": "Chlestakovův starší sluha.",
+      "povaha": "Lidová, praktická postava. Svého pána nemá v úctě a vidí jasněji než on. Má vlastní monolog na začátku 2. dějství, ve kterém pána kritizuje.",
+      "vyvoj": "Jako první pozná, že je čas zmizet, a Chlestakova k odjezdu přiměje."
+    },
+    {
+      "jmeno": "Ammos Fjodorovič Ljapkin-Ťapkin",
+      "role": "vedlejsi",
+      "popis": "Soudce.",
+      "povaha": "Považuje se za vzdělance, protože přečetl pár knih. Úplatky v chrtích štěňatech za úplatky nepovažuje. V soudní síni chová husy.",
+      "vyvoj": "—"
+    },
+    {
+      "jmeno": "Artemij Filipovič Zemljanika",
+      "role": "vedlejsi",
+      "popis": "Správce dobročinných ústavů (nemocnice, chudobince).",
+      "povaha": "Úlisný a podlézavý. Nemocní u něj „se uzdravují jako mouchy“ – nedává jim léky. Před „revizorem“ udává ostatní úředníky.",
+      "vyvoj": "—"
+    },
+    {
+      "jmeno": "Luka Lukič Chlopov",
+      "role": "vedlejsi",
+      "popis": "Školní inspektor.",
+      "povaha": "Bázlivý až k směšnosti, bojí se každé autority.",
+      "vyvoj": "—"
+    },
+    {
+      "jmeno": "Ivan Kuzmič Špekin",
+      "role": "vedlejsi",
+      "popis": "Poštmistr.",
+      "povaha": "Prostoduchý a zvědavý – otevírá cizí dopisy pro zábavu.",
+      "vyvoj": "Jeho zlozvyk paradoxně odhalí pravdu."
+    },
+    {
+      "jmeno": "Bobčinskij a Dobčinskij",
+      "role": "vedlejsi",
+      "popis": "Dva místní statkáři, oba Petr Ivanovič.",
+      "povaha": "Drbové, skoro nerozlišitelní, předbíhají se ve vyprávění. Bobčinskij prosí Chlestakova, ať v Petrohradu řekne, že v tomhle městě žije Petr Ivanovič Bobčinskij.",
+      "vyvoj": "Na konci je ostatní obviní, že za všechno můžou oni."
+    },
+    {
+      "jmeno": "Deržimorda a další strážníci",
+      "role": "vedlejsi",
+      "popis": "Městská policie.",
+      "povaha": "Hrubí vykonavatelé hejtmanovy moci – mluvící jméno Deržimorda naznačuje, že rozdává rány.",
+      "vyvoj": "—"
+    },
+    {
+      "jmeno": "Kupci, zámečnice, poddůstojnická vdova",
+      "role": "vedlejsi",
+      "popis": "Obyčejní lidé z města.",
+      "povaha": "Oběti hejtmanovy zvůle – přicházejí si k „revizorovi“ stěžovat. Vdovu dali strážníci zbičovat a hejtman tvrdí, že se zbičovala sama.",
+      "vyvoj": "Na konci je hejtman ponižuje – nic se pro ně nezmění."
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Hejtman",
+      "k": "Chlestakov",
+      "vztah": "uplácí ho, chce ho za zetě"
+    },
+    {
+      "od": "Úředníci",
+      "k": "Chlestakov",
+      "vztah": "„půjčují“ mu peníze ze strachu"
+    },
+    {
+      "od": "Chlestakov",
+      "k": "Marja Antonovna",
+      "vztah": "žádá ji o ruku"
+    },
+    {
+      "od": "Chlestakov",
+      "k": "Anna Andrejevna",
+      "vztah": "dvoří se jí"
+    },
+    {
+      "od": "Osip",
+      "k": "Chlestakov",
+      "vztah": "sluha, radí mu odjet"
+    },
+    {
+      "od": "Bobčinskij a Dobčinskij",
+      "k": "Hejtman",
+      "vztah": "přinesou mu zprávu o „revizorovi“"
+    }
+  ],
+  "dej": [
+    {
+      "cast": "1. dějství – v hejtmanově domě",
+      "souhrn": "Zpráva o revizorovi vyvolá paniku. Úředníci narychlo maskují, co se dá, a mylně uvěří, že revizor už je ve městě.",
+      "shrnuti": [
+        "Hejtman Anton Antonovič svolá k sobě úředníky: soudce Ljapkina-Ťapkina, správce dobročinných ústavů Zemljaniku, školního inspektora Chlopova a okresního lékaře Gibnera (Němce, který neumí rusky a s pacienty se nedomluví).",
+        "Oznámí jim „velice nepříjemnou zprávu“: z Petrohradu má přijet revizor, a to inkognito a s tajným posláním. Hejtman to tušil – v noci se mu zdálo o dvou podivných černých krysách nevídané velikosti, které přišly, očichaly a zase odešly.",
+        "Přečte dopis od známého, Andreje Ivanoviče Čmychova, který ho před revizorem varuje. Hejtman z něj čte nahlas jen to, co se mu hodí – soukromé pasáže o rodině přeskakuje.",
+        "Každému radí, co rychle zamaskovat. V nemocnici: nemocným dát čisté čepice, nad postele napsat latinsky názvy nemocí a pacientů ubrat. Zemljanika odpovídá, že s léčením si hlavu nedělají – prostý člověk, když má umřít, umře, a když se má uzdravit, uzdraví se.",
+        "Soudci připomene, že v předsíni soudu chovají husy, mezi spisy visí lovecký bič a přísedící táhne kořalkou. Soudce se hájí, že úplatky bere jen chrtími štěňaty, a to podle něj úplatek není.",
+        "Školnímu inspektorovi vytkne podivné učitele – jeden se ve třídě šklebí, druhý, dějepisec, se při výkladu o Alexandru Makedonském tak rozvášní, že láme židle.",
+        "Přijde poštmistr Špekin. Hejtman ho požádá, ať otevírá dopisy, jestli v nich někdo neposílá udání. Poštmistr to rád udělá – dopisy otevírá stejně, ze zvědavosti, a nejzajímavější si dokonce nechává.",
+        "Vtrhnou Bobčinskij a Dobčinskij a jeden přes druhého vyprávějí: v hostinci už dva týdny bydlí mladý úředník z Petrohradu, Ivan Alexandrovič Chlestakov, jede do Saratovské gubernie, nic neplatí, neodjíždí a nakukoval jim do talířů. Musí to být revizor!",
+        "Hejtman propadne panice a rozdává rozkazy: zamést ulici, zbourat starý plot, postavit ke mostu strážníka Deržimordu. Kdyby se revizor ptal na kostel při dobročinném ústavu, na který dostali peníze, mají říct, že se začal stavět a vyhořel.",
+        "Ve chvatu si místo klobouku nasadí krabici od klobouku a odjíždí s Dobčinským do hostince.",
+        "Hejtmanova žena Anna Andrejevna a dcera Marja se mezitím dohadují a umírají zvědavostí. Anna posílá služku, ať zjistí, jak revizor vypadá a jestli má černé oči."
+      ],
+      "klic": "Expozice: poznáme všechny úředníky i jejich hříchy – a jejich strach. Záměna vzniká hned tady, a to jen z drbů a špatného svědomí."
+    },
+    {
+      "cast": "2. dějství – pokojík v hostinci",
+      "souhrn": "Chlestakov a hejtman se setkají a každý se bojí toho druhého. Z nedorozumění vznikne „půjčka“ a pozvání do hejtmanova domu.",
+      "shrnuti": [
+        "Sluha Osip leží na pánově posteli a v monologu si stěžuje: pán je „ničema“, cestou utratil všechno, prohrál peníze v kartách, nechává se vozit s parádou a doma v Petrohradu se jen fláká. Teď nemají ani na jídlo a hostinský jim přestal dávat na dluh.",
+        "Osip zároveň s nostalgií vzpomíná na Petrohrad – na pohodlný a „jemný“ život ve městě, který se mu na venkově stýská.",
+        "Přijde vyhladovělý Chlestakov. Pošle Osipa, ať přemluví hostinského, ale ten chce nejdřív zaplatit. Nakonec mu pošlou chudý oběd – vodovou polévku a tuhou pečeni – a Chlestakov to i tak sní celé.",
+        "Ohlásí se hejtman. Chlestakov zbledne: myslí si, že ho jdou zatknout za nezaplacený účet a odvézt do vězení.",
+        "Hejtman je stejně vyděšený – myslí si, že stojí před revizorem. Začne se omlouvat a mimoděk se hájí i z věcí, na které se nikdo neptá: poddůstojnická vdova prý lže, „sama se zbičovala“.",
+        "Chlestakov ze strachu vybuchne, že si nenechá nic líbit a půjde až za ministrem. Hejtman to bere jako jasný důkaz, že jde o revizora, a prosí ho, ať ho nezničí – má přece ženu a malé děti.",
+        "Oba mluví každý o něčem jiném a v promluvách stranou prozrazují divákům, čeho se bojí. Na tom stojí komika celé scény.",
+        "Chlestakov zmíní, že by potřeboval půjčit 200 rublů. Hejtman mu je ochotně dá – a nenápadně přidá dalších 200, takže dostane dvakrát tolik. V duchu je spokojený: úplatek byl přijat.",
+        "Hejtman ho pozve, ať se přestěhuje k němu domů. Předtím mu nabídne prohlídku města a dobročinných ústavů. Chlestakov rád souhlasí.",
+        "Hejtman narychlo napíše na hostinský účet dva vzkazy – ženě, ať připraví pokoj, a Zemljanikovi, ať se chystá na návštěvu. Doručí je Dobčinskij.",
+        "Bobčinskij celou dobu poslouchá za dveřmi, vypadnou s ním z pantů a on si rozbije nos."
+      ],
+      "klic": "Kolize: klíčová scéna záměny (qui pro quo). Chlestakov nic nehraje – jeho strach a zmatek si hejtman vykládá jako přísnost revizora."
+    },
+    {
+      "cast": "3. dějství – pokoj v hejtmanově domě",
+      "souhrn": "Najezený a podnapilý Chlestakov se rozjede a vychloubá se čím dál víc. Úředníci se třesou, dámy jsou okouzlené.",
+      "shrnuti": [
+        "Anna a Marja netrpělivě čekají u okna. Dobčinskij přinese hejtmanův vzkaz a vypráví, jak revizor vypadá. Matka s dcerou se pak hádají, kdo si vezme jaké šaty.",
+        "Osip přinese zavazadla. Dámy i hejtman se ho vyptávají na pána; Osip opatrně kličkuje a dostane za to peníze.",
+        "Chlestakov přijde z nemocnice, kde ho bohatě pohostili (mimo jiné rybou zvanou labardan), a chválí ji – líbí se mu, že je tam málo nemocných. Zemljanika se chlubí, že se všichni „uzdravují jako mouchy“.",
+        "U hejtmana se Chlestakov dvoří dámám a začne se vychloubat. Čím víc pije, tím víc lže: v Petrohradu je prý všude známý, s Puškinem je „na přátelské noze“ a píše do časopisů.",
+        "Tvrdí, že napsal slavný román Jurij Miloslavskij. Když Marja namítne, že ho napsal Zagoskin, bez zaváhání odpoví, že existují dva – a ten druhý je jeho.",
+        "Popisuje svůj dům: na stole meloun za 700 rublů, polévka v hrnci přivezená parníkem rovnou z Paříže, karty s ministry a vyslanci.",
+        "Vrchol lží: jednou prý řídil celý departement, protože nebylo koho jiného dosadit, a po ulicích ho sháněly kurýři – 35 000 kurýrů. Brzy prý bude povýšen na polního maršála.",
+        "Úředníci se strachy třesou, stojí v pozoru a sotva mluví. Opilý Chlestakov se nakonec zapotácí a odvedou ho spát.",
+        "Dámy se hádají, na kterou z nich se revizor díval. Hejtman se ještě jednou vyptává Osipa a postaví ke dveřím strážníky, aby k „revizorovi“ nepustili žádné stěžovatele."
+      ],
+      "klic": "Krize: Chlestakovovo vychloubání je komický vrchol hry (hyperbola, gradace). Lže bez plánu – a právě proto mu všichni věří."
+    },
+    {
+      "cast": "4. dějství – pokoj v hejtmanově domě",
+      "souhrn": "Úředníci chodí jeden po druhém Chlestakova uplácet. Konečně pochopí, za koho ho mají, vybere peníze, zasnoubí se s Marjou a odjede.",
+      "shrnuti": [
+        "Úředníci se potichu domluví, že revizorovi předají peníze každý zvlášť, „mezi čtyřma očima“. Nikdo nechce jít první, nakonec pošlou soudce.",
+        "Soudci Ljapkinovi-Ťapkinovi vypadnou bankovky z ruky. Chlestakov je bez rozpaků „půjčí“ – 300 rublů.",
+        "Stejně proběhne návštěva poštmistra a pak vystrašeného Chlopova, který se sotva zmůže na slovo. Chlestakov si od každého „půjčuje“.",
+        "Zemljanika využije chvíle a udává ostatní: poštmistr nic nedělá, soudce jezdí jen na hony a Dobčinského děti jsou mu nápadně podobné, Chlopov je prý horší než jakobín. Pak také dá peníze.",
+        "Přijdou Bobčinskij a Dobčinskij a dohromady seženou jen pár desítek rublů. Dobčinskij prosí, aby jeho nejstarší syn, narozený před svatbou, mohl být uznán za legitimního.",
+        "Bobčinskij má jen jednu prosbu: ať Chlestakov v Petrohradu řekne všem šlechticům, senátorům a admirálům – a kdyby se naskytlo, i carovi –, že v tomhle městě žije Petr Ivanovič Bobčinskij.",
+        "Chlestakovovi konečně dojde, že ho mají za vysokého úředníka. Napíše posměšný dopis příteli Trjapičkinovi do Petrohradu a všechny úředníky v něm vylíčí.",
+        "Osip naléhá, ať co nejdřív zmizí, než se pravda provalí. Chlestakov souhlasí a dá zapřáhnout.",
+        "Přijdou kupci se stížnostmi na hejtmana: bere jim zboží na šaty pro ženu, vymáhá dary a jmeniny slaví dvakrát do roka. Chlestakov si od nich vezme peníze; Osip sebere i zbytek darů, a dokonce provázek – „i provázek se na cestě hodí“.",
+        "Za ním chodí i zámečnice, jejímuž muži neprávem oholili hlavu a poslali ho na vojnu, a poddůstojnická vdova, kterou strážníci zbičovali. Nikdo jim nepomůže.",
+        "Chlestakov se dvoří Marje, pak klečí před její matkou a vyznává jí lásku. Když je přistihne Marja, okamžitě požádá o ruku ji. Hejtman je štěstím bez sebe a dá jim požehnání.",
+        "Chlestakov oznámí, že musí na den ke strýci, a od hejtmana si ještě „půjčí“ další peníze. Odjíždí v nejlepší trojce s kobercem, za doprovodu celé rodiny, a slibuje brzký návrat."
+      ],
+      "klic": "Vyvrcholení korupce: úplatky gradují. Chlestakov se z nedorozumění stává vědomým podvodníkem – ale jen proto, že mu to všichni nabízejí."
+    },
+    {
+      "cast": "5. dějství – pokoj v hejtmanově domě",
+      "souhrn": "Hejtman slaví a vysmívá se lidem z města. Pak přijde dopis, pravda vyjde najevo – a ohlásí se skutečný revizor.",
+      "shrnuti": [
+        "Hejtman s Annou slaví zasnoubení. Sní o Petrohradu, o generálské hodnosti a o tom, jak budou žít ve velkém. Anna si představuje nejlepší dům ve městě.",
+        "Hejtman si dá zavolat kupce, kteří si na něj stěžovali, a vyhrožuje jim. Klečí před ním a prosí o odpuštění; on jim „milostivě“ odpustí, ale chce dary na svatbu.",
+        "Přicházejí úředníci a měšťané s gratulacemi – podlézaví, ale i závistiví. Mezi hosty jsou i Korobkin a Rastakovskij s manželkami. Anna se nad všechny povyšuje.",
+        "Přiběhne poštmistr s otevřeným Chlestakovovým dopisem a vyhrkne: revizor nebyl revizor! Hejtman zuří, že dopis otevřel, ale nakonec se čte nahlas.",
+        "V dopise Chlestakov popisuje, jak ho všichni považovali za vysokého úředníka. Každého vylíčí posměšně – hejtmana jako hloupého jako šedivý valach, Zemljaniku jako „prase v jarmulce“. Ostatní se smějí, dokud čtenář nedojde k popisu toho, kdo zrovna předčítá – pak dopis předává dál.",
+        "Dohonit Chlestakova nejde: jede s nejlepšími koňmi, které mu hejtman sám zajistil.",
+        "Hejtman je zničený: on, který napálil tři gubernátory a nejprohnanější kupce, se nechal napálit „cucákem“. Bojí se, že je nějaký pisálek zesměšní v komedii.",
+        "Obrací se rovnou do hlediště: „Čemu se smějete? Sami sobě se smějete!“ – smích publika se obrací proti němu samému.",
+        "Všichni hledají viníka a nakonec svalí vinu na Bobčinského a Dobčinského, kteří se vzájemně obviňují.",
+        "Vstoupí četník: z Petrohradu přijel skutečný úředník a chce je všechny okamžitě vidět. Následuje němá scéna – postavy ztuhnou v předepsaných pózách jako sochy a scéna podle Gogolovy poznámky trvá skoro minutu a půl, než spadne opona."
+      ],
+      "klic": "Peripetie a katastrofa: rámec dvou dopisů se uzavírá. Kruhová kompozice – všechno začíná znovu, tentokrát se skutečným revizorem."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Nikolaj Vasiljevič Gogol (1809–1852), ruský spisovatel a dramatik ukrajinského původu.",
+      "Pracoval krátce jako úředník v Petrohradu – byrokracii znal zevnitř.",
+      "Námět Revizora mu prý dal Puškin.",
+      "Po kritice hry odjel na řadu let do ciziny (hlavně Itálie). Na konci života upadl do náboženské krize a spálil druhý díl Mrtvých duší.",
+      "Gogol k Revizorovi později napsal i vysvětlující texty a nabídl alegorický výklad: město jako lidská duše, úředníci jako vášně a skutečný revizor jako svědomí, které jednou přijde."
+    ],
+    "dalsi_dila": [
+      "Mrtvé duše (román)",
+      "Petrohradské povídky – Plášť, Nos",
+      "Taras Bulba",
+      "Večery na samotě u Dikaňky",
+      "Ženitba (komedie)"
+    ],
+    "doba": [
+      "Carské Rusko za Mikuláše I. – absolutismus, cenzura, obrovská a zkorumpovaná byrokracie.",
+      "Stále platí nevolnictví (zrušeno až 1861).",
+      "Hra měla premiéru 1836 v Petrohradu, prý na ní byl i car a hru povolil.",
+      "Ve stejné době v Rusku: Puškin, Lermontov – zakladatelé moderní ruské literatury. V Čechách probíhá národní obrození (Tyl, Mácha – Máj vychází 1836, stejně jako Revizor)."
+    ],
+    "smer": "Kritický realismus – zobrazuje skutečnost pravdivě a zároveň kritizuje nešvary společnosti. Gogol bývá považován za jednoho ze zakladatelů ruského realismu.",
+    "podobna_dila": [
+      {
+        "autor": "A. S. Puškin",
+        "dilo": "Evžen Oněgin"
+      },
+      {
+        "autor": "M. J. Lermontov",
+        "dilo": "Hrdina naší doby"
+      },
+      {
+        "autor": "Molière",
+        "dilo": "Lakomec (komedie charakterů)"
+      },
+      {
+        "autor": "Honoré de Balzac",
+        "dilo": "Otec Goriot (kritický realismus)"
+      },
+      {
+        "autor": "Karel Havlíček Borovský",
+        "dilo": "satira na úřady a cenzuru (Křest svatého Vladimíra) – Havlíček se v Rusku seznámil s ruskou literaturou a Gogolem byl ovlivněn"
+      }
+    ]
+  },
+  "smysl_dila": "Gogol se nesměje jednomu městu, ale celému systému – korupci, strachu z nadřízených a pokrytectví. Hejtmanova otázka k divákům ukazuje, že v postavách se má poznat každý. Nikdo z města se nepoučí, pouze se bojí, že ho chytí.",
+  "rychle_opakovani": [
+    "Drama, satirická komedie, 5 dějství, kritický realismus (1836)",
+    "Záměna osob: bezvýznamný Chlestakov = domnělý revizor",
+    "Témata: korupce, strach, pokrytectví, lež",
+    "Kompozice: chronologická, kruhová, rámec dvou dopisů, němá scéna",
+    "Žádná kladná postava – kladnou postavou je smích",
+    "Mluvící jména, hyperbola, promluvy stranou, situační i charakterová komika, groteska",
+    "Klíčová věta: Sami sobě se smějete!"
+  ],
+  "kviz": [
+    {
+      "otazka": "Jaký je literární druh a žánr Revizora?",
+      "moznosti": [
+        "Epika, román",
+        "Drama, komedie",
+        "Drama, tragédie",
+        "Lyrika, satira"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Proč Chlestakov uvízl v hostinci?",
+      "moznosti": [
+        "Čekal na revizora",
+        "Prohrál peníze v kartách",
+        "Byl tam poslán z Petrohradu na kontrolu",
+        "Rozbil se mu kočár"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdo první prohlásí, že mladík v hostinci je revizor?",
+      "moznosti": [
+        "Hejtman",
+        "Poštmistr",
+        "Bobčinskij a Dobčinskij",
+        "Osip"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jak se úředníci dozví pravdu?",
+      "moznosti": [
+        "Chlestakov se přizná",
+        "Poštmistr otevře jeho dopis",
+        "Osip to prozradí",
+        "Přijede skutečný revizor a řekne to"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak hra končí?",
+      "moznosti": [
+        "Hejtman je zatčen",
+        "Chlestakov se vrátí a vezme si Marju",
+        "Němou scénou po ohlášení skutečného revizora",
+        "Svatbou"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Ke kterému literárnímu směru Revizor patří?",
+      "moznosti": [
+        "Romantismus",
+        "Kritický realismus",
+        "Naturalismus",
+        "Klasicismus"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Čím bere úplatky soudce Ljapkin-Ťapkin?",
+      "moznosti": [
+        "Zlatem",
+        "Chrtími štěňaty",
+        "Vínem",
+        "Pozemky"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "O čem se hejtmanovi zdálo před příjezdem „revizora“?",
+      "moznosti": [
+        "O vlcích",
+        "O dvou podivných krysách",
+        "O carovi",
+        "O požáru"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Komu Chlestakov píše dopis, který ho prozradí?",
+      "moznosti": [
+        "Otci",
+        "Osipovi",
+        "Příteli Trjapičkinovi",
+        "Hejtmanovi"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Kdo z úředníků udává ostatní?",
+      "moznosti": [
+        "Zemljanika",
+        "Chlopov",
+        "Špekin",
+        "Ljapkin-Ťapkin"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "Jaký typ kompozice hra má?",
+      "moznosti": [
+        "Retrospektivní",
+        "Rámcová a kruhová, chronologický děj",
+        "Paralelní",
+        "Řetězová"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co dělá Chlestakov se zasnoubením s Marjou?",
+      "moznosti": [
+        "Vezme si ji",
+        "Odjede a slíbí návrat, který nesplní",
+        "Odmítne ji",
+        "Vezme si Annu"
+      ],
+      "spravne": 1
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Hra se jmenuje Revizor, ale skutečný revizor se v ní vůbec neobjeví – jen je na konci ohlášen. Hlavní „postavou“ je tedy strach z něj. Chlestakov je revizorem jen v hlavách úředníků.",
+    "body": [
+      {
+        "tema": "Je Chlestakov podvodník?",
+        "text": "Ne v pravém slova smyslu. Podvod vytvoří úředníci sami – vlastním strachem a špatným svědomím. Chlestakov jen hraje roli, kterou mu přidělili."
+      },
+      {
+        "tema": "Proč není v díle kladná postava?",
+        "text": "Gogol sám říkal, že jedinou kladnou postavou je smích. Divák nemá s kým soucítit, a tak se musí podívat na sebe."
+      },
+      {
+        "tema": "Co znamená němá scéna?",
+        "text": "Trest, který teprve přijde. Postavy ztuhnou a nevíme, co bude dál – hra nekončí rozuzlením, ale strachem. Zároveň je to kruh: všechno začne znovu."
+      },
+      {
+        "tema": "Aktuálnost dnes",
+        "text": "Korupce, podlézání nadřízeným, kosmetické úpravy před kontrolou (Potěmkinovy vesnice) – témata platí v každé době a každém úřadě."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Chlestakovovo vychloubání",
+      "kde": "3. dějství – opilý Chlestakov v hejtmanově domě (výstup se 35 000 kurýry, melounem a polévkou z Paříže)",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "3. dějství. Chlestakov se v nemocnici najedl a napil, hejtman ho přivedl domů. Úředníci i hejtmanova rodina ho považují za revizora; on si to ještě úplně neuvědomuje, ale vychutnává si pozornost."
+        },
+        {
+          "q": "Jaký je hlavní jazykový prostředek a jaký má účinek?",
+          "a": "Hyperbola (nadsázka) a gradace – lži jsou čím dál větší a nesmyslnější. Komický účinek: divák ví, že lže, posluchači na jevišti mu věří."
+        },
+        {
+          "q": "Jak úryvek charakterizuje Chlestakova i ostatní?",
+          "a": "Chlestakov je marnivý a lehkomyslný, lže bez plánu. Úředníci jsou tak vystrašení, že nedokážou rozpoznat ani zjevný nesmysl – jejich strach je silnější než rozum."
+        },
+        {
+          "q": "Jaké typy promluv se tu objevují?",
+          "a": "Převažuje Chlestakovův skoro monolog, přerušovaný krátkými replikami ostatních; scénické poznámky popisují, jak se úředníci třesou."
+        }
+      ]
+    },
+    {
+      "nazev": "Setkání v hostinci",
+      "kde": "2. dějství – hejtman poprvé přichází za Chlestakovem",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "2. dějství. Bobčinskij a Dobčinskij přesvědčili hejtmana, že mladík v hostinci je revizor. Chlestakov je bez peněz a hostinský mu nechce dávat najíst."
+        },
+        {
+          "q": "V čem spočívá komika scény?",
+          "a": "Situační komika založená na záměně (qui pro quo): oba se navzájem bojí. Chlestakov si myslí, že ho jdou zatknout, hejtman, že ho revizor odhalil. Promluvy stranou ukazují divákovi, co si kdo opravdu myslí."
+        },
+        {
+          "q": "Jak se tu projevuje hejtman?",
+          "a": "Je vyděšený, ale okamžitě se snaží situaci zvládnout jako vždy – úplatkem, i když ho nazývá půjčkou."
+        }
+      ]
+    },
+    {
+      "nazev": "Čtení dopisu a závěr",
+      "kde": "5. dějství – poštmistr čte Chlestakovův dopis, hejtmanův výstup a němá scéna",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "5. dějství. Chlestakov odjel, hejtman slaví zasnoubení dcery a sní o kariéře. Poštmistr přinese otevřený dopis a pravda vyjde najevo."
+        },
+        {
+          "q": "Jaký význam má oslovení diváků?",
+          "a": "Hejtman ruší hranici mezi jevištěm a hledištěm – smích diváků se obrací proti nim. Vyjadřuje hlavní myšlenku díla: v postavách se má poznat každý."
+        },
+        {
+          "q": "Co vyjadřuje němá scéna?",
+          "a": "Šok a strach z trestu, který teprve přijde. Kruhová kompozice – vše začíná znovu. Groteskní obraz: postavy zkamení jako sochy."
+        },
+        {
+          "q": "Jaké jazykové prostředky převažují?",
+          "a": "Expresivní výrazy, nadávky, zvolání a řečnické otázky – hejtmanův vztek a ponížení."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Proč se hra jmenuje Revizor, když skutečný revizor nevystoupí?",
+      "a": "Hlavním hybatelem děje je strach z revizora, ne revizor sám. Chlestakov je revizorem jen v hlavách vyděšených úředníků."
+    },
+    {
+      "q": "Jaký je rozdíl mezi situační a charakterovou komikou? Uveď příklady z díla.",
+      "a": "Situační vzniká ze zápletky (záměna v hostinci, dopis), charakterová z vlastností postav (Chlestakovova chvástavost, Bobčinskij a Dobčinskij)."
+    },
+    {
+      "q": "Proč je Revizor dílem kritického realismu?",
+      "a": "Realisticky zobrazuje ruskou společnost a úřednictvo a zároveň ji ostře kritizuje – korupci, strach a pokrytectví."
+    },
+    {
+      "q": "Jak bys porovnal Revizora s jinou komedií?",
+      "a": "Např. s Molièrovým Lakomcem: oba jsou komedie charakterů, ale Molière zesměšňuje jednu vlastnost jednoho člověka, Gogol celý společenský systém."
+    },
+    {
+      "q": "Proč hra působila v Rusku tak provokativně?",
+      "a": "Ukazovala zkažené carské úřednictvo bez jediné kladné postavy. Konzervativní kritika Gogola napadla, on pak odjel do ciziny."
+    }
+  ]
+}
