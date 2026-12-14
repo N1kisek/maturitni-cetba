@@ -1,0 +1,611 @@
+{
+  "id": "povidky-malostranske",
+  "nazev": "Povídky malostranské",
+  "autor": "Jan Neruda",
+  "rok_vydani": 1878,
+  "zeme": "Čechy (Rakousko-Uhersko)",
+  "obdobi": "Česká literatura 2. poloviny 19. století – generace májovců",
+  "zakladni": {
+    "literarni_druh": "Epika",
+    "literarni_zanr": "Soubor povídek (13 povídek)",
+    "literarni_forma": "Próza; povídky různé délky, od krátkých črt po delší novelu (Týden v tichém domě)",
+    "smer": "Realismus (s prvky humoru, ironie a sentimentu)",
+    "motto": "Povídky vycházely časopisecky od 60. let, souborně vyšly koncem roku 1877 s letopočtem 1878."
+  },
+  "analyza": {
+    "tema": "Obraz života obyčejných lidí na pražské Malé Straně v první polovině 19. století. Neruda s humorem i soucitem líčí malé měšťany, podivíny a chudé – jejich drby, malost, ale i dobrotu a tragické osudy. Často ukazuje, jak zlý jazyk a lhostejnost společnosti dokážou zničit člověka.",
+    "motivy": [
+      "Malá Strana a její domy a hostince",
+      "maloměšťáctví, drby a pomluvy",
+      "podivíni a lidé na okraji",
+      "chudoba a soucit",
+      "láska, sňatky a věno",
+      "stáří a samota",
+      "smrt a pohřby",
+      "dětství a vzpomínky",
+      "humor a ironie"
+    ],
+    "casoprostor": {
+      "misto": "Malá Strana v Praze – domy, dvorky, pavlače, hostince (např. U Tří lilií), chrám sv. Víta, hřbitov.",
+      "cas": "Zhruba 30.–50. léta 19. století, doba Nerudova dětství a mládí (např. 1840 u pana Vorla, 1849 u chlapecké vzpoury)."
+    },
+    "kompozice": {
+      "popis": "Soubor 13 samostatných povídek, které spojuje prostředí (Malá Strana), doba a vypravěč. Některé postavy a místa se opakují. Kniha začíná nejdelší povídkou Týden v tichém domě a končí Figurkami. Povídky se liší formou: er-forma, ich-forma (vzpomínky vypravěče), deník (Figurky). Děj jednotlivých povídek je chronologický.",
+      "struktura": [
+        {
+          "faze": "Obraz celé komunity",
+          "kde": "Týden v tichém domě",
+          "co": "Nejdelší povídka – týden ze života obyvatel jednoho domu: sňatky, nemoci, drby."
+        },
+        {
+          "faze": "Podivíni a lidé na okraji",
+          "kde": "Přivedla žebráka na mizinu, Jak si nakouřil pan Vorel pěnovku, O měkkém srdci paní Rusky, Hastrman, Doktor Kazisvět",
+          "co": "Lidé, kteří se odlišují, a jak s nimi zachází okolí – často krutě."
+        },
+        {
+          "faze": "Láska a stáří",
+          "kde": "Pan Ryšánek a pan Schlegl, Psáno o letošních Dušičkách, U Tří lilií",
+          "co": "Láska, žárlivost, věrnost a samota."
+        },
+        {
+          "faze": "Vzpomínky na dětství a mládí",
+          "kde": "Svatováclavská mše, Jak to přišlo, že dne 20. srpna…, Večerní šplechty",
+          "co": "Vypravěč vzpomíná na své dětství a studentská léta, často s humorem."
+        },
+        {
+          "faze": "Pohled zvenčí",
+          "kde": "Figurky",
+          "co": "Deník mladého koncipienta, který Malou Stranu pozoruje jako nově příchozí."
+        }
+      ]
+    },
+    "vypravec": "Střídá se er-forma (vypravěč nad dějem) a ich-forma – v řadě povídek vypráví sám autor jako dítě nebo mladík (Svatováclavská mše, Jak to přišlo…, Večerní šplechty, U Tří lilií). Figurky jsou psané jako deník. Vypravěč je pozorovatel s humorem, ironií i soucitem.",
+    "typy_promluv": [
+      "pásmo vypravěče – popisy Malé Strany a postav",
+      "dialog – živé rozhovory sousedů, drby",
+      "vzpomínkové vyprávění v ich-formě",
+      "deníkové záznamy – Figurky",
+      "přímá řeč s hovorovými výrazy – charakterizuje postavy",
+      "autorský komentář – ironické poznámky vypravěče"
+    ],
+    "jazyk": {
+      "popis": "Převážně spisovný jazyk, ale v přímé řeči hovorové a lidové výrazy a germanismy, jak se tehdy na Malé Straně mluvilo. Úsporný, výstižný styl s humorem a ironií. Neruda byl fejetonista, proto je styl živý a přirozený.",
+      "prostredky": [
+        {
+          "nazev": "Humor a ironie",
+          "priklad": "Chlapci v povídce Jak to přišlo… chtějí „rozbořit Rakousko“ a vzpoura ztroskotá na opilém hokynáři."
+        },
+        {
+          "nazev": "Hovorové výrazy a germanismy",
+          "priklad": "Řeč malostranských sousedů – přirozená, s německými slovy, jak se v Praze mluvilo."
+        },
+        {
+          "nazev": "Charakteristika přímá i nepřímá",
+          "priklad": "Pan Rybář a jeho zelený kabát s dlouhými šosy – podle něj dostane přezdívku Hastrman."
+        },
+        {
+          "nazev": "Kontrast",
+          "priklad": "Taneční zábava U Tří lilií a bouřka, radost a smrt v jedné noci."
+        },
+        {
+          "nazev": "Přezdívky",
+          "priklad": "Hastrman, Doktor Kazisvět – lidé dostávají přezdívky podle vzhledu nebo pověsti."
+        },
+        {
+          "nazev": "Sentiment (dojemnost)",
+          "priklad": "Slečna Mára nosí každé Dušičky věnce na hroby dvou mužů, kteří ji milovali."
+        },
+        {
+          "nazev": "Pointa",
+          "priklad": "Doktor Kazisvět: „nebožtík“ vypadne z rakve živý – nečekaný obrat."
+        },
+        {
+          "nazev": "Detailní popis prostředí",
+          "priklad": "Domy, pavlače, krámky a hostince Malé Strany – realistické zachycení místa."
+        },
+        {
+          "nazev": "Satira",
+          "priklad": "Paní Ruska a její „měkké srdce“ – název je ironický, ve skutečnosti mrtvé pomlouvá."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Vypravěč (Jan Neruda)",
+      "role": "hlavni",
+      "popis": "V části povídek vystupuje sám autor – jako malý chlapec, student nebo mladý muž z Malé Strany.",
+      "povaha": "Zvídavý, citlivý, vnímavý pozorovatel s humorem a smyslem pro detail.",
+      "vyvoj": "Povídky ukazují jeho cestu od dětství (Svatováclavská mše, vzpoura v roce 1849) ke studentským letům (Večerní šplechty)."
+    },
+    {
+      "jmeno": "Pan Vojtíšek",
+      "role": "hlavni",
+      "popis": "Žebrák z Malé Strany (Přivedla žebráka na mizinu). Čistotný, tichý a oblíbený, sám nežebrá – lidé mu dávají sami.",
+      "povaha": "Dobrý, skromný a pokorný člověk.",
+      "vyvoj": "Odmítne sňatek s jinou žebračkou a ta z pomsty roznese, že je bohatý. Lidé mu přestanou dávat a on v zimě zemře v bídě."
+    },
+    {
+      "jmeno": "Pan Vorel",
+      "role": "hlavni",
+      "popis": "Nový krupař, který si na Malé Straně otevře krám (Jak si nakouřil pan Vorel pěnovku).",
+      "povaha": "Snaživý a dobrosrdečný, ale pro místní cizinec.",
+      "vyvoj": "Aby zapadl, kouří pěnovou dýmku. Kouř načichne do mouky, sousedé ho pomluví a přestanou chodit. Zkrachuje a oběsí se."
+    },
+    {
+      "jmeno": "Paní Ruska",
+      "role": "vedlejsi",
+      "popis": "Vdova, která chodí na pohřby cizích lidí (O měkkém srdci paní Rusky).",
+      "povaha": "Na oko soucitná, ve skutečnosti pomlouvačná – u rakví pláče a přitom zesnulé pomlouvá.",
+      "vyvoj": "Úřady jí chození na pohřby zakážou. Přestěhuje se proto tam, kudy chodí pohřební průvody."
+    },
+    {
+      "jmeno": "Pan Rybář (Hastrman)",
+      "role": "vedlejsi",
+      "popis": "Podivín v zeleném kabátě s dlouhými šosy, sbírá kameny, které považuje za drahokamy.",
+      "povaha": "Tichý, plachý, žije ve svém světě.",
+      "vyvoj": "Profesor mu řekne, že kameny jsou bezcenné, a Rybář je chce vyhodit. Příbuzný ho přesvědčí, že pro něj mají cenu."
+    },
+    {
+      "jmeno": "Doktor Heribert (Kazisvět)",
+      "role": "vedlejsi",
+      "popis": "Lékař, ke kterému nikdo nechodí.",
+      "povaha": "Podivínský, uzavřený, ale schopný.",
+      "vyvoj": "Při pohřbu pana Schepelera upadne rakev a ukáže se, že nebožtík žije. Heribert ho vyléčí – příbuzní přijdou o dědictví a dají mu přezdívku Kazisvět."
+    },
+    {
+      "jmeno": "Pan Ryšánek a pan Schlegl",
+      "role": "vedlejsi",
+      "popis": "Dva starší páni, kteří jedenáct let sedí v hostinci u jednoho stolu a nepromluví spolu.",
+      "povaha": "Hrdí a tvrdohlaví.",
+      "vyvoj": "Kdysi milovali stejnou ženu, vzala si Schlegla. Po letech je usmíří maličkost – tabák."
+    },
+    {
+      "jmeno": "Slečna Mára",
+      "role": "vedlejsi",
+      "popis": "Osamělá žena (Psáno o letošních Dušičkách), o kterou se kdysi ucházeli dva přátelé.",
+      "povaha": "Věrná a tichá.",
+      "vyvoj": "Oba nápadníci se jí vzdali a později zemřeli (pan Rechner a pan Cibulka). Každé Dušičky nosí věnce na jejich hroby."
+    },
+    {
+      "jmeno": "Krumlovský",
+      "role": "vedlejsi",
+      "popis": "Mladý advokátní koncipient, autor deníku ve Figurkách. Na Malou Stranu se přistěhuje do podnájmu.",
+      "povaha": "Pozorný, trochu ironický, nesmělý v lásce.",
+      "vyvoj": "Pozoruje sousedy, zamiluje se do slečny Otylie, ale nevyzná se jí. Kvůli bytné se dostane do konfliktu a nakonec dům opustí."
+    },
+    {
+      "jmeno": "Obyvatelé tichého domu",
+      "role": "vedlejsi",
+      "popis": "Týden v tichém domě: rodina Bavorových se synem Václavem, domácí s dcerami Matyldou a Valentinou, pan Loukota, slečna Josefinka, nemocná slečna Žanynka a další.",
+      "povaha": "Typičtí malostranští sousedé – zvědaví, drbající, starostliví i dobrosrdeční.",
+      "vyvoj": "Během jednoho týdne řeší sňatky, nemoci a smrt."
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Žebračka",
+      "k": "Pan Vojtíšek",
+      "vztah": "pomluví ho z pomsty"
+    },
+    {
+      "od": "Sousedé",
+      "k": "Pan Vorel",
+      "vztah": "berou ho jako cizince, pomlouvají ho"
+    },
+    {
+      "od": "Pan Ryšánek",
+      "k": "Pan Schlegl",
+      "vztah": "soupeři v lásce, po letech usmíření"
+    },
+    {
+      "od": "Doktor Heribert",
+      "k": "Pan Schepeler",
+      "vztah": "zachrání ho před pohřbením zaživa"
+    },
+    {
+      "od": "Krumlovský",
+      "k": "Otylie",
+      "vztah": "tajně ji miluje"
+    },
+    {
+      "od": "Slečna Mára",
+      "k": "Rechner a Cibulka",
+      "vztah": "nosí věnce na jejich hroby"
+    }
+  ],
+  "dej_uvod": {
+    "text": "Malá Strana pod Pražským hradem v první polovině 19. století – svět úzkých uliček, starých domů, hostinců a krámků, kde se všichni znají. Neruda tu vyrostl a v povídkách se do svého dětství a mládí vrací. Nejde o jeden příběh, ale o 13 povídek o sousedech, podivínech a chudých lidech. Spojuje je místo, doba a pohled vypravěče, který se směje i soucítí.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Malá Strana v Praze – domy, hostince, krámky, katedrála sv. Víta"
+      },
+      {
+        "k": "Kdy",
+        "v": "Asi 30.–50. léta 19. století"
+      },
+      {
+        "k": "Kdo",
+        "v": "Malostranští měšťané, podivíni, chudí lidé a vypravěč sám"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "Uzavřená komunita, kde se všechno ví a všechno se rozdrbe"
+      },
+      {
+        "k": "O co jde",
+        "v": "Drobné i tragické osudy obyčejných lidí – a síla pomluv a lhostejnosti"
+      }
+    ]
+  },
+  "dej_deleni": "Kniha má 13 povídek. Pro přehlednost jsou tu seskupené podle témat, ne podle pořadí v knize (kniha začíná Týdnem v tichém domě a končí Figurkami).",
+  "dej": [
+    {
+      "cast": "Týden v tichém domě",
+      "souhrn": "Nejdelší povídka: týden ze života obyvatel jednoho malostranského domu.",
+      "shrnuti": [
+        "Děj se odehrává v jednom domě na Malé Straně během jednoho týdne.",
+        "V domě bydlí rodina Bavorových se synem Václavem, domácí pán s paní a dcerami Matyldou a Valentinou, pan Loukota, slečna Josefinka, nemocná slečna Žanynka a další.",
+        "Paní Bavorová je hokynářka a ráda vykládá sny.",
+        "Domácí řeší, jak výhodně provdat dcery Matyldu a Valentinu – sňatky jsou otázkou peněz a postavení.",
+        "Sousedé se navzájem pozorují, poslouchají za dveřmi a drbou.",
+        "Vedle sebe se odehrávají zásnuby, svatební plány, nemoc i smrt.",
+        "Dům je „tichý“ jen zvenku – uvnitř je plný starostí, lásek a zklamání.",
+        "Povídka ukazuje Malou Stranu v malém: celý svět v jednom domě."
+      ],
+      "klic": "Obraz celé komunity. Zavádí hlavní témata knihy: maloměšťáctví, drby, sňatky a peníze, stáří a smrt."
+    },
+    {
+      "cast": "Podivíni a lidé na okraji",
+      "souhrn": "Pět povídek o lidech, kteří se liší – a o tom, jak s nimi zachází okolí.",
+      "shrnuti": [
+        "Přivedla žebráka na mizinu: pan Vojtíšek je tichý, čistotný žebrák, kterému lidé rádi dávají.",
+        "Odmítne sňatek s jinou žebračkou a ta z pomsty roznese, že je ve skutečnosti bohatý. Lidé mu přestanou dávat a on v zimě zemře v bídě.",
+        "Jak si nakouřil pan Vorel pěnovku: nový krupař si otevře krám, ale sousedé ho berou jako cizince.",
+        "Aby zapadl, kouří pěnovou dýmku. Kouř načichne do mouky, lidé ho pomluví a nikdo k němu nechodí. Pan Vorel zkrachuje a oběsí se v krámě.",
+        "O měkkém srdci paní Rusky: vdova chodí na cizí pohřby, pláče u rakví a přitom mrtvé pomlouvá.",
+        "Úřady jí to zakážou – a ona se přestěhuje k bráně, kudy chodí všechny pohřební průvody.",
+        "Hastrman: pan Rybář v zeleném kabátě sbírá kameny, o kterých si myslí, že jsou drahokamy. Když se dozví, že jsou bezcenné, chce se jich zbavit, ale příbuzný mu je pomůže uchovat.",
+        "Doktor Kazisvět: lékař Heribert, ke kterému nikdo nechodí, potká pohřeb pana Schepelera. Rakev upadne a „nebožtík“ žije.",
+        "Heribert ho vyléčí. Příbuzní, kteří se těšili na dědictví, ho nazvou Kazisvětem."
+      ],
+      "klic": "Nejsilnější kritika malostranské společnosti: pomluva zabije Vojtíška i Vorla. Neruda soucítí s outsidery a ironizuje maloměšťáky."
+    },
+    {
+      "cast": "Láska a stáří",
+      "souhrn": "Tři povídky o lásce – vytrvalé, ztracené i krátké a smutné.",
+      "shrnuti": [
+        "Pan Ryšánek a pan Schlegl: dva páni jedenáct let sedí v hostinci u jednoho stolu a nepromluví spolu ani slovo.",
+        "Kdysi milovali stejnou ženu; vzala si pana Schlegla. Po letech je kvůli maličkosti (tabáku) dá dohromady rozhovor a usmíří se.",
+        "Psáno o letošních Dušičkách: o osamělou slečnu Máru se kdysi ucházeli dva přátelé, pan Rechner a pan Cibulka.",
+        "Oba se jí vzdali a ona zůstala sama. Oba pak brzy po sobě zemřeli.",
+        "Slečna Mára každé Dušičky nosí věnce na oba hroby.",
+        "U Tří lilií: mladý vypravěč je na taneční zábavě v hostinci U Tří lilií a zalíbí se mu dívka.",
+        "Za bouřky se spolu v noci sblíží.",
+        "Ukáže se, že dívce té noci zemřela matka – láska a smrt se setkají v jediné noci."
+      ],
+      "klic": "Neruda ukazuje lásku bez romantických iluzí: hrdost, oběť, samota, smyslnost a smrt."
+    },
+    {
+      "cast": "Vzpomínky na dětství a mládí",
+      "souhrn": "Tři povídky, ve kterých vypravěč sám vzpomíná na své dětství a studentská léta.",
+      "shrnuti": [
+        "Svatováclavská mše: malý chlapec slyšel, že o půlnoci se v katedrále sv. Víta zjevuje svatý Václav a slouží mši.",
+        "Nechá se v chrámu zamknout a schová se. Ve tmě dostane strach a hlad, rozpláče se a usne.",
+        "Ráno ho najde matka s tetou, u které měl spát.",
+        "Jak to přišlo, že dne 20. srpna roku 1849… Rakousko nebylo rozbořeno: patnáctiletý vypravěč a jeho kamarádi se rozhodnou svrhnout Rakousko.",
+        "Dají si přezdívky po husitech (Jan Žižka, Prokop Holý…), koupí bambitku a předem zaplatí hokynáři Pohorákovi za střelný prach.",
+        "V den „povstání“ se Pohorák neobjeví – chlapci si myslí, že ho zatkla policie, a utečou. Pohorák se ve skutečnosti opil a usnul.",
+        "Večerní šplechty: student vypravěč s přáteli chodí večer na střechu domu, kouří a povídají si o všem možném, hlavně o dívkách."
+      ],
+      "klic": "Humor a nostalgie. Autobiografické povídky ukazují svět očima dítěte a mladíka – a s ironií i dobu po revoluci 1848."
+    },
+    {
+      "cast": "Figurky",
+      "souhrn": "Deník mladého koncipienta Krumlovského, který Malou Stranu pozoruje jako nově příchozí.",
+      "shrnuti": [
+        "Krumlovský je advokátní koncipient a připravuje se na zkoušky.",
+        "Najde si podnájem na Malé Straně a do deníku si zapisuje, co vidí.",
+        "Pozoruje sousedy jako „figurky“ – každý má své zvyky a podivnosti.",
+        "Zamiluje se do slečny Otylie, ale nikdy jí svůj cit nevyzná.",
+        "Láska ho rozptyluje a nemůže se soustředit na učení.",
+        "Bytná o něj projevuje zájem, on ji ale odmítá. Bytná si najde nadporučíka, se kterým se Krumlovský dostane do konfliktu až k souboji.",
+        "Nakonec se z domu odstěhuje."
+      ],
+      "klic": "Závěrečná povídka v deníkové formě – pohled zvenčí na celý malostranský svět. Uzavírá knihu ironicky i nostalgicky."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Jan Neruda (1834–1891), básník, prozaik, novinář a fejetonista. Narodil se na Malé Straně, v ulici, která dnes nese jeho jméno.",
+      "Pocházel z chudé rodiny – otec měl malý krámek. Studoval práva a filozofii, ale nedokončil.",
+      "Celý život pracoval jako novinář, hlavně v Národních listech. Napsal přes 2000 fejetonů – je považován za zakladatele českého fejetonu.",
+      "Byl vůdčí osobností májovců. Nikdy se neoženil, i když měl vztahy např. s Annou Holinovou a Karolínou Světlou.",
+      "Zemřel v Praze, pohřben je na Vyšehradě."
+    ],
+    "dalsi_dila": [
+      "Hřbitovní kvítí (první sbírka básní)",
+      "Balady a romance",
+      "Písně kosmické",
+      "Prosté motivy",
+      "Zpěvy páteční"
+    ],
+    "doba": [
+      "Povídky se odehrávají v době Nerudova dětství – 30. až 50. léta 19. století, Rakousko, předbřeznová doba a revoluce 1848.",
+      "Psal je v 60.–70. letech, kdy se po pádu Bachova absolutismu (1859) uvolnila politická situace.",
+      "Generace májovců (Neruda, Hálek, Světlá, Arbes) chce psát o současném životě a skutečných lidech.",
+      "Nastupuje realismus: pravdivé zobrazení života, i jeho stinných stránek."
+    ],
+    "smer": "Realismus – pravdivě a kriticky zobrazuje skutečnost, všední život obyčejných lidí, sociální problémy. Neruda k realismu přidává humor, ironii a soucit. Povídky mají blízko k fejetonu a obrázku ze života.",
+    "podobna_dila": [
+      {
+        "autor": "Božena Němcová",
+        "dilo": "Babička (obraz venkovského společenství)"
+      },
+      {
+        "autor": "Karel Poláček",
+        "dilo": "Bylo nás pět (dětství v malém městě)"
+      },
+      {
+        "autor": "Jaroslav Havlíček",
+        "dilo": "Petrolejové lampy (maloměstský svět)"
+      },
+      {
+        "autor": "Jakub Arbes",
+        "dilo": "Svatý Xaverius (Praha, romaneto)"
+      },
+      {
+        "autor": "Charles Dickens",
+        "dilo": "Kronika Pickwickova klubu (humor a postavičky)"
+      }
+    ]
+  },
+  "smysl_dila": "Neruda ukazuje svět malých lidí – směšných i dojemných. Kritizuje maloměšťáctví, pomluvy a lhostejnost, které dokážou zničit člověka (Vojtíšek, Vorel). Zároveň s láskou a nostalgií zachycuje Malou Stranu svého dětství.",
+  "rychle_opakovani": [
+    "Epika, soubor 13 povídek, realismus (1877/1878)",
+    "Malá Strana, 1. polovina 19. století",
+    "Er-forma i ich-forma (autor jako dítě a student), Figurky jako deník",
+    "Témata: maloměšťáctví, drby, outsideři, láska, stáří, smrt",
+    "Tragické: Vojtíšek, pan Vorel; humorné: 20. srpna 1849, Kazisvět",
+    "Humor, ironie, soucit, hovorový jazyk v přímé řeči",
+    "Neruda: májovec, novinář, zakladatel fejetonu"
+  ],
+  "kviz": [
+    {
+      "otazka": "Kde se povídky odehrávají?",
+      "moznosti": [
+        "Na Starém Městě",
+        "Na Malé Straně",
+        "Na Vyšehradě",
+        "V Karlíně"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kolik povídek kniha obsahuje?",
+      "moznosti": [
+        "7",
+        "10",
+        "13",
+        "20"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Ke které literární generaci Neruda patří?",
+      "moznosti": [
+        "Ruchovci",
+        "Lumírovci",
+        "Májovci",
+        "Generace národního obrození"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Co zničí žebráka Vojtíška?",
+      "moznosti": [
+        "Nemoc",
+        "Pomluva, že je bohatý",
+        "Policie",
+        "Krádež"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Proč zkrachuje pan Vorel?",
+      "moznosti": [
+        "Kouř z dýmky načichne do mouky a lidé ho pomluví",
+        "Okradou ho",
+        "Shoří mu krám",
+        "Prodává drahé zboží"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "Proč doktor Heribert dostane přezdívku Kazisvět?",
+      "moznosti": [
+        "Pokazí operaci",
+        "Zachrání „nebožtíka“ a příbuzní přijdou o dědictví",
+        "Rozbije sochu",
+        "Kazí lidem zábavy"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Která povídka je psaná formou deníku?",
+      "moznosti": [
+        "Hastrman",
+        "Figurky",
+        "Večerní šplechty",
+        "Týden v tichém domě"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co chtěl malý chlapec vidět ve Svatováclavské mši?",
+      "moznosti": [
+        "Korunovaci",
+        "Svatého Václava sloužícího mši o půlnoci",
+        "Poklad v katedrále",
+        "Ducha krále Karla IV."
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Proč pan Ryšánek a pan Schlegl spolu léta nemluví?",
+      "moznosti": [
+        "Pohádali se o peníze",
+        "Milovali stejnou ženu",
+        "Jeden udal druhého",
+        "Neznají se"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Ke kterému literárnímu směru povídky patří?",
+      "moznosti": [
+        "Romantismus",
+        "Realismus",
+        "Symbolismus",
+        "Naturalismus"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak dopadne chlapecká vzpoura z 20. srpna 1849?",
+      "moznosti": [
+        "Chlapce zatknou",
+        "Nikdy se neuskuteční – hokynář s prachem se opil",
+        "Vybuchne prach",
+        "Chlapci uprchnou z Prahy"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co dělá paní Ruska?",
+      "moznosti": [
+        "Vykládá karty",
+        "Chodí na cizí pohřby a pomlouvá mrtvé",
+        "Prodává na trhu",
+        "Píše dopisy do novin"
+      ],
+      "spravne": 1
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Název jednoduše říká, co spojuje všech 13 povídek – Malou Stranu. Prostředí je tu skoro hlavní postavou: uzavřený svět, kde se všichni znají, všechno se ví a každý, kdo se liší, je podezřelý.",
+    "body": [
+      {
+        "tema": "Idyla, nebo kritika?",
+        "text": "Obojí. Neruda Malou Stranu miluje a vzpomíná na ni s nostalgií, ale zároveň ukazuje její malost, drby a krutost k cizím a slabým."
+      },
+      {
+        "tema": "Síla pomluvy",
+        "text": "Vojtíšek i Vorel zemřou kvůli tomu, co o nich lidé řeknou. Neruda jako novinář dobře věděl, jakou moc má slovo."
+      },
+      {
+        "tema": "Humor a smutek vedle sebe",
+        "text": "Vedle komických povídek (vzpoura chlapců, Kazisvět) stojí tragické (Vojtíšek, Vorel). Neruda ukazuje život v celé jeho šíři."
+      },
+      {
+        "tema": "Proč je to realismus",
+        "text": "Žádní hrdinové ani romantické zápletky – obyčejní lidé, skutečná místa a všední problémy (peníze, sňatky, stáří, smrt)."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Přivedla žebráka na mizinu",
+      "kde": "Povídka o žebráku Vojtíškovi – pomluva a její následky",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Jedna z povídek o lidech na okraji. Vojtíšek je oblíbený žebrák, odmítne sňatek s žebračkou a ta roznese, že je bohatý. Lidé mu přestanou dávat a on zemře v bídě."
+        },
+        {
+          "q": "Jaké je téma úryvku?",
+          "a": "Síla pomluvy a lhostejnost společnosti. Komunita věří drbu víc než vlastní zkušenosti."
+        },
+        {
+          "q": "Jaký je postoj vypravěče k Vojtíškovi?",
+          "a": "Soucitný. Vojtíšek je dobrý a pokorný, vypravěč ironizuje sousedy, kteří ho nechají zemřít."
+        },
+        {
+          "q": "Jaké jazykové prostředky najdeš?",
+          "a": "Ironie (název: „přivedla žebráka na mizinu“), kontrast dobra a zloby, hovorové výrazy v přímé řeči."
+        }
+      ]
+    },
+    {
+      "nazev": "Jak si nakouřil pan Vorel pěnovku",
+      "kde": "Povídka o krupaři Vorlovi – otevření krámu, dýmka a krach",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Pan Vorel si na Malé Straně otevře krupařský krám. Sousedé ho berou jako cizince; aby zapadl, kouří pěnovku a kouř načichne do zboží."
+        },
+        {
+          "q": "Co povídka vypovídá o malostranské společnosti?",
+          "a": "Je uzavřená a nedůvěřivá k cizím. Pomluva o „zakouřené mouce“ stačí, aby člověka zničila."
+        },
+        {
+          "q": "Jak se mění tón povídky?",
+          "a": "Začíná skoro humorně (nakuřování dýmky), končí tragicky sebevraždou. Kontrast komického a tragického."
+        },
+        {
+          "q": "Jakou formou je povídka vyprávěna?",
+          "a": "Er-forma, vypravěč stojí nad dějem a s ironií komentuje chování sousedů."
+        }
+      ]
+    },
+    {
+      "nazev": "Svatováclavská mše",
+      "kde": "Vzpomínková povídka – chlapec se nechá zamknout v katedrále sv. Víta",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Jedna z autobiografických povídek. Malý vypravěč slyšel, že o půlnoci slouží v katedrále mši svatý Václav, a nechá se v chrámu zamknout."
+        },
+        {
+          "q": "Kdo vypráví a jak?",
+          "a": "Ich-forma – dospělý autor vzpomíná na sebe jako dítě. Vidíme svět dětskýma očima, s humorem a laskavostí."
+        },
+        {
+          "q": "Jaké pocity úryvek zachycuje?",
+          "a": "Dětskou zvědavost, víru v legendy, pak strach, tmu a hlad. Ráno úleva, když ho najde matka."
+        },
+        {
+          "q": "Jakou roli tu má prostředí?",
+          "a": "Temná noční katedrála je pro dítě tajemná a děsivá – detailní popis zesiluje napětí."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Jaké znaky realismu v Povídkách malostranských najdeš?",
+      "a": "Skutečné prostředí (Malá Strana), obyčejní lidé, všední problémy, kritika společnosti (pomluvy, lhostejnost), hovorový jazyk v přímé řeči."
+    },
+    {
+      "q": "Co spojuje jednotlivé povídky?",
+      "a": "Prostředí Malé Strany, doba Nerudova dětství a mládí, vypravěč a jeho pohled (humor, ironie, soucit). Některé postavy a místa se opakují."
+    },
+    {
+      "q": "Jaký je Nerudův vztah k Malé Straně?",
+      "a": "Láskyplný a nostalgický, ale zároveň kritický – vidí její malost, drby a krutost k slabým a cizím."
+    },
+    {
+      "q": "Kdo byli májovci a co chtěli?",
+      "a": "Generace kolem almanachu Máj (1858): Neruda, Hálek, Světlá, Arbes. Navazovali na Máchu, chtěli psát o současném životě a otevřít českou literaturu světu."
+    },
+    {
+      "q": "Porovnej Povídky malostranské s Babičkou.",
+      "a": "Obě díla zachycují uzavřené společenství a vzpomínky na dětství. Němcová idealizuje venkov, Neruda ukazuje město realisticky i s jeho stinnými stránkami."
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "id": "petr-a-lucie",
+  "nazev": "Petr a Lucie",
+  "autor": "Romain Rolland",
+  "rok_vydani": 1920,
+  "zeme": "Francie",
+  "obdobi": "Světová literatura 1. poloviny 20. století – próza o 1. světové válce",
+  "zakladni": {
+    "literarni_druh": "Epika",
+    "literarni_zanr": "Novela (lyrická, psychologická)",
+    "literarni_forma": "Próza; krátká novela členěná do drobných oddílů",
+    "smer": "Realismus s lyrickými a impresionistickými prvky; protiválečná (pacifistická) literatura",
+    "motto": ""
+  },
+  "analyza": {
+    "tema": "Krátká, čistá láska dvou mladých lidí uprostřed 1. světové války. Petr a Lucie se snaží žít ve vlastním světě, mimo válku, ale válka je nakonec zabije. Novela je protest proti nesmyslnosti války, která ničí nevinné.",
+    "motivy": [
+      "první láska",
+      "válka a strach z bombardování",
+      "smrt nevinných",
+      "mládí a nevinnost",
+      "umění (Lucie maluje)",
+      "chudoba a sociální rozdíly",
+      "Paříž – ulice, nábřeží, metro",
+      "jaro jako naděje",
+      "kostel a Velký pátek"
+    ],
+    "casoprostor": {
+      "misto": "Paříž za války – metro, ulice, nábřeží Seiny, Luciin skromný pokojík, okolí Paříže, kostel Saint-Gervais.",
+      "cas": "1. světová válka, jaro 1918 – od lednového náletu na Paříž do Velkého pátku (29. března 1918), kdy dělostřelecký granát zasáhl kostel."
+    },
+    "kompozice": {
+      "popis": "Chronologická kompozice, krátká novela o několika týdnech. Děj je jednoduchý – víc než události jsou důležité pocity a rozhovory milenců. Je zarámován válkou: začíná náletem, při kterém se Petr a Lucie poprvé potkají, a končí granátem, který je zabije. Autor vychází ze skutečné události: na Velký pátek 1918 zasáhl kostel Saint-Gervais granát z německého dálkového děla.",
+      "struktura": [
+        {
+          "faze": "Expozice",
+          "kde": "Nálet na Paříž",
+          "co": "Při bombardování se v metru setkají osmnáctiletý Petr a neznámá dívka. Ze strachu se chytí za ruce."
+        },
+        {
+          "faze": "Kolize",
+          "kde": "Nové setkání",
+          "co": "Petr dívku znovu potká, seznámí se. Lucie je chudá malířka, Petr z měšťanské rodiny a za půl roku musí narukovat."
+        },
+        {
+          "faze": "Krize",
+          "kde": "Rostoucí láska",
+          "co": "Chodí spolu Paříží, svěřují si myšlenky, vytvářejí si vlastní svět. Válka je ale stále blízko."
+        },
+        {
+          "faze": "Peripetie",
+          "kde": "Plány do budoucna",
+          "co": "Vědí, že jejich čas je krátký. Sní o společném životě, i když tuší, že ho mít nebudou."
+        },
+        {
+          "faze": "Katastrofa",
+          "kde": "Velký pátek",
+          "co": "V kostele Saint-Gervais při koncertě zasáhne kostel granát, pilíř se zřítí a oba milence zabije v objetí."
+        }
+      ]
+    },
+    "vypravec": "Vypravěč v er-formě, vševědoucí. Vidí do myšlenek obou postav a vypráví s velkým citem a lyričností. Občas komentuje děj a válku – je slyšet autorův pacifistický postoj.",
+    "typy_promluv": [
+      "pásmo vypravěče – lyrické popisy Paříže a pocitů",
+      "dialog – rozhovory Petra a Lucie, často něžné a hravé",
+      "vnitřní monolog – myšlenky Petra, jeho strach z války",
+      "polopřímá řeč – myšlenky postav splývají s hlasem vypravěče",
+      "autorský komentář – úvahy o válce a jejích obětech",
+      "popisy – impresionistické obrazy města a přírody"
+    ],
+    "jazyk": {
+      "popis": "Spisovný, poetický a citově zabarvený jazyk – lyrizovaná próza. Dlouhé souvětí střídají krátké, úsečné věty. Bohaté popisy světla, barev a nálad (impresionismus). Kontrast něhy a hrůzy války.",
+      "prostredky": [
+        {
+          "nazev": "Kontrast",
+          "priklad": "Něžná láska a jaro proti válce, náletům a smrti. Krása Paříže proti zničení."
+        },
+        {
+          "nazev": "Metafora",
+          "priklad": "Láska jako ostrov nebo úkryt, kam se milenci schovávají před válkou."
+        },
+        {
+          "nazev": "Personifikace",
+          "priklad": "Válka jako netvor, který čeká a nakonec udeří."
+        },
+        {
+          "nazev": "Symbol",
+          "priklad": "Kostel na Velký pátek – oběť nevinných, jako ukřižování Krista. Pilíř, který je pohřbí."
+        },
+        {
+          "nazev": "Epiteton",
+          "priklad": "Bohaté přívlastky v popisech světla a barev Paříže (impresionistické obrazy)."
+        },
+        {
+          "nazev": "Lyrizace",
+          "priklad": "Popisy pocitů a přírody zpomalují děj a připomínají báseň v próze."
+        },
+        {
+          "nazev": "Předznamenání",
+          "priklad": "Od začátku je nad milenci stín války – čtenář tuší, že láska nemůže dopadnout dobře."
+        },
+        {
+          "nazev": "Ironie osudu",
+          "priklad": "Petr se bojí, že zemře na frontě – a zemře v Paříži, v kostele, ještě před odvodem."
+        },
+        {
+          "nazev": "Řečnické otázky a autorské komentáře",
+          "priklad": "Vypravěč se ptá po smyslu války a obětí, které si vybírá."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Petr Aubier",
+      "role": "hlavni",
+      "popis": "Osmnáctiletý mladík z pařížské měšťanské rodiny. Za šest měsíců musí narukovat na frontu.",
+      "povaha": "Citlivý, přemýšlivý, plachý. Válku nenávidí a děsí se jí, cítí se v ní ztracený. Je inteligentní a trochu uzavřený.",
+      "vyvoj": "Díky Lucii se zbaví samoty a strachu a prožije první lásku. Válka mu ale vezme život dřív, než se dostane na frontu."
+    },
+    {
+      "jmeno": "Lucie",
+      "role": "hlavni",
+      "popis": "Chudá mladá dívka, která chtěla studovat malířství. Kvůli penězům musela studia přerušit a živí sebe i matku prodejem obrázků.",
+      "povaha": "Veselá, živá, něžná a statečná. Je praktičtější než Petr a dokáže se radovat z maličkostí i v těžké době.",
+      "vyvoj": "Zamiluje se do Petra a společně si vytvoří svět, ve kterém válka na chvíli neexistuje. Zemře s ním v kostele."
+    },
+    {
+      "jmeno": "Filip Aubier",
+      "role": "vedlejsi",
+      "popis": "Petrův starší bratr, voják na frontě.",
+      "povaha": "Zkušený, válkou poznamenaný.",
+      "vyvoj": "Ukazuje Petrovi, co ho čeká – válka už bratra změnila."
+    },
+    {
+      "jmeno": "Petrovi rodiče",
+      "role": "vedlejsi",
+      "popis": "Zámožná měšťanská rodina.",
+      "povaha": "Starostliví, ale Petrovým pocitům příliš nerozumí.",
+      "vyvoj": "O synově lásce nevědí."
+    },
+    {
+      "jmeno": "Luciina matka",
+      "role": "vedlejsi",
+      "popis": "Chudá žena, pracuje v továrně na výbušniny.",
+      "povaha": "Unavená tvrdou prací a bídou.",
+      "vyvoj": "Ukazuje, jak válka dopadá i na lidi v zázemí."
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Petr",
+      "k": "Lucie",
+      "vztah": "první láska"
+    },
+    {
+      "od": "Lucie",
+      "k": "Petr",
+      "vztah": "miluje ho, maluje jeho portrét"
+    },
+    {
+      "od": "Lucie",
+      "k": "Matka",
+      "vztah": "živí ji prodejem obrázků"
+    },
+    {
+      "od": "Petr",
+      "k": "Filip",
+      "vztah": "mladší bratr vojáka z fronty"
+    },
+    {
+      "od": "Válka",
+      "k": "Petr a Lucie",
+      "vztah": "ohrožuje je a nakonec zabije"
+    }
+  ],
+  "dej_uvod": {
+    "text": "Paříž na začátku roku 1918, čtvrtý rok 1. světové války. Město ostřelují německá letadla a dálková děla, lidé se schovávají v metru. Osmnáctiletý Petr z dobré rodiny ví, že za půl roku musí na frontu, kde už bojuje jeho bratr. Žije osaměle a válku nenávidí. Pak ho jednoho dne při náletu v metru chytí za ruku neznámá dívka.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Paříž – metro, ulice, nábřeží, Luciin pokojík, kostel Saint-Gervais"
+      },
+      {
+        "k": "Kdy",
+        "v": "1. světová válka, od ledna do Velkého pátku (29. března) 1918"
+      },
+      {
+        "k": "Kdo",
+        "v": "Petr Aubier (18 let, měšťanský syn) a Lucie (chudá malířka)"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "Petr má za půl roku narukovat; při náletu se v metru setká s Lucií"
+      },
+      {
+        "k": "O co jde",
+        "v": "Dva mladí lidé se snaží uchránit lásku před válkou"
+      }
+    ]
+  },
+  "dej_deleni": "Novela nemá pojmenované kapitoly, rozdělení podle událostí je jen pro přehlednost.",
+  "dej": [
+    {
+      "cast": "Nálet a první setkání",
+      "souhrn": "Při bombardování Paříže se Petr v metru setká s neznámou dívkou.",
+      "shrnuti": [
+        "Paříž je ve válce už čtvrtý rok. Petr Aubier je osmnáctiletý mladík, který má za šest měsíců narukovat.",
+        "Jeho starší bratr Filip bojuje na frontě. Petr válku nenávidí a cítí se osamělý a bezmocný.",
+        "Během náletu se lidé tlačí v metru. Petr je vyděšený a zmatený.",
+        "Najednou se ho ve tmě chytí za ruku neznámá dívka – stejně vyděšená jako on.",
+        "Chvíli tak stojí, drží se a neříkají nic.",
+        "Když nálet skončí, dívka zmizí v davu. Petr na ni nemůže přestat myslet."
+      ],
+      "klic": "Expozice: láska se rodí uprostřed války a strachu. Gesto podané ruky je symbol – lidská blízkost proti hrůze."
+    },
+    {
+      "cast": "Znovushledání a seznámení",
+      "souhrn": "Petr dívku znovu potká, dozví se, že se jmenuje Lucie, a začnou se scházet.",
+      "shrnuti": [
+        "Petr dívku hledá a nakonec ji znovu potká.",
+        "Dozví se, že se jmenuje Lucie a je chudá. Chtěla studovat malířství, ale kvůli penězům musela přestat.",
+        "Živí sebe i matku tím, že maluje a prodává obrázky. Matka pracuje v továrně na výbušniny.",
+        "Petr je z bohaté měšťanské rodiny – jejich světy jsou úplně jiné.",
+        "Přesto si hned rozumějí. Začnou spolu chodit po Paříži a dlouho si povídají.",
+        "Petr díky Lucii poprvé po dlouhé době cítí radost."
+      ],
+      "klic": "Kolize: dva odlišné světy (bohatý a chudý) se setkávají. Láska překoná sociální rozdíly."
+    },
+    {
+      "cast": "Láska v Paříži",
+      "souhrn": "Petr a Lucie si vytvářejí vlastní svět, ve kterém válka na chvíli neexistuje.",
+      "shrnuti": [
+        "Procházejí se po nábřeží Seiny, parcích a ulicích. Paříž se probouzí do jara.",
+        "Petr chodí k Lucii do skromného pokojíku. Lucie maluje jeho portrét.",
+        "Mluví o umění, o životě, o tom, co by chtěli dělat.",
+        "Lucie je veselá a praktická, Petr zamlklý a vážný – navzájem se doplňují.",
+        "Snaží se na válku nemyslet, ale stále slyší výbuchy a vidí zraněné vojáky.",
+        "Jejich láska je něžná a čistá, plná ostychu."
+      ],
+      "klic": "Krize: láska jako útočiště před válkou. Kontrast jejich malého šťastného světa a velkého zla venku."
+    },
+    {
+      "cast": "Sny o budoucnosti",
+      "souhrn": "Milenci vědí, že jejich čas je krátký, ale přesto sní o společném životě.",
+      "shrnuti": [
+        "Petr si stále víc uvědomuje, že brzy musí na frontu.",
+        "Bratr Filip mu svým chováním ukazuje, jak válka člověka změní.",
+        "Petr a Lucie si slibují věrnost a mluví o tom, jak budou spolu žít.",
+        "Vyrazí na výlet za Paříž, do jarní přírody, kde na chvíli zapomenou na všechno.",
+        "Oba ale tuší, že jejich štěstí je křehké a válka jim ho může vzít.",
+        "Domluví se, že na Velký pátek půjdou spolu do kostela na koncert."
+      ],
+      "klic": "Peripetie: vrchol jejich štěstí a zároveň předtucha konce. Jaro a sny proti blížící se katastrofě."
+    },
+    {
+      "cast": "Velký pátek",
+      "souhrn": "V kostele Saint-Gervais zasáhne koncert granát a Petr s Lucií zahynou v objetí.",
+      "shrnuti": [
+        "Na Velký pátek 1918 jdou Petr a Lucie do kostela Saint-Gervais.",
+        "Poslouchají hudbu a drží se za ruce, šťastní a klidní.",
+        "Německé dálkové dělo ostřeluje Paříž. Granát zasáhne kostel.",
+        "Pilíř se zřítí a pohřbí oba milence v objetí.",
+        "Zemřou spolu, dřív než Petr musel na frontu.",
+        "Kruh se uzavírá: válka, která je svedla dohromady, je i zabije."
+      ],
+      "klic": "Katastrofa: tragický konec a hlavní protiválečná výpověď. Válka zabíjí i ty, kteří s ní nemají nic společného."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Romain Rolland (1866–1944), francouzský prozaik, dramatik, esejista a hudební vědec.",
+      "Učil dějiny umění a hudby na Sorbonně; hudba prostupuje i jeho tvorbu.",
+      "Roku 1915 dostal Nobelovu cenu za literaturu.",
+      "Byl přesvědčený pacifista. Za války žil ve Švýcarsku a v esejích (Nad vřavou) vyzýval k míru, proto ho ve Francii mnozí považovali za zrádce.",
+      "Psal i životopisy velkých osobností – Beethovena, Michelangela, Tolstého."
+    ],
+    "dalsi_dila": [
+      "Jan Kryštof (románová řada o hudebníkovi)",
+      "Dobrý člověk ještě žije (Colas Breugnon)",
+      "Okouzlená duše (román)",
+      "Hra o lásce a smrti (drama)",
+      "Nad vřavou (protiválečné eseje)"
+    ],
+    "doba": [
+      "1. světová válka (1914–1918) – zákopová válka, miliony mrtvých.",
+      "Na jaře 1918 Německo ostřelovalo Paříž obřím dálkovým dělem a letadly. Na Velký pátek 29. 3. 1918 granát zasáhl kostel Saint-Gervais a zabil desítky lidí.",
+      "Po válce vzniká mnoho protiválečných děl – „ztracená generace“.",
+      "Válka zasáhla i zázemí: chudoba, práce žen v muničních továrnách, strach z náletů."
+    ],
+    "smer": "Realismus a psychologická próza s lyrickými prvky. Rolland patří k protiválečné literatuře, která po 1. světové válce ukazuje její nesmyslnost. Na rozdíl od autorů ze zákopů (Remarque) líčí válku z pohledu zázemí.",
+    "podobna_dila": [
+      {
+        "autor": "Erich Maria Remarque",
+        "dilo": "Na západní frontě klid"
+      },
+      {
+        "autor": "Ernest Hemingway",
+        "dilo": "Sbohem, armádo (láska ve válce)"
+      },
+      {
+        "autor": "William Shakespeare",
+        "dilo": "Romeo a Julie (tragická láska mladých)"
+      },
+      {
+        "autor": "Henri Barbusse",
+        "dilo": "Oheň (protiválečný román)"
+      },
+      {
+        "autor": "Jaroslav Hašek",
+        "dilo": "Osudy dobrého vojáka Švejka (válka a její nesmyslnost)"
+      }
+    ]
+  },
+  "smysl_dila": "Válka je nesmyslná a ničí to nejcennější – mladé lidi, lásku a budoucnost. Petr a Lucie nikomu neublížili, přesto zahynou. Rolland ukazuje, že ani láska se před válkou neschová, a vyzývá k míru.",
+  "rychle_opakovani": [
+    "Epika, lyrická psychologická novela, 1920",
+    "Paříž, jaro 1918, 1. světová válka",
+    "Petr (18, měšťan, má narukovat) × Lucie (chudá malířka)",
+    "Seznámení v metru při náletu → zahynou při ostřelování kostela na Velký pátek",
+    "Kontrast lásky a války, lyrizovaná próza",
+    "Er-forma, vševědoucí vypravěč",
+    "Rolland: pacifista, Nobelova cena 1915"
+  ],
+  "kviz": [
+    {
+      "otazka": "Kde se Petr a Lucie poprvé setkají?",
+      "moznosti": [
+        "V kostele",
+        "V metru při náletu",
+        "V muzeu",
+        "Na nábřeží Seiny"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdy se příběh odehrává?",
+      "moznosti": [
+        "1871, prusko-francouzská válka",
+        "Jaro 1918, 1. světová válka",
+        "1940, okupace Paříže",
+        "1789, revoluce"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Proč se Petr bojí budoucnosti?",
+      "moznosti": [
+        "Rodiče ho chtějí oženit",
+        "Za půl roku musí narukovat",
+        "Je vážně nemocný",
+        "Má odjet do Ameriky"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Čím se živí Lucie?",
+      "moznosti": [
+        "Zpívá v kabaretu",
+        "Maluje a prodává obrázky",
+        "Pracuje jako ošetřovatelka",
+        "Učí na škole"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak novela končí?",
+      "moznosti": [
+        "Petr odjede na frontu a Lucie čeká",
+        "Vezmou se",
+        "Zahynou v kostele zasaženém granátem",
+        "Lucie odjede s matkou z Paříže"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jaký je literární žánr díla?",
+      "moznosti": [
+        "Román-řeka",
+        "Novela",
+        "Povídka",
+        "Drama"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jaký den zahynou?",
+      "moznosti": [
+        "Na Štědrý den",
+        "Na Velký pátek",
+        "Na Nový rok",
+        "V den Petrových narozenin"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jaký je hlavní kontrast díla?",
+      "moznosti": [
+        "Město × venkov",
+        "Láska × válka",
+        "Víra × věda",
+        "Mládí × stáří"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jaký postoj měl Rolland k válce?",
+      "moznosti": [
+        "Oslavoval ji",
+        "Byl pacifista",
+        "Bojoval jako důstojník",
+        "Nezajímal se o ni"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jakou cenu Rolland získal v roce 1915?",
+      "moznosti": [
+        "Goncourtovu",
+        "Nobelovu cenu za literaturu",
+        "Pulitzerovu",
+        "Cenu Francouzské akademie"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdo je Filip?",
+      "moznosti": [
+        "Luciin otec",
+        "Petrův starší bratr, voják",
+        "Petrův kamarád ze školy",
+        "Luciin bývalý milý"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jakou formou je novela vyprávěna?",
+      "moznosti": [
+        "Ich-forma, Petrovými slovy",
+        "Er-forma, vševědoucí vypravěč",
+        "Dopisy milenců",
+        "Deník Lucie"
+      ],
+      "spravne": 1
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Název tvoří jen dvě jména – jako Romeo a Julie nebo Tristan a Izolda. Rolland tím řadí příběh k velkým tragickým láskám. Petr a Lucie jsou obyčejní mladí lidé a jejich obyčejnost zdůrazňuje, že válka bere životy komukoli.",
+    "body": [
+      {
+        "tema": "Proč zemřou v kostele na Velký pátek?",
+        "text": "Velký pátek je den Kristovy smrti – oběti nevinného. Petr a Lucie jsou také nevinné oběti. Místo, které má být útočištěm, je nezachrání."
+      },
+      {
+        "tema": "Je konec smutný, nebo smířlivý?",
+        "text": "Obojí. Zemřou zbytečně a mladí, ale spolu a šťastní – válka je nerozdělila, Petr nemusel na frontu."
+      },
+      {
+        "tema": "Válka bez fronty",
+        "text": "V novele nejsou zákopy ani bitvy. Válka je přesto všude – v náletech, strachu, chudobě a zraněných. Rolland ukazuje, že válka zasahuje každého."
+      },
+      {
+        "tema": "Skutečná událost",
+        "text": "Ostřelování kostela Saint-Gervais se opravdu stalo. Spojení fikce a skutečnosti dává příběhu sílu a výpověď proti válce."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Setkání v metru",
+      "kde": "Začátek novely – nálet na Paříž, Petr a neznámá dívka v metru",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Začátek novely. Petr je osamělý a vyděšený z války, za půl roku má narukovat. Při náletu se v metru chytí za ruku s neznámou dívkou – Lucií."
+        },
+        {
+          "q": "Jaký význam má gesto podané ruky?",
+          "a": "Symbol lidské blízkosti a důvěry uprostřed hrůzy. Začíná jím láska a vrací se i na konci, kdy zemřou v objetí."
+        },
+        {
+          "q": "Jaké prostředky v úryvku najdeš?",
+          "a": "Kontrast (tma, strach × něha), lyrické popisy pocitů, vnitřní monolog Petra, citově zabarvená slova."
+        },
+        {
+          "q": "Kdo vypráví a jak?",
+          "a": "Vševědoucí vypravěč v er-formě, který vidí do Petrových myšlenek a vypráví s velkým citem."
+        }
+      ]
+    },
+    {
+      "nazev": "Procházka Paříží",
+      "kde": "Střed novely – Petr a Lucie spolu chodí po jarní Paříži a povídají si",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Petr a Lucie se už znají a scházejí se. Snaží se zapomenout na válku a vytvářejí si vlastní svět."
+        },
+        {
+          "q": "Jakou roli má v úryvku příroda a město?",
+          "a": "Jarní Paříž odráží jejich lásku – světlo, barvy, probouzející se příroda. Zároveň kontrastuje s válkou kolem."
+        },
+        {
+          "q": "Jak se tu projevuje lyrizace prózy?",
+          "a": "Děj se zpomaluje, převažují popisy nálad a pocitů, bohaté přívlastky – próza připomíná báseň."
+        },
+        {
+          "q": "Jak se liší Petr a Lucie?",
+          "a": "Petr je vážný, přemýšlivý a ustrašený, Lucie veselá a praktická. Navzájem se doplňují."
+        }
+      ]
+    },
+    {
+      "nazev": "Konec v kostele",
+      "kde": "Závěr novely – Velký pátek, kostel Saint-Gervais",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Konec novely. Petr a Lucie jdou na Velký pátek do kostela poslouchat hudbu. Granát z dálkového děla zasáhne kostel a pilíř je pohřbí."
+        },
+        {
+          "q": "Jaký význam má místo a den?",
+          "a": "Velký pátek – den oběti nevinného (Krista). Kostel jako místo míru, které válka zničí. Silný symbolický kontrast."
+        },
+        {
+          "q": "Jaká je výpověď konce?",
+          "a": "Válka zabíjí nevinné a nesmyslně, i daleko od fronty. Protiválečné poselství celé novely."
+        },
+        {
+          "q": "Najdeš v závěru ironii osudu?",
+          "a": "Ano – Petr se bál smrti na frontě, ale zemře v Paříži, v kostele, ještě před odvodem."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Proč je Petr a Lucie protiválečné dílo, když se v něm nebojuje?",
+      "a": "Ukazuje válku ze zázemí – nálety, strach, chudobu – a hlavně to, že zabíjí i nevinné civilisty. Smrt milenců je obžaloba války."
+    },
+    {
+      "q": "Jak se v díle projevuje kontrast?",
+      "a": "Láska × válka, jaro × smrt, chudá Lucie × bohatý Petr, kostel jako útočiště × místo smrti."
+    },
+    {
+      "q": "Porovnej s Remarquovým Na západní frontě klid.",
+      "a": "Obě díla jsou protiválečná. Remarque líčí frontu očima vojáka realisticky a drsně, Rolland zázemí a lásku lyricky a něžně."
+    },
+    {
+      "q": "Kdo byl Romain Rolland?",
+      "a": "Francouzský spisovatel a hudební vědec, pacifista, nositel Nobelovy ceny (1915), autor Jana Kryštofa."
+    },
+    {
+      "q": "Proč je novela lyrizovaná?",
+      "a": "Převažují pocity a nálady nad dějem, bohaté popisy a poetický jazyk. Zdůrazňuje to křehkost lásky proti brutalitě války."
+    }
+  ]
+}

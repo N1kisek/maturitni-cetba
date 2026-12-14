@@ -1,0 +1,528 @@
+{
+  "id": "co-buh-clovek",
+  "nazev": "Co Bůh? Člověk?",
+  "autor": "Bedřich Bridel",
+  "rok_vydani": 1659,
+  "zeme": "Čechy (habsburská monarchie)",
+  "obdobi": "České baroko, 17. století",
+  "zakladni": {
+    "literarni_druh": "Lyrika",
+    "literarni_zanr": "Meditativní (duchovní) báseň – rozjímání",
+    "literarni_forma": "Poezie – vázaná řeč, rýmovaný verš; jedna dlouhá báseň",
+    "smer": "Baroko (duchovní barokní poezie)",
+    "motto": "Báseň vydala jezuitská tiskárna v pražském Klementinu (často se uvádí rok 1658, první vydání nese letopočet 1659). Na dlouho byla zapomenuta – znovu ji objevil a vydal až Josef Vašica ve 20. století."
+  },
+  "analyza": {
+    "tema": "Rozjímání o vztahu Boha a člověka. Lyrický subjekt staví proti sobě nekonečného, věčného a dokonalého Boha a malého, hříšného a pomíjivého člověka. Z pocitu vlastní nicotnosti se nakonec obrací k Bohu s pokorou a touhou se s ním spojit.",
+    "motivy": [
+      "Bůh jako nekonečno, věčnost a dokonalost",
+      "člověk jako prach, stín, červ – nicotnost",
+      "hřích a vina",
+      "smrt a pomíjivost",
+      "pokora a lítost",
+      "Boží milost a láska",
+      "světlo a tma",
+      "touha po spojení s Bohem",
+      "otázky bez odpovědi"
+    ],
+    "casoprostor": {
+      "misto": "Není určené – báseň je vnitřní rozjímání, odehrává se v mysli lyrického subjektu.",
+      "cas": "Nadčasové. Báseň vznikla v polovině 17. století, po třicetileté válce, v době rekatolizace Čech."
+    },
+    "kompozice": {
+      "popis": "Báseň nemá děj, ale promyšlenou stavbu založenou na protikladu (antitezi). Podle literárního historika Josefa Vintra má čtyři části a závěr: nejdřív staví Boha a člověka proti sobě, pak rozvíjí člověkovu nicotnost, potom Boží velikost a nakonec jejich sjednocení. První a poslední část si odpovídají, stejně jako obě prostřední – stavba je souměrná (chiastická). Hlavní obrazy se objeví hned na začátku a pak se vracejí.",
+      "struktura": [
+        {
+          "faze": "Bůh a člověk v protikladu",
+          "kde": "1. část",
+          "co": "Úvodní otázka z názvu: co je Bůh a co člověk? Lyrický subjekt staví oba do ostrého kontrastu."
+        },
+        {
+          "faze": "Člověk v nicotnosti",
+          "kde": "2. část",
+          "co": "Člověk je hříšný, slabý, pomíjivý – přirovnáván k prachu, stínu a červu."
+        },
+        {
+          "faze": "Bůh v nadpodstatnosti",
+          "kde": "3. část",
+          "co": "Bůh je nekonečný, věčný a všemocný, převyšuje vše, co si člověk dokáže představit."
+        },
+        {
+          "faze": "Bůh a člověk ve sjednocení",
+          "kde": "4. část",
+          "co": "Přes všechnu propast se člověk může s Bohem spojit – skrze pokoru, lítost a Boží lásku."
+        },
+        {
+          "faze": "Závěr",
+          "kde": "Epilog",
+          "co": "Lyrický subjekt se odevzdává Bohu a prosí o milost."
+        }
+      ]
+    },
+    "vypravec": "Báseň nemá vypravěče, mluví lyrický subjekt v 1. osobě (ich-forma). Je to věřící člověk, který rozjímá a obrací se přímo k Bohu.",
+    "typy_promluv": [
+      "monolog lyrického subjektu – celá báseň je vnitřní rozjímání",
+      "apostrofa – přímé oslovení Boha",
+      "řečnické otázky – Co Bůh? Co člověk?",
+      "modlitba a prosba – hlavně v závěru",
+      "zvolání – vyjadřují úžas i zoufalství",
+      "výčet – hromadění obrazů Boha a člověka"
+    ],
+    "jazyk": {
+      "popis": "Bohatý, vzrušený a zdobný jazyk typický pro baroko. Bridel hromadí obrazy, staví vedle sebe protiklady a stupňuje je. Používá spisovnou češtinu 17. století s archaismy, otázky a zvolání. Cílem není popsat, ale citově zasáhnout a pohnout čtenáře k pokoře.",
+      "prostredky": [
+        {
+          "nazev": "Antiteze (protiklad)",
+          "priklad": "Hlavní princip celé básně: Bůh – věčný, nekonečný, všemocný × člověk – pomíjivý, malý, hříšný."
+        },
+        {
+          "nazev": "Řečnické otázky",
+          "priklad": "Už název je otázka. Lyrický subjekt se znovu ptá, co je Bůh a co je on sám."
+        },
+        {
+          "nazev": "Metafora",
+          "priklad": "Člověk jako prach, stín, bláto a červ; Bůh jako světlo a nekonečné moře."
+        },
+        {
+          "nazev": "Hromadění (enumerace)",
+          "priklad": "Dlouhé výčty pojmenování pro Boha i pro člověka, které se valí jeden za druhým."
+        },
+        {
+          "nazev": "Gradace",
+          "priklad": "Obrazy člověka jsou čím dál ponižující, obrazy Boha čím dál vznešenější."
+        },
+        {
+          "nazev": "Hyperbola",
+          "priklad": "Přehánění v obou směrech – nekonečnost Boha i naprostá bezvýznamnost člověka."
+        },
+        {
+          "nazev": "Oxymóron a paradox",
+          "priklad": "Spojení zdánlivě neslučitelného – nicotný člověk se může spojit s nekonečným Bohem."
+        },
+        {
+          "nazev": "Apostrofa",
+          "priklad": "Lyrický subjekt oslovuje přímo Boha, báseň má podobu rozhovoru s ním."
+        },
+        {
+          "nazev": "Zvolání",
+          "priklad": "Citové výkřiky úžasu nad Bohem a hrůzy nad vlastní hříšností."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Lyrický subjekt (člověk)",
+      "role": "hlavni",
+      "popis": "Věřící člověk, který rozjímá o sobě a o Bohu. Mluví v první osobě a obrací se přímo k Bohu.",
+      "povaha": "Pokorný, kajícný a zároveň vzrušený – žasne nad Boží velikostí a děsí se vlastní hříšnosti a malosti.",
+      "vyvoj": "Od úžasu a pocitu nicotnosti přes hlubší poznání Boha k touze po spojení s ním a k odevzdání se do Boží vůle."
+    },
+    {
+      "jmeno": "Bůh",
+      "role": "hlavni",
+      "popis": "Adresát básně. Přímo nepromlouvá, ale lyrický subjekt ho popisuje a oslovuje.",
+      "povaha": "Nekonečný, věčný, všemocný, dokonalý – a zároveň milosrdný a milující.",
+      "vyvoj": "—"
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Člověk",
+      "k": "Bůh",
+      "vztah": "žasne nad ním, kaje se a touží po něm"
+    },
+    {
+      "od": "Bůh",
+      "k": "Člověk",
+      "vztah": "převyšuje ho, ale miluje ho a nabízí milost"
+    },
+    {
+      "od": "Člověk",
+      "k": "Sám sebe",
+      "vztah": "vidí se jako nicotný a hříšný"
+    }
+  ],
+  "dej_uvod": {
+    "text": "Báseň nemá děj – je to dlouhé rozjímání (meditace). Věřící člověk se v ní ptá, co je Bůh a co je on sám. Vznikla v Čechách po třicetileté válce, kdy jezuité vraceli zemi ke katolické víře. Bridel sám byl jezuitský kněz a misionář, takže báseň má čtenáře citově pohnout k pokoře a víře.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Nikde konkrétně – v mysli lyrického subjektu"
+      },
+      {
+        "k": "Kdy",
+        "v": "Vznik: 1658/1659, Čechy po třicetileté válce"
+      },
+      {
+        "k": "Kdo",
+        "v": "Lyrický subjekt (věřící člověk) a Bůh, ke kterému mluví"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "Člověk si klade otázku z názvu: Co je Bůh? Co je člověk?"
+      },
+      {
+        "k": "O co jde",
+        "v": "Poznat propast mezi Bohem a člověkem – a najít cestu, jak ji překonat"
+      }
+    ]
+  },
+  "dej_deleni": "Báseň nemá děj ani vlastní kapitoly. Části odpovídají myšlenkovým oddílům podle rozboru Josefa Vintra (čtyři části a závěr).",
+  "dej": [
+    {
+      "cast": "1. část – Bůh a člověk v protikladu",
+      "souhrn": "Úvodní otázka z názvu a první srovnání Boha a člověka.",
+      "shrnuti": [
+        "Lyrický subjekt si klade otázku, která dala básni název: co je Bůh a co je člověk?",
+        "Hned na začátku staví oba do ostrého protikladu – Bůh je vše, člověk téměř nic.",
+        "Bůh je věčný, člověk pomíjivý; Bůh je světlo, člověk tma.",
+        "Objeví se hlavní obrazy, které se pak vracejí: prach, stín, červ proti nekonečnu, slunci a moři.",
+        "Lyrický subjekt žasne a zároveň se cítí zahanbený.",
+        "Otázky zůstávají bez jednoduché odpovědi – rozum nestačí Boha pochopit."
+      ],
+      "klic": "Úvod nastaví princip celé básně – antitezi. Čtenář dostane všechny hlavní obrazy hned na začátku."
+    },
+    {
+      "cast": "2. část – Člověk v nicotnosti",
+      "souhrn": "Lyrický subjekt rozvíjí obraz člověka jako slabého, hříšného a pomíjivého tvora.",
+      "shrnuti": [
+        "Člověk je přirovnáván k prachu, blátu, stínu, páře a červu.",
+        "Jeho život je krátký a končí smrtí a rozkladem.",
+        "Je hříšný – sám se obrací od Boha a ubližuje si.",
+        "Lyrický subjekt hromadí ponižující pojmenování a stupňuje je.",
+        "Mluví o sobě s lítostí a studem, uznává svou vinu.",
+        "Pocit nicotnosti ho vede k pokoře – první krok k Bohu."
+      ],
+      "klic": "Typicky barokní pohled na člověka: pomíjivost (vanitas) a hříšnost. Člověk sám ze sebe nic neznamená."
+    },
+    {
+      "cast": "3. část – Bůh v nadpodstatnosti",
+      "souhrn": "Protiváha druhé části: oslava nekonečné Boží velikosti.",
+      "shrnuti": [
+        "Bůh je nekonečný, věčný, všudypřítomný a všemocný.",
+        "Je zdrojem světla, života a krásy – nad vším, co existuje („nadpodstatný“).",
+        "Lyrický subjekt hromadí vznešené obrazy a přívlastky.",
+        "Uvědomuje si, že lidský jazyk a rozum na popis Boha nestačí.",
+        "Boží velikost v něm vyvolává úžas, posvátnou bázeň i obdiv.",
+        "Čím větší je Bůh, tím menší se cítí člověk."
+      ],
+      "klic": "Zrcadlo druhé části – nicotnost člověka a dokonalost Boha stojí proti sobě."
+    },
+    {
+      "cast": "4. část – Bůh a člověk ve sjednocení",
+      "souhrn": "Přes všechnu propast se člověk může s Bohem spojit.",
+      "shrnuti": [
+        "Lyrický subjekt si uvědomí, že nekonečný Bůh přesto člověka miluje.",
+        "Propast mezi nimi překonává Boží láska a milost, ne lidská zásluha.",
+        "Člověk se k Bohu může přiblížit pokorou, lítostí a láskou.",
+        "Obrazy z první části se vracejí, ale v novém smyslu – už nejen jako protiklad, ale jako vztah.",
+        "Lyrický subjekt touží po spojení s Bohem.",
+        "Paradox: právě nicotný člověk může mít podíl na nekonečném Bohu."
+      ],
+      "klic": "Vyvrcholení – antiteze se mění ve sjednocení. Odpovídá první části (souměrná stavba)."
+    },
+    {
+      "cast": "Závěr – odevzdání se Bohu",
+      "souhrn": "Lyrický subjekt se modlí a odevzdává se Boží vůli.",
+      "shrnuti": [
+        "Báseň přechází v modlitbu a prosbu.",
+        "Lyrický subjekt prosí o milost a odpuštění hříchů.",
+        "Odevzdává Bohu celý svůj život.",
+        "Konec nese naději – člověk není ztracený, pokud se obrátí k Bohu."
+      ],
+      "klic": "Smysl básně: barokní člověk najde jistotu jen v Bohu. Báseň má čtenáře vést ke stejnému obrácení."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Bedřich Bridel (1619–1680), český barokní básník, jezuitský kněz a misionář. Narodil se v Uhlířských Janovicích.",
+      "Studoval na jezuitských školách a do řádu vstoupil jako mladý.",
+      "Vedl jezuitskou tiskárnu v pražském Klementinu, kde vycházela náboženská literatura.",
+      "Jako misionář působil na českém venkově, kázal a psal česky pro prosté lidi.",
+      "Zemřel roku 1680 v Praze, když ošetřoval nemocné morem a sám se nakazil."
+    ],
+    "dalsi_dila": [
+      "Jesličky (sbírka vánočních písní)",
+      "Život svatého Ivana (legenda o českém poustevníkovi)",
+      "duchovní písně",
+      "překlady náboženských spisů z latiny"
+    ],
+    "doba": [
+      "Po bitvě na Bílé hoře (1620) a třicetileté válce (1618–1648) – zpustošená země, úbytek obyvatel.",
+      "Rekatolizace: nekatolíci museli odejít, jezuité šířili katolickou víru kázáním, školami i literaturou.",
+      "Část české literatury vzniká v exilu (J. A. Komenský), doma převládá duchovní literatura.",
+      "Barokní umění chce působit na city – architektura, hudba i poezie jsou okázalé, plné kontrastů a pohybu."
+    ],
+    "smer": "Baroko – umělecký směr 17. a 1. poloviny 18. století. Typický je rozpor mezi pozemským a nebeským, pocit pomíjivosti (vanitas), touha po Bohu, kontrasty, dynamika a zdobnost. Literatura je převážně duchovní a má čtenáře citově zasáhnout.",
+    "podobna_dila": [
+      {
+        "autor": "Jan Amos Komenský",
+        "dilo": "Labyrint světa a ráj srdce (také člověk hledá jistotu v Bohu)"
+      },
+      {
+        "autor": "Adam Michna z Otradovic",
+        "dilo": "Česká mariánská muzika (barokní duchovní poezie)"
+      },
+      {
+        "autor": "Felix Kadlinský",
+        "dilo": "Zdoroslavíček (barokní duchovní poezie)"
+      },
+      {
+        "autor": "Pedro Calderón de la Barca",
+        "dilo": "Život je sen (barokní drama o pomíjivosti)"
+      },
+      {
+        "autor": "Jan Zahradníček",
+        "dilo": "Znamení moci (duchovní poezie 20. století)"
+      }
+    ]
+  },
+  "smysl_dila": "Člověk je sám o sobě slabý, hříšný a pomíjivý, ale není ztracený: nekonečný Bůh ho miluje a nabízí mu spojení se sebou. Báseň má čtenáře citově pohnout k pokoře, lítosti a víře – v tom je typicky barokní.",
+  "rychle_opakovani": [
+    "Lyrika, meditativní duchovní báseň, baroko (1658/1659)",
+    "Autor: jezuita, misionář, zemřel při ošetřování nemocných morem",
+    "Hlavní princip: antiteze Bůh × člověk",
+    "Kompozice: 4 části + závěr, souměrná (protiklad → nicotnost → velikost → sjednocení)",
+    "Prostředky: řečnické otázky, metafory, hromadění, gradace, apostrofa",
+    "Člověk = prach, stín, červ; Bůh = nekonečno, světlo, věčnost",
+    "Kontext: rekatolizace po Bílé hoře a třicetileté válce"
+  ],
+  "kviz": [
+    {
+      "otazka": "Ke kterému směru patří Co Bůh? Člověk?",
+      "moznosti": [
+        "Renesance",
+        "Baroko",
+        "Klasicismus",
+        "Romantismus"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jaký je literární druh a žánr?",
+      "moznosti": [
+        "Epika, legenda",
+        "Lyrika, meditativní báseň",
+        "Drama, mysterium",
+        "Epika, kronika"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Na jakém principu je báseň postavená?",
+      "moznosti": [
+        "Na protikladu Boha a člověka",
+        "Na příběhu světce",
+        "Na popisu přírody",
+        "Na milostném vztahu"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "K čemu je v básni přirovnáván člověk?",
+      "moznosti": [
+        "Ke slunci a moři",
+        "K prachu, stínu a červu",
+        "K hoře a skále",
+        "Ke králi"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kým byl Bedřich Bridel?",
+      "moznosti": [
+        "Protestantským exulantem",
+        "Jezuitským knězem a misionářem",
+        "Dvorním básníkem Rudolfa II.",
+        "Husitským kazatelem"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak Bridel zemřel?",
+      "moznosti": [
+        "Ve vězení",
+        "Při ošetřování nemocných morem",
+        "V exilu",
+        "Ve třicetileté válce"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdo ve vyprávění promlouvá?",
+      "moznosti": [
+        "Vševědoucí vypravěč",
+        "Lyrický subjekt v 1. osobě",
+        "Bůh",
+        "Dialog více postav"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak báseň končí?",
+      "moznosti": [
+        "Zoufalstvím a zatracením",
+        "Odevzdáním se Bohu a prosbou o milost",
+        "Popisem posledního soudu",
+        "Návratem do světa"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jaký prostředek je už v samotném názvu?",
+      "moznosti": [
+        "Řečnická otázka",
+        "Personifikace",
+        "Onomatopoie",
+        "Metonymie"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "Jaká historická situace předcházela vzniku básně?",
+      "moznosti": [
+        "Husitské války",
+        "Bílá hora a třicetiletá válka",
+        "Napoleonské války",
+        "Národní obrození"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kde báseň poprvé vyšla?",
+      "moznosti": [
+        "V Kralicích",
+        "V tiskárně jezuitů v Klementinu",
+        "V Amsterdamu",
+        "Ve Vídni"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Které barokní dílo také hledá jistotu v Bohu?",
+      "moznosti": [
+        "Komenský: Labyrint světa a ráj srdce",
+        "Mácha: Máj",
+        "Erben: Kytice",
+        "Hus: Knížky o svatokupectví"
+      ],
+      "spravne": 0
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Název je dvojice otázek, na které celá báseň odpovídá. Bůh je „vše“, člověk „nic“ – ale báseň nekončí u protikladu. Odpověď je v tom, že člověk má smysl jen ve vztahu k Bohu.",
+    "body": [
+      {
+        "tema": "Ponižuje báseň člověka?",
+        "text": "Ano i ne. Člověk je zobrazen jako nicotný, ale cílem není beznaděj. Pokora je pro baroko cesta k Bohu a tím k záchraně."
+      },
+      {
+        "tema": "Pro koho Bridel psal?",
+        "text": "Jako misionář psal česky, aby oslovil prosté lidi. Báseň je zároveň umělecky velmi náročná – spojuje kazatelský cíl s vysokou poezií."
+      },
+      {
+        "tema": "Barokní vidění světa",
+        "text": "Pozemský svět je pomíjivý a klamný, jistota je jen v Bohu. Stejně to vidí Komenského Labyrint, jen z protestantské strany."
+      },
+      {
+        "tema": "Proč je báseň dnes ceněná?",
+        "text": "Dlouho byla zapomenutá, protože barokní literatura byla podceňovaná. Po znovuobjevení ve 20. století se řadí k vrcholům české barokní poezie pro svou obraznost a stavbu."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Úvod básně – otázka z názvu",
+      "kde": "Začátek básně – lyrický subjekt se ptá, co je Bůh a co člověk",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Úplný začátek rozjímání. Lyrický subjekt klade otázku z názvu a poprvé staví Boha a člověka proti sobě. Hlavní obrazy, které se objeví, se budou dál vracet."
+        },
+        {
+          "q": "Jaký je hlavní prostředek úryvku?",
+          "a": "Antiteze a řečnické otázky. Proti sobě stojí věčnost a pomíjivost, světlo a tma, nekonečno a prach."
+        },
+        {
+          "q": "Kdo promlouvá a ke komu?",
+          "a": "Lyrický subjekt v 1. osobě, věřící člověk. Obrací se přímo k Bohu (apostrofa)."
+        },
+        {
+          "q": "Proč je úryvek typicky barokní?",
+          "a": "Kontrast pozemského a nebeského, citové vzrušení, otázky, hromadění obrazů a pocit lidské nicotnosti."
+        }
+      ]
+    },
+    {
+      "nazev": "Člověk v nicotnosti",
+      "kde": "2. část – výčet obrazů, kterými lyrický subjekt popisuje člověka",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Druhá část básně. Po úvodním srovnání se lyrický subjekt soustředí na člověka a jeho slabost, hříšnost a pomíjivost."
+        },
+        {
+          "q": "Jaké prostředky převažují?",
+          "a": "Metafory (prach, stín, červ, bláto), hromadění pojmenování a gradace – obrazy jsou čím dál ponižující."
+        },
+        {
+          "q": "Jaký barokní motiv tu najdeš?",
+          "a": "Vanitas – marnost a pomíjivost všeho pozemského, smrt a rozklad těla."
+        },
+        {
+          "q": "Proč se lyrický subjekt tak ponižuje?",
+          "a": "Pokora je cesta k Bohu. Kdo pozná svou nicotnost, otevře se Boží milosti."
+        }
+      ]
+    },
+    {
+      "nazev": "Závěr – odevzdání se Bohu",
+      "kde": "Konec básně – modlitba a prosba o milost",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Závěr rozjímání. Po oslavě Boží velikosti a poznání, že Bůh člověka miluje, se lyrický subjekt odevzdává do jeho rukou."
+        },
+        {
+          "q": "Jak se změnil postoj lyrického subjektu oproti začátku?",
+          "a": "Na začátku žasl a cítil propast. Na konci už protiklad nahradila touha po spojení a důvěra v Boží milost."
+        },
+        {
+          "q": "Jaký typ promluvy převažuje?",
+          "a": "Modlitba a prosba, apostrofa – oslovení Boha, zvolání."
+        },
+        {
+          "q": "Jak závěr souvisí s kompozicí celku?",
+          "a": "Uzavírá souměrnou stavbu: z protikladu Boha a člověka v první části se stává jejich sjednocení."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Jaké znaky baroka v básni najdeš?",
+      "a": "Duchovní téma, kontrasty (antiteze), pocit pomíjivosti, citové vzrušení, hromadění obrazů, zdobný jazyk, cíl pohnout čtenáře k víře."
+    },
+    {
+      "q": "Jak je báseň komponovaná?",
+      "a": "Nemá děj. Podle Vintra má 4 části a závěr: protiklad Boha a člověka, nicotnost člověka, velikost Boha, jejich sjednocení. Stavba je souměrná."
+    },
+    {
+      "q": "Jaký je historický kontext vzniku?",
+      "a": "Čechy po Bílé hoře a třicetileté válce, rekatolizace vedená jezuity. Domácí literatura je hlavně duchovní, část autorů je v exilu."
+    },
+    {
+      "q": "Porovnej Bridela s Komenským.",
+      "a": "Oba barokní, oba hledají jistotu v Bohu. Komenský jako protestantský exulant v alegorické próze, Bridel jako katolický jezuita v lyrické meditaci."
+    },
+    {
+      "q": "Jakou roli má v básni řečnická otázka?",
+      "a": "Je hlavní hybnou silou – už název je otázka. Otázky vyjadřují úžas a ukazují, že Boha nelze rozumem plně pochopit."
+    }
+  ]
+}
