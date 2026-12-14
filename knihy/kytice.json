@@ -1,0 +1,723 @@
+{
+  "id": "kytice",
+  "nazev": "Kytice",
+  "autor": "Karel Jaromír Erben",
+  "rok_vydani": 1853,
+  "zeme": "Čechy (Rakouské císařství)",
+  "obdobi": "Česká literatura 19. století – vrcholné národní obrození",
+  "zakladni": {
+    "literarni_druh": "Lyrika a epika – lyrickoepická poezie",
+    "literarni_zanr": "Sbírka balad (13 skladeb)",
+    "literarni_forma": "Poezie – vázaná řeč, pravidelný rýmovaný verš (často trochej, rým sdružený i střídavý); metrum se mění podle balady",
+    "smer": "Romantismus s prvky klasicismu, inspirovaný lidovou slovesností",
+    "motto": "Sbírka vyšla roku 1853 jako Kytice z pověstí národních. Druhé vydání (1861) bylo rozšířené o baladu Lilie a neslo už jen název Kytice."
+  },
+  "analyza": {
+    "tema": "Člověk, který poruší řád – lidský, rodinný nebo přírodní – a je za to potrestán, často nadpřirozenou silou. Erben zpracovává staré lidové pověsti a pověry. Nejsilnější je v baladách vztah matky a dítěte, vina a trest, a lidská bezmoc proti osudu.",
+    "motivy": [
+      "vina a trest",
+      "vztah matky a dítěte",
+      "smrt a záhrobí",
+      "nadpřirozené bytosti (vodník, polednice)",
+      "láska a věrnost",
+      "porušení slibu nebo zákazu",
+      "pokání a odpuštění (Záhořovo lože)",
+      "příroda jako živá a tajemná síla",
+      "národ a jeho minulost (Kytice, Věštkyně)"
+    ],
+    "casoprostor": {
+      "misto": "Český venkov – vesnice, chalupy, lesy, jezera a hřbitovy. Místa nejsou přesně určená, jsou to typická místa z lidových pověstí.",
+      "cas": "Neurčitá minulost, „kdysi dávno“. Časté jsou kouzelné časy: Velký pátek, Štědrý večer, poledne, půlnoc."
+    },
+    "kompozice": {
+      "popis": "Sbírka 13 skladeb je uspořádaná promyšleně, zrcadlově (symetricky). Úvodní báseň Kytice a závěrečná Věštkyně tvoří rámec – obě mluví o národu a jeho minulosti a budoucnosti. Balady mezi nimi tvoří dvojice, které si odpovídají tématem (např. Poklad a Dceřina kletba – provinění matky). Osou měl být Holoubek. Každá balada má sama typickou baladickou stavbu: rychlý spád, dramatický dialog, tragický konec.",
+      "struktura": [
+        {
+          "faze": "Rámec – úvod",
+          "kde": "Kytice",
+          "co": "Báseň o osiřelých dětech a mateřídoušce. Erben věnuje sbírku národu jako kytici z pověstí."
+        },
+        {
+          "faze": "Balady o matce a dítěti",
+          "kde": "Poklad, Polednice, Vodník, Dceřina kletba",
+          "co": "Matka se proviní (chamtivost, hněv, vlastní vůle) a dítě za to zaplatí."
+        },
+        {
+          "faze": "Balady o mrtvých a záhrobí",
+          "kde": "Svatební košile, Vrba, Lilie",
+          "co": "Hranice mezi živými a mrtvými se poruší – mrtvý milý, duše ve vrbě, dívka proměněná v lilii."
+        },
+        {
+          "faze": "Balady o osudu a vině",
+          "kde": "Zlatý kolovrat, Štědrý den, Holoubek, Záhořovo lože",
+          "co": "Zločin je potrestán (Holoubek, Zlatý kolovrat), budoucnost nelze změnit (Štědrý den), hřích lze odčinit pokáním (Záhořovo lože)."
+        },
+        {
+          "faze": "Rámec – závěr",
+          "kde": "Věštkyně",
+          "co": "Věštby o osudu českého národa, smutek nad minulostí a naděje do budoucna."
+        }
+      ]
+    },
+    "vypravec": "Vypravěč stojí mimo děj (er-forma) a vypráví jako lidový vypravěč. Velkou část balad ale tvoří přímá řeč postav, často dialog bez uvozovacích vět. V úvodní Kytici a ve Věštkyni promlouvá lyrický subjekt přímo k národu.",
+    "typy_promluv": [
+      "dialog – dramatizuje děj (Vodník, Polednice, Svatební košile)",
+      "celá báseň jako dialog – Dceřina kletba je rozhovor matky a dcery",
+      "monolog – prosba dívky k Panně Marii ve Svatebních košilích",
+      "píseň uvnitř balady – zpěv zlatého kolovratu, ukolébavka vodníkovy ženy",
+      "vyprávěcí pasáže – vypravěč popisuje prostředí a děj",
+      "apostrofa – oslovení matky, národa (Kytice, Věštkyně)"
+    ],
+    "jazyk": {
+      "popis": "Jednoduchý, úsporný jazyk blízký lidové písni. Krátké verše, rychlý spád, hodně sloves a málo přívlastků. Pravidelný verš a rým, opakování a zvukomalba vytvářejí napětí. Erben používá archaismy a lidové výrazy.",
+      "prostredky": [
+        {
+          "nazev": "Trochej (verš)",
+          "priklad": "Úvod Vodníka: verše s přízvukem na první slabice, rytmus jako v lidové písni."
+        },
+        {
+          "nazev": "Sdružený rým (aabb)",
+          "priklad": "Ve Vodníkovi se rýmují dva sousední verše za sebou."
+        },
+        {
+          "nazev": "Personifikace",
+          "priklad": "Zlatý kolovrat zpívá a vyzradí králi pravdu o Dorničce."
+        },
+        {
+          "nazev": "Gradace",
+          "priklad": "Svatební košile: mrtvý milý dívku postupně přiměje zahodit modlitební knížku, růženec a křížek."
+        },
+        {
+          "nazev": "Opakování a refrén",
+          "priklad": "Vodníkova píseň a opakované otázky mrtvého milého ve Svatebních košilích."
+        },
+        {
+          "nazev": "Zvukomalba (onomatopoie)",
+          "priklad": "Zvuky bouře a bušení na dveře na konci Vodníka."
+        },
+        {
+          "nazev": "Kontrast",
+          "priklad": "Idylický začátek balady (zpívající dívka, matka u ohně) proti krutému konci."
+        },
+        {
+          "nazev": "Symbol",
+          "priklad": "Mateřídouška jako duše matky (Kytice), holoubek jako svědomí vražedkyně (Holoubek)."
+        },
+        {
+          "nazev": "Archaismy a lidové výrazy",
+          "priklad": "Starší tvary slov a obraty z lidových písní, které dávají baladám starobylý ráz."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Dívka (Svatební košile)",
+      "role": "hlavni",
+      "popis": "Osiřelá dívka, která čeká na milého, jenž odešel do světa. Prosí Pannu Marii, ať jí ho vrátí, nebo ať zemře.",
+      "povaha": "Zoufalá a osamělá, v zoufalství poruší řád – žádá nemožné. Nakonec se ale obrátí k víře a modlitbou se zachrání.",
+      "vyvoj": "Od rouhavé prosby přes noční útěk s mrtvým k pokání. Je jedinou postavou sbírky, která se zachrání."
+    },
+    {
+      "jmeno": "Vodník",
+      "role": "hlavni",
+      "popis": "Nadpřirozená bytost z jezera. Unese dívku, která šla prát, a má s ní dítě.",
+      "povaha": "Krutý, ale i lidský – miluje své dítě a trpí, když ho žena opustí. V jezeře schovává pod hrnečky lidské duše.",
+      "vyvoj": "Když se žena nevrátí od matky, v bouři zabije jejich dítě a hodí ho matkám ke dveřím."
+    },
+    {
+      "jmeno": "Záhoř",
+      "role": "hlavni",
+      "popis": "Loupežník a vrah z lesa, který zabíjí každého pocestného.",
+      "povaha": "Krutý, ale schopný změny. Když uslyší, jaké lože ho čeká v pekle, otřese se.",
+      "vyvoj": "Jediná postava, která dojde odpuštění: léta se kaje u kyje, který nakonec vykvete jako jabloň, a zemře smířený."
+    },
+    {
+      "jmeno": "Mladík (Záhořovo lože)",
+      "role": "vedlejsi",
+      "popis": "Mladík, kterého otec ještě před narozením upsal ďáblu. Jde do pekla, aby úpis získal zpět.",
+      "povaha": "Zbožný, odvážný a pevný.",
+      "vyvoj": "Po letech se vrací jako biskup a Záhořovi udělí rozhřešení."
+    },
+    {
+      "jmeno": "Matka (Polednice)",
+      "role": "vedlejsi",
+      "popis": "Mladá matka vaří oběd a dítě jí zlobí.",
+      "povaha": "Unavená a netrpělivá. Ve hněvu zavolá na dítě polednici.",
+      "vyvoj": "Když polednice opravdu přijde, matka v hrůze sevře dítě a omdlí. Dítě zemře."
+    },
+    {
+      "jmeno": "Polednice",
+      "role": "vedlejsi",
+      "popis": "Nadpřirozená bytost, která chodí v poledne. Malá, shrbená, s holí.",
+      "povaha": "Strašidelná a nemilosrdná – přijde, když ji někdo zavolá.",
+      "vyvoj": "—"
+    },
+    {
+      "jmeno": "Dornička",
+      "role": "vedlejsi",
+      "popis": "Chudá dívka z lesní chalupy, do které se zamiluje král (Zlatý kolovrat).",
+      "povaha": "Hodná a nevinná.",
+      "vyvoj": "Macecha a nevlastní sestra ji zabijí a zohaví. Tajemný stařeček ji oživí a ona se stane královnou."
+    },
+    {
+      "jmeno": "Macecha a nevlastní sestra",
+      "role": "vedlejsi",
+      "popis": "Dorniččina macecha a její vlastní dcera.",
+      "povaha": "Chamtivé a kruté – zabijí Dorničku, aby se sestra mohla vdát za krále.",
+      "vyvoj": "Jsou potrestány stejně, jak ublížily Dorničce."
+    },
+    {
+      "jmeno": "Mladá vdova (Holoubek)",
+      "role": "vedlejsi",
+      "popis": "Žena, která otrávila manžela a brzy po pohřbu se znovu vdala.",
+      "povaha": "Na oko truchlí, ve skutečnosti je vypočítavá. Svědomí ji ale nenechá žít.",
+      "vyvoj": "Holoubek na hrobě jí připomíná vinu, až se utopí."
+    },
+    {
+      "jmeno": "Hana a Marie (Štědrý den)",
+      "role": "vedlejsi",
+      "popis": "Dvě dívky, které o Štědrém večeru věští z díry v ledu.",
+      "povaha": "Zvědavé, chtějí znát budoucnost.",
+      "vyvoj": "Hana uvidí ženicha a do roka se vdá, Marie uvidí pohřeb a na jaře zemře."
+    },
+    {
+      "jmeno": "Matka a dcera (Dceřina kletba)",
+      "role": "vedlejsi",
+      "popis": "Rozhovor matky s dcerou, která zabila své nemanželské dítě.",
+      "povaha": "Dcera je zoufalá a obviňuje matku, že ji před svůdcem neochránila.",
+      "vyvoj": "Dcera se chce oběsit a matce zanechá kletbu."
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Mrtvý milý",
+      "k": "Dívka",
+      "vztah": "v noci ji odvádí na hřbitov"
+    },
+    {
+      "od": "Vodník",
+      "k": "Mladá žena",
+      "vztah": "unese ji, mají spolu dítě"
+    },
+    {
+      "od": "Macecha",
+      "k": "Dornička",
+      "vztah": "zabije ji kvůli králi"
+    },
+    {
+      "od": "Mladá vdova",
+      "k": "Manžel",
+      "vztah": "otrávila ho"
+    },
+    {
+      "od": "Mladík",
+      "k": "Záhoř",
+      "vztah": "ukáže mu cestu k pokání"
+    },
+    {
+      "od": "Dcera",
+      "k": "Matka",
+      "vztah": "obviňuje ji a proklíná"
+    }
+  ],
+  "dej_uvod": {
+    "text": "Kytice není jeden příběh, ale sbírka 13 básní. Většina z nich jsou balady – krátké veršované příběhy s rychlým dějem a tragickým koncem. Erben je složil podle starých českých pověstí a pověr: vystupují v nich vodník, polednice, mrtví i obyčejní lidé z vesnice. Skoro vždy někdo poruší řád nebo zákaz – a je za to krutě potrestán.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Český venkov – chalupy, lesy, jezera, hřbitovy"
+      },
+      {
+        "k": "Kdy",
+        "v": "Neurčitá minulost; kouzelné časy jako poledne, půlnoc, Štědrý večer, Velký pátek"
+      },
+      {
+        "k": "Kdo",
+        "v": "Prostí lidé, hlavně matky, dívky a děti, a nadpřirozené bytosti"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "V každé baladě někdo přestoupí řád – rodinný, náboženský nebo přírodní"
+      },
+      {
+        "k": "O co jde",
+        "v": "Vina a trest: za provinění přichází krutý, často nadpřirozený trest"
+      }
+    ]
+  },
+  "dej_deleni": "Jedna část = jedna báseň sbírky, v pořadí podle 2. vydání (1861).",
+  "dej": [
+    {
+      "cast": "1. Kytice",
+      "souhrn": "Úvodní báseň: děti chodí na hrob matky, z jejíž duše vyroste mateřídouška.",
+      "shrnuti": [
+        "Matka zemřela a osiřelé děti chodí každý den na její hrob a hledají ji.",
+        "Matčina duše se nad nimi slituje a promění se v kvítek mateřídoušku, aby je mohla hladit.",
+        "Děti kvítek poznají podle vůně a říkají mu mateřídouška.",
+        "Básník přirovnává staré pověsti národa k takovým kvítkům.",
+        "Z těchto „kvítků“ váže kytici a věnuje ji matce – vlasti a národu."
+      ],
+      "klic": "Rámec sbírky. Vysvětluje název a smysl: sbírka je kytice z národních pověstí věnovaná národu."
+    },
+    {
+      "cast": "2. Poklad",
+      "souhrn": "Matka kvůli zlatu nechá dítě ve skále, která se zavře.",
+      "shrnuti": [
+        "Na Velký pátek jde chudá vdova s dítětem do kostela na čtení pašijí.",
+        "Cestou uvidí otevřenou skálu a v ní hromady zlata a stříbra.",
+        "Posadí dítě do jeskyně, nabere si zlata a běží s ním domů.",
+        "Vrátí se pro další, ale když pašije skončí, skála se zavře – i s dítětem.",
+        "Celý rok matka žalem trpí a lituje své chamtivosti.",
+        "Další Velký pátek se skála znovu otevře. Dítě sedí živé a drží v ruce jablko.",
+        "Matka tentokrát nechá poklad ležet a odnese si jen dítě."
+      ],
+      "klic": "Provinění matky (chamtivost) a odpuštění. Patří k baladám s dobrým koncem – matka se včas poučí."
+    },
+    {
+      "cast": "3. Svatební košile",
+      "souhrn": "Mrtvý milý si v noci přijde pro dívku a vede ji na hřbitov.",
+      "shrnuti": [
+        "Dívka nemá rodiče ani sourozence a její milý odešel do světa a nevrátil se.",
+        "V noci se modlí k Panně Marii: ať jí milého vrátí, nebo ať jí zkrátí život.",
+        "Za oknem se ozve milý a volá ji, ať jde s ním. Vezme si uzlík se svatebními košilemi, které šila.",
+        "Vede ji nocí přes močály a skály; je čím dál rychlejší a podivnější.",
+        "Postupně ji přiměje zahodit modlitební knížku, růženec a matčin křížek.",
+        "Dovede ji ke hřbitovu a chce, aby přeskočila zeď. Dívka pozná, že je mrtvý.",
+        "Uteče do umrlčí komory a zavře se. Mrtvý milý vyzývá mrtvolu uvnitř, ať jí otevře.",
+        "Dívka se v hrůze modlí k Panně Marii. Zakokrhá kohout a mrtví ztratí moc.",
+        "Ráno lidé najdou na každém hrobě kus její svatební košile."
+      ],
+      "klic": "Dívka poruší řád (prosí o nemožné), ale modlitbou se zachrání. Typická gradace napětí."
+    },
+    {
+      "cast": "4. Polednice",
+      "souhrn": "Rozzlobená matka zavolá na dítě polednici – a ta opravdu přijde.",
+      "shrnuti": [
+        "Matka vaří oběd a dítě u lavice křičí a zlobí.",
+        "Matka mu hrozí, že zavolá polednici.",
+        "Když dítě nepřestane, polednici skutečně zavolá.",
+        "Do světnice vejde malá shrbená postava s holí a chce dítě.",
+        "Matka v hrůze sevře dítě v náručí a omdlí.",
+        "Odbije poledne a domů přijde otec. Najde matku v mdlobách.",
+        "Matku vzkřísí, ale dítě je mrtvé – matka ho v náručí zalehla (udusila)."
+      ],
+      "klic": "Slovo se stane skutečností. Konec je dvojznačný: zabila dítě polednice, nebo ho udusila matka ve strachu?"
+    },
+    {
+      "cast": "5. Zlatý kolovrat",
+      "souhrn": "Zavražděnou Dorničku oživí kouzelný stařeček a zlatý kolovrat prozradí pravdu.",
+      "shrnuti": [
+        "Král na lovu potká v lesní chalupě krásnou Dorničku u kolovratu a chce si ji vzít.",
+        "Macecha ji druhý den vede za králem, ale v lese ji s vlastní dcerou zabijí.",
+        "Usekají jí ruce a nohy, vyloupnou oči a tělo nechají v lese. Králi přivedou nevlastní sestru.",
+        "Král si nevědomky vezme sestru a odjede do války.",
+        "V lese najde Dorniččino tělo tajemný stařeček.",
+        "Prodá královně zlatý kolovrat, přeslici a kužel – za Dorniččiny nohy, ruce a oči.",
+        "Údy přiloží zpět a živou vodou Dorničku oživí.",
+        "Když královna začne příst, zlatý kolovrat zazpívá králi, co se stalo.",
+        "Král najde Dorničku a vezme si ji. Macecha a sestra jsou potrestány stejně, jak ublížily Dorničce."
+      ],
+      "klic": "Jedna z mála balad s dobrým koncem – pohádkový motiv, zločin je odhalen a potrestán."
+    },
+    {
+      "cast": "6. Štědrý den",
+      "souhrn": "Dvě dívky o Štědrém večeru věští v ledu a uvidí každá jiný osud.",
+      "shrnuti": [
+        "O Štědrém večeru jdou Hana a Marie o půlnoci k jezeru.",
+        "Prosekají díru v ledu, aby v ní uviděly svou budoucnost.",
+        "Hana uvidí chalupu a v ní ženicha – Václava.",
+        "Marie uvidí kostel, světla a pohřeb.",
+        "Hana se do roka vdá.",
+        "Marie na jaře zemře."
+      ],
+      "klic": "Budoucnost je daná a nedá se změnit. Lidská zvědavost osud neodvrátí."
+    },
+    {
+      "cast": "7. Holoubek",
+      "souhrn": "Vdova, která otrávila muže, se rychle znovu vdá, ale svědomí ji dožene.",
+      "shrnuti": [
+        "Mladá vdova pláče na pohřbu manžela.",
+        "Ve skutečnosti ho otrávila.",
+        "Brzy ji utěší mladý ženich a svatba je ještě před koncem smutku.",
+        "Na hrobě manžela vyroste dub a na něm sedí holoubek.",
+        "Holoubek smutně vrká a vdově připomíná, co udělala.",
+        "Vdova to nevydrží a skočí do řeky. Pohřbí ji bez kříže, jak se pohřbívali sebevrazi."
+      ],
+      "klic": "Vina a trest zevnitř – trestá ji vlastní svědomí. Holoubek je symbol svědomí. Podle autora měl být středem sbírky."
+    },
+    {
+      "cast": "8. Záhořovo lože",
+      "souhrn": "Mladík jde do pekla pro úpis a loupežník Záhoř dojde pokání.",
+      "shrnuti": [
+        "Mladík zjistí, že ho otec ještě před narozením upsal ďáblu, a vydá se do pekla úpis získat zpět.",
+        "V lese ho přepadne loupežník Záhoř, který zabíjí každého, koho potká.",
+        "Mladík mu řekne, kam jde, a Záhoř ho pustí pod podmínkou, že mu poví, co v pekle viděl.",
+        "Mladík se vrátí s úpisem a vypráví Záhořovi o hrozném loži, které na něj v pekle čeká.",
+        "Záhoř se zhrozí a prosí o radu, jak se zachránit.",
+        "Mladík zarazí do země Záhořův kyj: dokud nevykvete, má se Záhoř kát.",
+        "Po mnoha letech jde kolem starý biskup – ten mladík.",
+        "Najde starce klečícího u jabloně, která z kyje vyrostla a nese ovoce.",
+        "Udělí mu rozhřešení a Záhoř se rozpadne v prach, smířený s Bohem."
+      ],
+      "klic": "Jediná balada, kde je hřích odpuštěn. Ukazuje, že pokání může zachránit i největšího hříšníka."
+    },
+    {
+      "cast": "9. Vodník",
+      "souhrn": "Dívka se stane vodníkovou ženou, a když se nevrátí, vodník zabije jejich dítě.",
+      "shrnuti": [
+        "Vodník sedí na topoli nad jezerem a šije si botičky a kabátek – chystá svatbu.",
+        "Matka varuje dceru, ať nechodí k vodě, protože měla zlý sen.",
+        "Dcera neposlechne a jde prát šátky. Lávka se pod ní prolomí.",
+        "Stane se vodníkovou ženou a porodí mu dítě. V jezeře vidí hrnečky, pod kterými vodník drží duše utopených.",
+        "Smutně zpívá dítěti ukolébavku a prosí vodníka, ať smí jít navštívit matku.",
+        "Vodník ji pustí do klekání, dítě si nechá jako zástavu.",
+        "Matka dceru zpátky nepustí a zamkne dveře.",
+        "Večer vodník buší na dveře a volá ji. Matka odpoví, ať dítě přinese.",
+        "Za dveřmi se ozve rána a na prahu leží mrtvé dítě – hlavička zvlášť a tělíčko zvlášť."
+      ],
+      "klic": "Porušení zákazu (dívka neposlechne matku) i konflikt dvou světů. Nejkrutější konec ve sbírce."
+    },
+    {
+      "cast": "10. Vrba",
+      "souhrn": "Mužova žena v noci spí jako mrtvá; když pokácí vrbu, žena zemře.",
+      "shrnuti": [
+        "Muž se ptá ženy, proč v noci spí jako mrtvá, bez dechu.",
+        "Žena odpoví, že to tak má odmalička a nebojí se.",
+        "Muž jde k staré vědmě a ta mu řekne, že ženina duše v noci odchází do vrby u potoka.",
+        "Muž vrbu pokácí.",
+        "Žena v tu chvíli zemře.",
+        "Z vrby k němu promluví ženin hlas: ať z vrbového dřeva udělá kolébku pro dítě, aby ho matka mohla dál houpat."
+      ],
+      "klic": "Muž poruší přirozený řád, protože chce víc vědět a ovládat. Vztah manželů a matky k dítěti."
+    },
+    {
+      "cast": "11. Lilie",
+      "souhrn": "Mrtvá dívka se promění v lilii, kterou si pán vezme za ženu.",
+      "shrnuti": [
+        "Mladá dívka zemře a přeje si být pohřbena v lese.",
+        "Na jejím hrobě vyroste bílá lilie.",
+        "Mladý pán ji spatří, přesadí si ji do zahrady a v noci se z ní stane krásná žena.",
+        "Ožení se s ní, ale nesmí na ni svítit slunce.",
+        "Pán musí odjet do války a ženu svěří své matce.",
+        "Matka nechá na ženu dopadnout slunce a lilie uvadne."
+      ],
+      "klic": "Přidaná až do 2. vydání. Hranice mezi živým a mrtvým a porušení zákazu cizí rukou."
+    },
+    {
+      "cast": "12. Dceřina kletba",
+      "souhrn": "Rozhovor matky a dcery, která zabila své dítě a proklíná matku.",
+      "shrnuti": [
+        "Celá báseň je dialog. Matka se ptá dcery, proč je tak smutná.",
+        "Dcera se přizná, že utopila své nemanželské dítě.",
+        "Řekne, že se oběsí.",
+        "Matka se ptá, co odkáže milému – dcera mu přeje bídu a neklid.",
+        "Nakonec se matka ptá, co odkáže jí. Dcera jí zanechá kletbu, protože ji před svůdcem neuchránila."
+      ],
+      "klic": "Vina matky za výchovu dítěte. Dramatická forma: jen otázky a odpovědi, gradace ke kletbě."
+    },
+    {
+      "cast": "13. Věštkyně",
+      "souhrn": "Závěrečná báseň: věštby o osudu českého národa.",
+      "shrnuti": [
+        "Věštkyně se obrací k národu a mluví o jeho minulosti.",
+        "Truchlí nad dobou úpadku a nesvobody.",
+        "Připomíná slavnou minulost a staré pověsti.",
+        "Vyjadřuje naději, že národ znovu povstane."
+      ],
+      "klic": "Rámec sbírky spolu s Kyticí – obě mluví o národu. Ukazuje, že sbírka je zamýšlená jako celek."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Karel Jaromír Erben (1811–1870), básník, sběratel lidové slovesnosti, historik a právník. Narodil se v Miletíně v Podkrkonoší.",
+      "Studoval filozofii a práva v Praze, pracoval jako archivář – nakonec byl archivářem hlavního města Prahy.",
+      "Sbíral lidové písně, pohádky a pověsti; od Palackého dostal za úkol zkoumat staré listiny.",
+      "Kytice byla jeho jediná básnická sbírka – psal ji asi 20 let.",
+      "Vydal i sbírky pohádek, například Zlatovlásku a Dlouhého, Širokého a Bystrozrakého."
+    ],
+    "dalsi_dila": [
+      "Písně národní v Čechách (sběr lidových písní)",
+      "Prostonárodní české písně a říkadla",
+      "Sto prostonárodních pohádek a pověstí slovanských",
+      "Zlatovláska, Tři zlaté vlasy děda Vševěda (pohádky)",
+      "Regesta (vydání historických listin)"
+    ],
+    "doba": [
+      "Kytice vyšla roku 1853, v době Bachova absolutismu po revoluci 1848 – útlak, cenzura, zklamání národa.",
+      "Vrcholí národní obrození: zájem o lidovou kulturu, pohádky, písně a českou minulost.",
+      "Romantici v Evropě sbírají lidovou slovesnost (bratři Grimmové v Německu).",
+      "Současníci: Božena Němcová (Babička, pohádky), K. H. Mácha (Máj), F. L. Čelakovský (Ohlas písní českých)."
+    ],
+    "smer": "Romantismus – zájem o lidovou slovesnost, tajemno, nadpřirozeno a zlé osudy. Erben ale na rozdíl od Máchy zdůrazňuje řád: kdo ho poruší, je potrestán. Jeho přísná kompozice a jasná morálka mají blízko ke klasicismu.",
+    "podobna_dila": [
+      {
+        "autor": "K. H. Mácha",
+        "dilo": "Máj (romantismus, opačný postoj k řádu)"
+      },
+      {
+        "autor": "F. L. Čelakovský",
+        "dilo": "Ohlas písní českých"
+      },
+      {
+        "autor": "Jan Neruda",
+        "dilo": "Balady a romance"
+      },
+      {
+        "autor": "G. A. Bürger",
+        "dilo": "Lenora (balada podobná Svatebním košilím)"
+      },
+      {
+        "autor": "J. W. Goethe",
+        "dilo": "Král duchů (balada)"
+      }
+    ]
+  },
+  "smysl_dila": "Erben ukazuje svět, ve kterém platí pevný řád – v rodině, v přírodě i ve víře. Kdo ho poruší, je potrestán, a trest často dopadá i na nevinné, hlavně na děti. Sbírka zároveň zachraňuje staré lidové pověsti a věnuje je národu jako kytici.",
+  "rychle_opakovani": [
+    "Lyrickoepická sbírka 13 balad, romantismus (1853, 2. vyd. 1861 s Lilií)",
+    "Námět: lidové pověsti a pověry",
+    "Hlavní téma: vina a trest, porušení řádu, vztah matky a dítěte",
+    "Zrcadlová kompozice, rámec Kytice + Věštkyně",
+    "Dobrý konec: Poklad, Svatební košile, Zlatý kolovrat, Záhořovo lože",
+    "Jazyk blízký lidové písni: trochej, rým, dialogy, gradace",
+    "Erben = sběratel lidové slovesnosti, archivář Prahy"
+  ],
+  "kviz": [
+    {
+      "otazka": "Jaký žánr převažuje v Kytici?",
+      "moznosti": [
+        "Óda",
+        "Balada",
+        "Elegie",
+        "Bajka"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Ke kterému literárnímu směru Kytice patří?",
+      "moznosti": [
+        "Klasicismus",
+        "Realismus",
+        "Romantismus",
+        "Symbolismus"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Která balada byla přidána až do 2. vydání (1861)?",
+      "moznosti": [
+        "Vodník",
+        "Lilie",
+        "Poklad",
+        "Holoubek"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Které dvě básně tvoří rámec sbírky?",
+      "moznosti": [
+        "Poklad a Dceřina kletba",
+        "Kytice a Věštkyně",
+        "Vodník a Polednice",
+        "Štědrý den a Vrba"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "V co se promění duše matky v úvodní básni Kytice?",
+      "moznosti": [
+        "V lilii",
+        "Ve vrbu",
+        "V mateřídoušku",
+        "V holoubka"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Proč matka v Pokladu ztratí dítě?",
+      "moznosti": [
+        "Zavolá na něj polednici",
+        "Nechá ho ve skále kvůli zlatu",
+        "Neposlechne zákaz chodit k vodě",
+        "Proklne ho"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co zachrání dívku ve Svatebních košilích?",
+      "moznosti": [
+        "Matčin křížek",
+        "Modlitba k Panně Marii a kokrhání kohouta",
+        "Milý ji pustí",
+        "Uteče do kostela"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Ve které baladě dojde hříšník odpuštění?",
+      "moznosti": [
+        "Holoubek",
+        "Záhořovo lože",
+        "Dceřina kletba",
+        "Vodník"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co prozradí králi pravdu o Dorničce?",
+      "moznosti": [
+        "Holoubek",
+        "Zpívající zlatý kolovrat",
+        "Stařeček",
+        "Sen"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co dívky ve Štědrém dni dělají o půlnoci?",
+      "moznosti": [
+        "Lijí olovo",
+        "Pouštějí lodičky",
+        "Dívají se do díry v ledu",
+        "Házejí střevícem"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jakou formu má Dceřina kletba?",
+      "moznosti": [
+        "Vyprávění v ich-formě",
+        "Dialog matky a dcery",
+        "Dopis",
+        "Monolog vypravěče"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Čím se Erben kromě poezie zabýval?",
+      "moznosti": [
+        "Sběrem lidových písní a pohádek",
+        "Malířstvím",
+        "Divadelní režií",
+        "Překlady Shakespeara"
+      ],
+      "spravne": 0
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Kytice je doslova svazek květin – každá balada je jeden kvítek z pověstí národa. Úvodní báseň vysvětluje i symbol: mateřídouška je duše matky, která pečuje o děti. Erben tak sbírku chápe jako dar národu, „matce“.",
+    "body": [
+      {
+        "tema": "Kdo trestá – osud, nebo člověk sám?",
+        "text": "V Polednici a Holoubkovi to není jasné: dítě možná udusila sama matka, vdovu dohání vlastní svědomí. Nadpřirozeno může být jen obrazem lidské viny."
+      },
+      {
+        "tema": "Proč trpí nevinní?",
+        "text": "Za provinění dospělých často platí děti (Polednice, Vodník, Poklad). Erben tím ukazuje, jak velká je odpovědnost matky a rodiny."
+      },
+      {
+        "tema": "Erben × Mácha",
+        "text": "Oba jsou romantici, ale Mácha se proti řádu bouří a jeho hrdina je vzbouřenec. Erben řád hájí – kdo ho poruší, je potrestán."
+      },
+      {
+        "tema": "Inspirace pro další umělce",
+        "text": "Balady zhudebnil Antonín Dvořák (symfonické básně Vodník, Polednice, Zlatý kolovrat, Holoubek). Kytici zfilmoval F. A. Brabec (2000)."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Začátek Vodníka",
+      "kde": "Vodník, 1. část – vodník na topoli šije botičky, matka varuje dceru",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Začátek balady Vodník. Vodník se chystá na svatbu, protože tuší, že k jezeru přijde dívka. Matka měla zlý sen a dceru varuje, ať k vodě nechodí."
+        },
+        {
+          "q": "Jaký verš a rým v úryvku najdeš?",
+          "a": "Trochej (přízvuk na první slabice), převážně čtyřstopý, a sdružený rým (aabb). Rytmus připomíná lidovou píseň."
+        },
+        {
+          "q": "Jak úryvek buduje napětí?",
+          "a": "Kontrast: vodník si klidně šije botičky jako na svatbu, ale čtenář tuší neštěstí. Matčin sen předpovídá tragédii."
+        },
+        {
+          "q": "Jaký motiv celé sbírky se tu objevuje?",
+          "a": "Porušení zákazu – dcera neposlechne matku. Za provinění bude trest."
+        }
+      ]
+    },
+    {
+      "nazev": "Polednice",
+      "kde": "Polednice – matka vaří a dítě křičí, pak přichází polednice",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Čtvrtá balada sbírky. Matka chystá oběd pro muže, dítě zlobí a ona mu ve vzteku vyhrožuje polednicí."
+        },
+        {
+          "q": "Jak je balada stavěná?",
+          "a": "Rychlý spád, gradace od běžné domácí scény k hrůze. Hodně dialogu, přímé řeči a sloves. Na konci pointa – mrtvé dítě."
+        },
+        {
+          "q": "Jak můžeš vyložit konec?",
+          "a": "Doslova: dítě zabila polednice. Realisticky: vyděšená matka ho v náručí udusila. Obojí ukazuje, jak nebezpečný je hněv a neuvážené slovo."
+        },
+        {
+          "q": "Jaké prostředky popisují polednici?",
+          "a": "Konkrétní a strašidelné detaily (malá, shrbená, s holí), zvolání a krátké věty, které zrychlují děj."
+        }
+      ]
+    },
+    {
+      "nazev": "Noční cesta ve Svatebních košilích",
+      "kde": "Svatební košile – mrtvý milý vede dívku nocí a chce, aby zahodila knížku, růženec a křížek",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Dívka v zoufalství prosila Pannu Marii, ať jí vrátí milého, nebo ať umře. V noci si pro ni přišel – ale je mrtvý a vede ji na hřbitov."
+        },
+        {
+          "q": "Jaký prostředek tu převládá?",
+          "a": "Gradace a opakování: milý se znovu a znovu ptá a dívka se postupně zbavuje všech svatých předmětů. Cesta je čím dál rychlejší a temnější."
+        },
+        {
+          "q": "Proč musí dívka zahodit svaté předměty?",
+          "a": "Chránily by ji před mrtvým. Tím, že je odhodí, se vzdává Boží ochrany – symbol odvrácení od víry."
+        },
+        {
+          "q": "Jak balada končí a co to znamená?",
+          "a": "Dívka se modlí, kohout zakokrhá a mrtví ztratí moc. Pokání ji zachrání. Na hrobech zůstanou kusy košil."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Co je balada a jaké má znaky?",
+      "a": "Lyrickoepická báseň s chmurným dějem a tragickým koncem. Rychlý spád, hodně dialogu, napětí, často nadpřirozeno, porušení řádu a trest."
+    },
+    {
+      "q": "Jak je Kytice komponovaná?",
+      "a": "Zrcadlově: úvodní Kytice a závěrečná Věštkyně tvoří rámec, balady mezi nimi tvoří tematické dvojice. Osou měl být Holoubek."
+    },
+    {
+      "q": "Jaké je hlavní téma sbírky?",
+      "a": "Vina a trest za porušení řádu – rodinného, mravního, přírodního. Často jde o vztah matky a dítěte."
+    },
+    {
+      "q": "Porovnej Erbena a Máchu.",
+      "a": "Oba romantici. Mácha: vzbouřený hrdina, pochybnosti, nicota, osobní prožitek. Erben: lidová tradice, pevný řád, vina a trest, morálka."
+    },
+    {
+      "q": "Proč Erben sbíral lidovou slovesnost?",
+      "a": "V duchu národního obrození chtěl zachovat starou českou kulturu a ukázat, že český národ má vlastní bohatou tradici."
+    }
+  ]
+}

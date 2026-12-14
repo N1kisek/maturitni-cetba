@@ -1,0 +1,629 @@
+{
+  "id": "lakomec",
+  "nazev": "Lakomec",
+  "autor": "Molière (Jean-Baptiste Poquelin)",
+  "rok_vydani": 1668,
+  "zeme": "Francie",
+  "obdobi": "Francouzský klasicismus 17. století",
+  "zakladni": {
+    "literarni_druh": "Drama",
+    "literarni_zanr": "Komedie charakterů (s prvky situační komedie)",
+    "literarni_forma": "Próza (nevázaná řeč) – na svou dobu neobvyklé, komedie se tehdy psaly ve verších; 5 dějství dělených na výstupy",
+    "smer": "Klasicismus",
+    "motto": ""
+  },
+  "analyza": {
+    "tema": "Lakota, která ničí rodinu. Bohatý vdovec Harpagon miluje peníze víc než vlastní děti – chce je výhodně oženit a vdát a sám si vzít mladou dívku, do které je zamilovaný jeho syn. Molière zesměšňuje jednu lidskou vlastnost dovedenou do krajnosti.",
+    "motivy": [
+      "lakota a touha po penězích",
+      "věno („bez věna!“)",
+      "zakopaná skříňka s penězi",
+      "lichva a půjčky",
+      "láska mladých proti vůli otce",
+      "konflikt generací (otec × syn)",
+      "přetvářka a lichocení",
+      "krádež a podezírání",
+      "ztracená a znovu nalezená rodina"
+    ],
+    "casoprostor": {
+      "misto": "Paříž, Harpagonův dům – celý děj se odehraje na jednom místě.",
+      "cas": "Současnost autora, 2. polovina 17. století. Děj trvá jeden den."
+    },
+    "kompozice": {
+      "popis": "Chronologická, 5 dějství. Hra dodržuje klasicistní pravidlo tří jednot: jednota místa (Harpagonův dům), času (jeden den) a děje (jedna hlavní zápletka). Komika vzniká hlavně z Harpagonovy povahy, kterou Molière ukazuje v sérii scén. Konec je rozuzlen náhodou: příchod Anselma odhalí, že Valér a Mariana jsou jeho ztracené děti (tzv. deus ex machina).",
+      "struktura_dramatu": [
+        {
+          "faze": "Expozice",
+          "kde": "1. dějství",
+          "co": "Poznáme Harpagona a jeho děti. Eliška tajně miluje Valéra, Kleant chudou Marianu. Harpagon oznámí, že si Marianu vezme sám a děti výhodně ožení a provdá."
+        },
+        {
+          "faze": "Kolize",
+          "kde": "2.–3. dějství",
+          "co": "Kleant zjistí, že lichvářem, od kterého si chce půjčit, je jeho otec. Frosina dohazuje Marianu Harpagonovi. Mariana přijde na návštěvu a pozná v Kleantovi mladíka, který se jí líbí."
+        },
+        {
+          "faze": "Krize",
+          "kde": "4. dějství",
+          "co": "Otec a syn se otevřeně pohádají kvůli Marianě, Harpagon syna prokleje. Čipera ukradne skříňku s penězi – Harpagonův zoufalý monolog."
+        },
+        {
+          "faze": "Peripetie",
+          "kde": "5. dějství",
+          "co": "Komisař vyšetřuje krádež, Jakub křivě obviní Valéra. Valér si myslí, že jde o jeho zasnoubení s Eliškou – nedorozumění."
+        },
+        {
+          "faze": "Katastrofa (rozuzlení)",
+          "kde": "5. dějství – konec",
+          "co": "Anselm pozná ve Valérovi a Marianě své děti. Kleant vrátí skříňku za svolení k sňatku. Dvě svatby, Harpagon zůstane se svými penězi."
+        }
+      ]
+    },
+    "vypravec": "Drama nemá vypravěče. Děj se odvíjí z dialogů a monologů postav, scénické poznámky jsou jen stručné.",
+    "typy_promluv": [
+      "dialog – převažuje, nese děj a komiku",
+      "monolog – Harpagonův zoufalý monolog po krádeži skříňky (4. dějství)",
+      "promluva stranou – postavy prozrazují divákům, co si myslí (např. Harpagon se bojí o své peníze)",
+      "polylog – scény s více postavami (vyšetřování krádeže, závěrečné odhalení)",
+      "výčet – seznam podivných věcí, které má Kleant dostat místo části půjčky",
+      "scénické poznámky – stručné, popisují hlavně pohyb postav"
+    ],
+    "jazyk": {
+      "popis": "Spisovný jazyk, živé a rychlé dialogy, krátké repliky. Postavy mluví podle postavení – sluhové (Čipera, Jakub) lidověji a drze, milenci vznešeně. Komika vzniká opakováním, nedorozuměním a přeháněním. Psáno prózou, takže dialogy působí přirozeně.",
+      "prostredky": [
+        {
+          "nazev": "Opakování (komický refrén)",
+          "priklad": "Harpagon pořád opakuje „bez věna!“, když vysvětluje, proč má Eliška vzít starého Anselma."
+        },
+        {
+          "nazev": "Hyperbola (nadsázka)",
+          "priklad": "Harpagonova lakota je přehnaná – šetří i na jídle pro koně, nechce svíčky, sluhovi zakazuje „otírat“ nábytek, aby se neodřel."
+        },
+        {
+          "nazev": "Gradace",
+          "priklad": "Monolog po krádeži: Harpagon volá zloděje, vraha, nakonec chytí za ruku sám sebe a chce dát zatknout celé město."
+        },
+        {
+          "nazev": "Situační komika – qui pro quo",
+          "priklad": "V 5. dějství Valér mluví o Elišce, Harpagon o skříňce s penězi. Oba používají slovo „poklad“ a mluví každý o něčem jiném."
+        },
+        {
+          "nazev": "Charakterová komika",
+          "priklad": "Harpagon je typ, ne individualita – všechno, co dělá, vychází z jediné vlastnosti, z lakoty."
+        },
+        {
+          "nazev": "Ironie",
+          "priklad": "Valér Harpagonovi přikyvuje a lichotí, přitom si ho dobírá; Čipera drze komentuje pánovu skoupost."
+        },
+        {
+          "nazev": "Sentence (mravní ponaučení)",
+          "priklad": "Valérova věta, že se má jíst, aby se žilo, a ne žít, aby se jedlo. Harpagon si ji chce dát vyrýt nad krb."
+        },
+        {
+          "nazev": "Výčet",
+          "priklad": "Seznam haraburdí, které má Kleant dostat místo části peněz (starý nábytek, loutna, vycpaná ještěrka…)."
+        },
+        {
+          "nazev": "Expresivní výrazy a zvolání",
+          "priklad": "Harpagonovy výkřiky a nadávky („Zloději!“), když zjistí krádež."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Harpagon",
+      "role": "hlavni",
+      "popis": "Bohatý pařížský vdovec, otec Kleanta a Elišky. Peníze půjčuje na lichvářský úrok a deset tisíc tolarů má zakopaných v zahradě.",
+      "povaha": "Lakomý až chorobně, podezíravý a sobecký. Ve všech vidí zloděje, šetří na jídle i na sluzích. Je zároveň směšný i trochu děsivý – kvůli penězům je ochoten obětovat štěstí vlastních dětí.",
+      "vyvoj": "Nemění se. Na konci se vzdá Mariany jen proto, že dostane zpět skříňku a Anselm za něj zaplatí svatby. Odchází „ke své drahé skříňce“ – peníze jsou mu dál nejmilejší."
+    },
+    {
+      "jmeno": "Kleant",
+      "role": "hlavni",
+      "popis": "Harpagonův syn, mladý muž, který se kvůli otcově skouposti zadlužuje, aby mohl slušně žít.",
+      "povaha": "Citlivý, upřímný, ale vůči otci vzdorovitý a otevřeně kritický. Miluje Marianu a chce jí a její nemocné matce pomoct.",
+      "vyvoj": "Od tajného zoufalství přes otevřený vzdor (hádka s otcem, prokletí) k vítězství – díky skříňce otce donutí k souhlasu se sňatkem."
+    },
+    {
+      "jmeno": "Eliška",
+      "role": "vedlejsi",
+      "popis": "Harpagonova dcera.",
+      "povaha": "Rozumná, citlivá, poslušná, ale tajně zasnoubená s Valérem, který jí kdysi zachránil život, když se topila.",
+      "vyvoj": "Odmítne si vzít starého Anselma. Na konci si smí vzít Valéra."
+    },
+    {
+      "jmeno": "Valér",
+      "role": "vedlejsi",
+      "popis": "Mladý šlechtic z Neapole. Aby byl Elišce nablízku, vstoupil k Harpagonovi do služby jako správce domu.",
+      "povaha": "Chytrý, vytrvalý, umí se přetvařovat – Harpagonovi ve všem přikyvuje a lichotí mu, aby získal jeho důvěru.",
+      "vyvoj": "Je křivě obviněn z krádeže. Pak se ukáže, že je synem Anselma (dona Tomase d'Alburci) a bratrem Mariany."
+    },
+    {
+      "jmeno": "Mariana",
+      "role": "vedlejsi",
+      "popis": "Chudá mladá dívka, žije se svou nemocnou matkou.",
+      "povaha": "Skromná, citlivá, poctivá. Sňatek se starým Harpagonem jí je odporný, ale kvůli matce o něm uvažuje.",
+      "vyvoj": "Na konci se ukáže jako Anselmova dcera a Valérova sestra a může si vzít Kleanta."
+    },
+    {
+      "jmeno": "Anselm",
+      "role": "vedlejsi",
+      "popis": "Starý bohatý šlechtic, kterého Harpagon vybral za ženicha pro Elišku – protože si ji vezme bez věna.",
+      "povaha": "Laskavý, velkorysý a čestný. Nechce nikoho nutit do sňatku.",
+      "vyvoj": "Ve skutečnosti je to don Tomas d'Alburci z Neapole, který před lety přišel o rodinu při ztroskotání lodi. Najde děti i manželku a zaplatí obě svatby."
+    },
+    {
+      "jmeno": "Frosina",
+      "role": "vedlejsi",
+      "popis": "Dohazovačka, žena, která se živí zprostředkováním sňatků a různými službami.",
+      "povaha": "Výřečná, prohnaná, lichotivá. Harpagonovi namluví, že Mariana miluje staré muže s brýlemi, a doufá v odměnu.",
+      "vyvoj": "Od Harpagona nedostane nic. Přidá se proto na stranu mladých."
+    },
+    {
+      "jmeno": "Čipera",
+      "role": "vedlejsi",
+      "popis": "Kleantův sluha.",
+      "povaha": "Drzý, chytrý a vtipný. Harpagona nesnáší a otevřeně si dělá legraci z jeho skouposti.",
+      "vyvoj": "Najde a ukradne Harpagonovu skříňku s penězi, čímž pomůže Kleantovi."
+    },
+    {
+      "jmeno": "Mistr Jakub",
+      "role": "vedlejsi",
+      "popis": "Harpagonův kuchař a zároveň kočí – podle toho, kterou práci zrovna dělá, si mění oblečení.",
+      "povaha": "Upřímný a prostořeký, ale i mstivý. Řekne Harpagonovi pravdu o tom, co si o něm lidé myslí, a dostane za to bití.",
+      "vyvoj": "Z pomsty za výprask od Valéra ho křivě obviní z krádeže skříňky."
+    },
+    {
+      "jmeno": "Mistr Šimon",
+      "role": "vedlejsi",
+      "popis": "Zprostředkovatel půjček.",
+      "povaha": "Obchodník bez skrupulí, dohazuje lichvářské půjčky.",
+      "vyvoj": "Nechtěně přivede Kleanta a Harpagona – dlužníka a lichváře – tváří v tvář."
+    },
+    {
+      "jmeno": "Komisař",
+      "role": "vedlejsi",
+      "popis": "Policejní úředník, kterého Harpagon zavolá kvůli krádeži.",
+      "povaha": "Úřední a věcný, ale nijak zvlášť bystrý.",
+      "vyvoj": "—"
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Harpagon",
+      "k": "Mariana",
+      "vztah": "chce si ji vzít"
+    },
+    {
+      "od": "Kleant",
+      "k": "Mariana",
+      "vztah": "miluje ji, je jeho sokem otec"
+    },
+    {
+      "od": "Eliška",
+      "k": "Valér",
+      "vztah": "tajně zasnoubení"
+    },
+    {
+      "od": "Harpagon",
+      "k": "Eliška",
+      "vztah": "chce ji provdat za Anselma bez věna"
+    },
+    {
+      "od": "Anselm",
+      "k": "Valér a Mariana",
+      "vztah": "jejich ztracený otec"
+    },
+    {
+      "od": "Čipera",
+      "k": "Harpagon",
+      "vztah": "ukradne mu skříňku s penězi"
+    }
+  ],
+  "dej_uvod": {
+    "text": "Paříž, 17. století, dům bohatého vdovce Harpagona. Harpagon je tak lakomý, že jeho děti Kleant a Eliška žijí skoro v bídě a on sám má v zahradě zakopáno deset tisíc tolarů. Obě děti jsou tajně zamilované: Eliška do Valéra, který se u otce nechal zaměstnat jako správce, Kleant do chudé dívky Mariany. Jenže Harpagon má s dětmi i se sebou vlastní plány – a ty se řídí jen penězi.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Paříž, Harpagonův dům"
+      },
+      {
+        "k": "Kdy",
+        "v": "17. století; děj trvá jeden den"
+      },
+      {
+        "k": "Kdo proti komu",
+        "v": "Lakomý otec Harpagon × jeho zamilované děti Kleant a Eliška"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "Harpagon chce Marianu pro sebe, syna oženit s bohatou vdovou a dceru provdat za starého Anselma"
+      },
+      {
+        "k": "O co jde",
+        "v": "Mladí se snaží prosadit svou lásku proti otcově lakotě – pomůže jim až krádež jeho skříňky"
+      }
+    ]
+  },
+  "dej_deleni": "Části odpovídají pěti dějstvím hry.",
+  "dej": [
+    {
+      "cast": "1. dějství – tajné lásky a otcovy plány",
+      "souhrn": "Poznáme lásky obou dětí i Harpagonovu lakotu. Harpagon oznámí své plány se sňatky.",
+      "shrnuti": [
+        "Eliška a Valér si vyznávají lásku. Valér ji kdysi zachránil, když se topila, a pak se nechal najmout u jejího otce jako správce, aby jí byl nablízku.",
+        "Valér Elišce vysvětluje, že Harpagonovi ve všem přikyvuje a lichotí – jen tak si u něj může získat důvěru.",
+        "Kleant se svěří sestře, že miluje Marianu, chudou dívku, která žije s nemocnou matkou. Chtěl by jim pomoct, ale kvůli otcově skouposti nemá peníze.",
+        "Harpagon vyžene z domu Kleantova sluhu Čiperu, protože ho podezírá, že všude slídí. Prohledá ho a chce vidět i jeho „druhé ruce“.",
+        "Harpagon si sám pro sebe stěžuje, jak těžké je hlídat peníze – v zahradě má zakopáno deset tisíc tolarů. Když přijdou děti, bojí se, že ho slyšely.",
+        "Harpagon oznámí své plány: sám si vezme Marianu, Kleant si má vzít jednu bohatou vdovu a Eliška starého pana Anselma.",
+        "Kleant je zděšený, že otec chce jeho milou. Udělá se mu nevolno a odejde.",
+        "Eliška odmítá Anselma, a Harpagon proto požádá o radu Valéra.",
+        "Valér na oko souhlasí s Harpagonem. Ten pořád opakuje hlavní argument: Anselm si Elišku vezme „bez věna!“.",
+        "Valér pak Elišce potají radí, ať se zatím nebrání otevřeně a raději předstírá nemoc, než něco vymyslí."
+      ],
+      "klic": "Expozice: všechny zápletky se rozehrají hned na začátku. „Bez věna!“ přesně vystihuje Harpagona – i dceru prodá tomu, kdo bude nejlevnější."
+    },
+    {
+      "cast": "2. dějství – lichvář a dohazovačka",
+      "souhrn": "Kleant si chce půjčit peníze a zjistí, že lichvářem je jeho vlastní otec. Frosina Harpagonovi lichotí kvůli Marianě.",
+      "shrnuti": [
+        "Kleant potřebuje peníze, a tak si přes Čiperu a zprostředkovatele mistra Šimona hledá půjčku.",
+        "Podmínky jsou lichvářské: vysoký úrok a navíc část půjčky nedostane v penězích, ale ve starých věcech.",
+        "Čipera předčítá seznam haraburdí, které má Kleant převzít – starou postel, nábytek, loutnu, vycpanou ještěrku a další nesmysly.",
+        "Kleant je zoufalý, ale souhlasí. Čipera si stěžuje na Harpagona, jaký je to skrblík.",
+        "Mistr Šimon přivede věřitele na schůzku – a je to Harpagon. Otec a syn stojí proti sobě jako lichvář a dlužník.",
+        "Oba se na sebe obořují: Harpagon syna nazve marnotratníkem, Kleant otce lichvářem a zlodějem, který zbohatl na cizí bídě.",
+        "Přijde dohazovačka Frosina. Harpagonovi lichotí, jak dobře a mladě vypadá a že se dožije sta let.",
+        "Namluví mu, že Mariana miluje staré muže, nesnáší mladíky a zbožňuje brýle a vousy.",
+        "Harpagona trápí, že Mariana nemá věno. Frosina mu vypočítává, kolik ušetří na tom, že dívka je skromná a nenáročná – „věno“ prý tvoří to, co neutratí.",
+        "Frosina se snaží za své služby dostat peníze, ale Harpagon vždycky změní téma a odejde. Nedostane nic."
+      ],
+      "klic": "Kolize: konflikt otce a syna vyjde najevo. Harpagon je nejen skrblík, ale i lichvář, který by klidně odíral vlastního syna."
+    },
+    {
+      "cast": "3. dějství – večeře pro nevěstu",
+      "souhrn": "Harpagon chystá večeři pro Marianu co nejlevněji. Jakub dostane výprask, Mariana pozná v Kleantovi svého milého.",
+      "shrnuti": [
+        "Harpagon svolá služebnictvo a rozdává pokyny k večeři: hlavně ať se nic nerozbije, nevypije a nesní víc, než je nutné.",
+        "Mistr Jakub je kuchař i kočí; podle toho, s kým zrovna Harpagon mluví, si mění kabát. Na otázku, co uvařit, chce peníze – což Harpagona rozčílí.",
+        "Valér nadšeně podporuje skoupost: na večeři má být jídlo, které rychle zasytí. Prohlásí, že se má jíst, aby se žilo, a ne žít, aby se jedlo – Harpagon si to chce dát vyrýt nad krb.",
+        "Jakub jako kočí si stěžuje, že koně jsou tak vyhladovělí, že ani nestojí na nohou.",
+        "Harpagon chce vědět, co si o něm lidé říkají. Jakub mu upřímně vypráví posměšné historky o jeho lakotě – a dostane za to bití.",
+        "Valér se Jakubovi vysměje. Jakub se rozzlobí, Valér ho zažene holí. Jakub si přísahá pomstu.",
+        "Přijde Mariana s Frosinou. Je nervózní a Harpagon je jí odporný, mluví s ní nemotorně a směšně.",
+        "Mariana pozná v Kleantovi mladíka, který se jí už dříve líbil.",
+        "Kleant mluví k Marianě jakoby jménem otce, ale ve skutečnosti jí vyznává lásku sám za sebe. Harpagon to nechápe.",
+        "Kleant otci stáhne z prstu diamantový prsten a daruje ho Marianě „jménem otce“. Harpagon zuří, ale před nevěstou nemůže nic říct."
+      ],
+      "klic": "Vrchol charakterové komiky: Harpagonova lakota ve všech podobách. Scéna s prstenem ukazuje, jak syn otce přechytračí."
+    },
+    {
+      "cast": "4. dějství – hádka a krádež",
+      "souhrn": "Harpagon vyzví od syna pravdu o Marianě a prokleje ho. Čipera ukradne skříňku a Harpagon propadne zoufalství.",
+      "shrnuti": [
+        "Kleant, Mariana, Eliška a Frosina se radí, jak Harpagona od sňatku odradit. Frosina navrhne nastrčit mu falešnou bohatou šlechtičnu.",
+        "Harpagon přistihne Kleanta, jak líbá Marianě ruku, a začne být podezíravý.",
+        "Na oko synovi řekne, že si to se sňatkem rozmyslel a Marianu by mu dal. Kleant se nechá napálit a přizná, že ji miluje.",
+        "Harpagon se rozzuří a zakáže mu na ni myslet. Kleant se odmítne vzdát.",
+        "Mistr Jakub se nabídne jako smírčí soudce. Každému zvlášť vyřídí, že ten druhý ustoupil – otec a syn se na chvíli usmíří.",
+        "Když zjistí, že nikdo neustoupil, hádka propukne znovu. Harpagon syna vydědí a prokleje.",
+        "Čipera přiběhne za Kleantem se skříňkou, kterou vykopal v zahradě – v ní jsou otcovy peníze.",
+        "Harpagon zjistí krádež a propadne šílenství. V monologu volá zloděje a vraha, chce zatknout celé město.",
+        "V zoufalství chytí za ruku sám sebe, jako by chytil zloděje. Obrací se i k publiku – podezírá každého v hledišti.",
+        "Rozhodne se zavolat komisaře a dát všechny vyslýchat, a když se peníze nenajdou, chce oběsit všechny včetně sebe."
+      ],
+      "klic": "Krize: dvě rány pro Harpagona – vzpoura syna a ztráta peněz. Monolog po krádeži je nejslavnější scéna hry a ukazuje, že peníze jsou pro něj život."
+    },
+    {
+      "cast": "5. dějství – vyšetřování a šťastný konec",
+      "souhrn": "Jakub křivě obviní Valéra. Anselm najde ztracené děti a Kleant vymění skříňku za souhlas se sňatkem.",
+      "shrnuti": [
+        "Komisař vyslýchá služebnictvo. Mistr Jakub se pomstí Valérovi a obviní ho z krádeže.",
+        "Harpagon obviní Valéra, ten si myslí, že vyšlo najevo jeho tajné zasnoubení s Eliškou, a přizná se – ale k něčemu jinému.",
+        "Následuje nedorozumění (qui pro quo): Valér mluví o Elišce, Harpagon o penězích, oba o „pokladu“. Valér slibuje, že ho nikdy neopustí, Harpagon chce skříňku zpět.",
+        "Harpagon zjistí, že dcera je zasnoubená se sluhou. Zuří a chce dát Valéra potrestat a Elišku zavřít do kláštera.",
+        "Přijde Anselm. Valér prohlásí, že není obyčejný sluha – je synem dona Tomase d'Alburci z Neapole.",
+        "Vypráví, že před šestnácti lety rodina ztroskotala na moři a on si myslel, že všichni zahynuli.",
+        "Mariana pozná, že Valér je její bratr – i ona s matkou ztroskotání přežila.",
+        "Anselm se dojatě přizná, že je don Tomas d'Alburci, jejich otec. Rodina je znovu pohromadě.",
+        "Kleant otci řekne, že ví, kde je skříňka – vrátí ji, když mu otec dovolí vzít si Marianu.",
+        "Harpagon souhlasí s oběma sňatky, ale jen když Anselm zaplatí obě svatby, komisaře a ušije mu nový oblek. Pak odchází ke své drahé skříňce."
+      ],
+      "klic": "Peripetie a rozuzlení: šťastný konec přinese náhoda (deus ex machina). Harpagon se nepoučí – zůstane sám se svými penězi."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Molière, vlastním jménem Jean-Baptiste Poquelin (1622–1673), francouzský dramatik, herec a ředitel divadla.",
+      "Byl synem bohatého čalouníka, ale místo otcova řemesla si vybral divadlo. Léta kočoval s divadelní společností po Francii.",
+      "Získal přízeň krále Ludvíka XIV. a hrál v Paříži; jeho hry ale často pobuřovaly církev a šlechtu (Tartuffe byl několik let zakázán).",
+      "Hrál hlavní role ve svých hrách, i Harpagona.",
+      "Zemřel po čtvrtém představení hry Zdravý nemocný, ve které sám hrál hlavní roli."
+    ],
+    "dalsi_dila": [
+      "Tartuffe (Svatoušek)",
+      "Misantrop",
+      "Don Juan",
+      "Zdravý nemocný",
+      "Měšťák šlechticem"
+    ],
+    "doba": [
+      "Francie za absolutistické vlády Ludvíka XIV. („Král Slunce“), Versailles, rozkvět dvorské kultury.",
+      "Racionalismus (René Descartes) – důraz na rozum, řád a pravidla.",
+      "Klasicismus se inspiruje antikou; Lakomec vychází z Plautovy komedie Komedie o hrnci.",
+      "Současníci: dramatici Pierre Corneille a Jean Racine (tragédie), bajkař La Fontaine, teoretik Boileau (Umění básnické)."
+    ],
+    "smer": "Klasicismus – umění řádu a rozumu podle antických vzorů. V dramatu platí pravidlo tří jednot (místa, času, děje) a přísné oddělení žánrů na vysoké (tragédie) a nízké (komedie, bajka). Komedie má zesměšňovat lidské vady a tím vychovávat.",
+    "podobna_dila": [
+      {
+        "autor": "Plautus",
+        "dilo": "Komedie o hrnci (předloha Lakomce)"
+      },
+      {
+        "autor": "N. V. Gogol",
+        "dilo": "Revizor (komedie charakterů)"
+      },
+      {
+        "autor": "Carlo Goldoni",
+        "dilo": "Sluha dvou pánů"
+      },
+      {
+        "autor": "William Shakespeare",
+        "dilo": "Kupec benátský (lichvář Shylock)"
+      },
+      {
+        "autor": "Honoré de Balzac",
+        "dilo": "Evženie Grandetová (lakomý otec)"
+      }
+    ]
+  },
+  "smysl_dila": "Molière ukazuje, jak jedna vášeň – lakota – pohltí člověka celého a zničí jeho vztahy k rodině. Harpagon je směšný, ale i varovný: kdo miluje peníze víc než lidi, zůstane sám. Komedie má diváky smíchem vychovávat.",
+  "rychle_opakovani": [
+    "Drama, komedie charakterů, 5 dějství, klasicismus (1668)",
+    "Psáno prózou – na svou dobu neobvyklé",
+    "Tři jednoty: Paříž, jeden den, jeden děj",
+    "Harpagon: lakota ničí rodinu, „bez věna!“",
+    "Zápletka: otec a syn milují stejnou dívku (Marianu)",
+    "Krádež skříňky → Harpagonův monolog, qui pro quo s Valérem",
+    "Rozuzlení náhodou: Anselm = otec Valéra a Mariany"
+  ],
+  "kviz": [
+    {
+      "otazka": "Ke kterému literárnímu směru patří Lakomec?",
+      "moznosti": [
+        "Renesance",
+        "Klasicismus",
+        "Romantismus",
+        "Realismus"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jaký je literární druh a žánr díla?",
+      "moznosti": [
+        "Drama, tragédie",
+        "Drama, komedie",
+        "Epika, satira",
+        "Drama, fraška ve verších"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Které klasicistní pravidlo hra dodržuje?",
+      "moznosti": [
+        "Pravidlo tří jednot",
+        "Rozdělení na tři dějství",
+        "Psaní ve verších",
+        "Tragický konec"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "Proč chce Harpagon provdat Elišku za Anselma?",
+      "moznosti": [
+        "Anselm je jeho přítel",
+        "Eliška Anselma miluje",
+        "Anselm si ji vezme bez věna",
+        "Anselm mu dluží peníze"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Koho chce Harpagon sám pojmout za ženu?",
+      "moznosti": [
+        "Frosinu",
+        "Marianu",
+        "Bohatou vdovu",
+        "Elišku"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdo je lichvář, od kterého si chce Kleant půjčit?",
+      "moznosti": [
+        "Mistr Šimon",
+        "Anselm",
+        "Jeho otec Harpagon",
+        "Valér"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Kdo ukradne Harpagonovu skříňku s penězi?",
+      "moznosti": [
+        "Valér",
+        "Mistr Jakub",
+        "Čipera",
+        "Frosina"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Proč mistr Jakub obviní z krádeže Valéra?",
+      "moznosti": [
+        "Viděl ho v zahradě",
+        "Chce se mu pomstít za výprask",
+        "Dostal za to peníze od Kleanta",
+        "Valér se přiznal"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak se nazývá komické nedorozumění Valéra a Harpagona v 5. dějství?",
+      "moznosti": [
+        "Deus ex machina",
+        "Qui pro quo",
+        "Katarze",
+        "Peripetie"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kým se na konci ukáže Anselm?",
+      "moznosti": [
+        "Harpagonovým bratrem",
+        "Otcem Valéra a Mariany",
+        "Převlečeným komisařem",
+        "Frosininým manželem"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Ze které antické komedie Molière vycházel?",
+      "moznosti": [
+        "Aristofanés: Ptáci",
+        "Plautus: Komedie o hrnci",
+        "Sofoklés: Král Oidipus",
+        "Terentius: Bratři"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Co Harpagon na konci žádá, než svolí ke sňatkům?",
+      "moznosti": [
+        "Aby mu Kleant splatil dluhy",
+        "Aby Anselm zaplatil svatby a nový oblek",
+        "Aby si mohl vzít Frosinu",
+        "Aby Valér zůstal sloužit zadarmo"
+      ],
+      "spravne": 1
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Název nepojmenovává člověka, ale vlastnost. Harpagon není plnokrevná postava s vývojem, je to typ – ztělesnění lakoty. Tak to klasicistní komedie dělá: vezme jednu vadu, dovede ji do krajnosti a vystaví na posměch.",
+    "body": [
+      {
+        "tema": "Je Lakomec jen komedie?",
+        "text": "Pod smíchem je dost temný příběh: otec, který chce prodat dceru, odírá syna a podezírá i vlastní ruku. Harpagon je směšný, ale jeho děti trpí doopravdy."
+      },
+      {
+        "tema": "Šťastný konec díky náhodě",
+        "text": "Rozuzlení přinese náhodné odhalení rodiny (deus ex machina), ne změna Harpagona. Molière tím říká, že lakomce nic nepoučí – zachránit se dají jen ostatní."
+      },
+      {
+        "tema": "Morálka mladých",
+        "text": "Ani mladí nejsou úplně čistí – Valér se přetvařuje, Kleant otce okrádá o prsten, Čipera krade. Ve světě, kde vládne lakota, se musí bránit lstí."
+      },
+      {
+        "tema": "Aktuálnost dnes",
+        "text": "Vztah k penězům, konflikt generací i otázka, jestli se dá láska koupit, platí dodnes. Jméno Harpagon se dokonce používá jako označení pro lakomce."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "„Bez věna!“",
+      "kde": "1. dějství – Harpagon se radí s Valérem o sňatku Elišky s Anselmem",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "1. dějství. Harpagon právě oznámil dětem, že Eliška si má vzít starého Anselma. Eliška odmítá, a tak Harpagon chce, aby to posoudil Valér, o jehož lásce k Elišce neví."
+        },
+        {
+          "q": "Jaký prostředek tu vytváří komiku?",
+          "a": "Opakování – Harpagon na každou Valérovu námitku odpoví „bez věna!“. Tím se komicky odhalí, že mu jde jen o peníze, ne o dceřino štěstí."
+        },
+        {
+          "q": "Jak se v úryvku chová Valér a proč?",
+          "a": "Na oko souhlasí s Harpagonem a lichotí mu, ale nenápadně podsouvá námitky. Přetvařuje se, protože si chce udržet místo v domě a Harpagonovu důvěru."
+        },
+        {
+          "q": "Co úryvek vypovídá o Harpagonovi?",
+          "a": "Je lakomý až do krajnosti – dceru by dal komukoli, kdo ji vezme zadarmo. Je to charakterová komika: vše, co říká, vychází z jedné vlastnosti."
+        }
+      ]
+    },
+    {
+      "nazev": "Harpagonův monolog po krádeži",
+      "kde": "4. dějství, konec – Harpagon zjistí, že mu zmizela skříňka s penězi",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "4. dějství. Harpagon se právě pohádal se synem a prokletím ho vydědil. Čipera mezitím vykopal v zahradě skříňku a předal ji Kleantovi. Harpagon zjistí, že peníze zmizely."
+        },
+        {
+          "q": "Jaké jazykové prostředky v monologu převažují?",
+          "a": "Zvolání, opakování, řečnické otázky a gradace – Harpagon volá o pomoc, obviňuje všechny, chytí za ruku sám sebe. Krátké, úsečné věty vyjadřují zmatek."
+        },
+        {
+          "q": "Proč je scéna zároveň komická i smutná?",
+          "a": "Je směšné, jak přehání (chce oběsit celé město i sebe), ale zároveň je vidět, že peníze jsou pro něj jediná láska – mluví o nich jako o milované bytosti."
+        },
+        {
+          "q": "Jaký typ promluvy to je a čím je zvláštní?",
+          "a": "Monolog. Harpagon se v něm obrací i k divákům a podezírá je – ruší hranici mezi jevištěm a hledištěm."
+        }
+      ]
+    },
+    {
+      "nazev": "Nedorozumění s Valérem",
+      "kde": "5. dějství – Harpagon vyslýchá Valéra, kterého Jakub obvinil z krádeže",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "5. dějství. Komisař vyšetřuje krádež a mistr Jakub z pomsty obviní Valéra. Harpagon si ho zavolá a chce, aby se přiznal."
+        },
+        {
+          "q": "Na čem stojí komika scény?",
+          "a": "Na nedorozumění (qui pro quo): Valér si myslí, že je řeč o jeho tajném zasnoubení s Eliškou, Harpagon mluví o penězích. Oba mluví o „pokladu“, každý o jiném."
+        },
+        {
+          "q": "Co scéna vypovídá o hodnotách obou postav?",
+          "a": "Pro Valéra je pokladem Eliška, pro Harpagona peníze. Kontrast lásky a lakoty je hlavní myšlenka celé hry."
+        },
+        {
+          "q": "Jak scéna posune děj?",
+          "a": "Vyjde najevo zasnoubení Elišky a Valéra. Harpagon zuří, ale vzápětí přijde Anselm a začne rozuzlení."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Jaké znaky klasicismu v díle najdeš?",
+      "a": "Pravidlo tří jednot (jeden dům, jeden den, jeden děj), inspirace antikou (Plautus), komedie jako nízký žánr, který zesměšňuje lidskou vadu a má vychovávat, typizované postavy."
+    },
+    {
+      "q": "Proč je Lakomec komedií charakterů?",
+      "a": "Komika vychází hlavně z Harpagonovy povahy – lakoty. Postava je typ, ne individualita; všechny jeho činy vycházejí z jedné vlastnosti."
+    },
+    {
+      "q": "Co je deus ex machina a jak se v díle projevuje?",
+      "a": "Nečekané rozuzlení „shůry“, náhodou. Příchod Anselma, který pozná své ztracené děti, vyřeší všechny problémy najednou."
+    },
+    {
+      "q": "Porovnej Lakomce s Revizorem.",
+      "a": "Obě jsou komedie charakterů a končí odhalením. Molière zesměšňuje jednu vadu jednoho člověka a končí šťastně; Gogol kritizuje celý systém a hra končí hrozbou trestu."
+    },
+    {
+      "q": "Čím byl Lakomec na svou dobu neobvyklý?",
+      "a": "Byl napsaný prózou, ne ve verších, jak bylo u pětiaktové komedie zvykem. Současníci to zprvu brali jako nedostatek."
+    }
+  ]
+}

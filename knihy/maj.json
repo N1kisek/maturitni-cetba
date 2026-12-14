@@ -1,0 +1,606 @@
+{
+  "id": "maj",
+  "nazev": "Máj",
+  "autor": "Karel Hynek Mácha",
+  "rok_vydani": 1836,
+  "zeme": "Čechy (Rakouské císařství)",
+  "obdobi": "Český romantismus, 1. polovina 19. století",
+  "zakladni": {
+    "literarni_druh": "Lyrika a epika – lyrickoepická skladba",
+    "literarni_zanr": "Lyrickoepická báseň (romantická poema)",
+    "literarni_forma": "Poezie – vázaná řeč, převážně jambický čtyřstopý verš, rým sdružený i střídavý; 4 zpěvy a 2 intermezza",
+    "smer": "Romantismus",
+    "motto": "Báseň je věnovaná „Hynku Kommovi, měšťanu pražskému“. Hned po vydání ji kritici (např. J. K. Tyl) odmítli, protože nebyla vlastenecká ani mravně poučná."
+  },
+  "analyza": {
+    "tema": "Tragický osud vyděděnce Viléma, který z lásky zabije svého otce a čeká na popravu. Pod příběhem je hlavní téma: smysl lidského života, který končí smrtí, a krása přírody, která člověka přežije. Básník v Vilémově osudu vidí i svůj vlastní.",
+    "motivy": [
+      "první máj – láska a jarní příroda",
+      "nevěra a svádění",
+      "otcovražda",
+      "vina a trest",
+      "smrt a nicota („nic“)",
+      "vězení a čekání na popravu",
+      "domov a vlast („krásná zem“)",
+      "ztracené mládí a pomíjivost",
+      "noc, jezero, měsíc, hvězdy"
+    ],
+    "casoprostor": {
+      "misto": "Krajina kolem jezera pod horou s hradem – podle všeho inspirovaná krajem u Doks a hradu Bezděz. Vězení ve věži, popraviště na pahorku.",
+      "cas": "Neurčitá minulost. Děj prvních tří zpěvů trvá asi den – od večera 1. máje do druhé noci. Čtvrtý zpěv se odehrává o sedm let později, opět 1. máje."
+    },
+    "kompozice": {
+      "popis": "Báseň má 4 zpěvy a 2 intermezza (mezihry), která následují po 1. a 3. zpěvu. Děj není vyprávěný souvisle – podstatné události (vražda otce, Jarmilina nevěra) se čtenář dozví jen zpětně z promluv postav. Kompozice je kruhová: báseň začíná i končí veršem o pozdním večeru prvního máje. Lyrické pasáže (popisy přírody, Vilémovy úvahy) převažují nad dějem.",
+      "struktura": [
+        {
+          "faze": "Expozice",
+          "kde": "1. zpěv",
+          "co": "Májový večer, Jarmila čeká u jezera na Viléma. Plavec jí přinese zprávu, že Vilém zabil jejího svůdce – svého otce – a ráno bude popraven. Jarmila se utopí."
+        },
+        {
+          "faze": "Kolize",
+          "kde": "2. zpěv",
+          "co": "Vilém ve vězení vzpomíná na svůj život a přemýšlí o smrti a o tom, co bude po ní."
+        },
+        {
+          "faze": "Krize",
+          "kde": "Intermezzo I",
+          "co": "O půlnoci se na popravišti scházejí duchové přírody a chystají se na Vilémovu smrt."
+        },
+        {
+          "faze": "Peripetie",
+          "kde": "3. zpěv",
+          "co": "Ráno vedou Viléma na popraviště. Loučí se s krásnou zemí a je popraven."
+        },
+        {
+          "faze": "Katastrofa a doznění",
+          "kde": "Intermezzo II, 4. zpěv",
+          "co": "Lupiči truchlí nad svým vůdcem. O sedm let později přijde na místo básník a ve Vilémově osudu pozná svůj vlastní."
+        }
+      ]
+    },
+    "vypravec": "Vypravěč v er-formě vypráví děj a popisuje přírodu. Ve 4. zpěvu vstupuje do básně sám jako postava – básník, který přichází na místo popravy (ich-forma). Velké části tvoří přímé promluvy postav, hlavně Vilémův monolog.",
+    "typy_promluv": [
+      "pásmo vypravěče – lyrické popisy přírody a děje",
+      "dialog – rozhovor Jarmily s plavcem (1. zpěv)",
+      "monolog – Vilémova úvaha ve vězení (2. zpěv) a jeho rozloučení se zemí (3. zpěv)",
+      "sborové promluvy – duchové v Intermezzu I, lupiči v Intermezzu II",
+      "lyrická promluva básníka – 4. zpěv, vlastní vzpomínky a pocity",
+      "apostrofa – oslovení země, přírody, mládí"
+    ],
+    "jazyk": {
+      "popis": "Velmi hudební, libozvučný jazyk (eufonie). Mácha pečlivě volí hlásky, aby verše zněly melodicky. Bohatá obraznost, kontrasty světla a tmy, lásky a smrti, krásy přírody a lidského utrpení. Časté jsou inverze (obrácený slovosled) a citově zabarvená slova.",
+      "prostredky": [
+        {
+          "nazev": "Eufonie (libozvučnost)",
+          "priklad": "Začátek básně – verše o pozdním večeru prvního máje, kde se opakují měkké hlásky a vytvářejí melodii."
+        },
+        {
+          "nazev": "Personifikace",
+          "priklad": "„O lásce šeptal tichý mech“ – příroda mluví o lásce jako člověk."
+        },
+        {
+          "nazev": "Inverze (obrácený slovosled)",
+          "priklad": "„Hrdliččin zval ku lásce hlas“ – přívlastek a podmět jsou rozdělené a přeházené kvůli rytmu."
+        },
+        {
+          "nazev": "Kontrast",
+          "priklad": "Krásná májová příroda proti Vilémovu utrpení a smrti, světlo proti tmě, láska proti vraždě."
+        },
+        {
+          "nazev": "Epiteton (básnický přívlastek)",
+          "priklad": "„tichý mech“, „pozdní večer“, „borový háj“ – přívlastky dotvářejí náladu krajiny."
+        },
+        {
+          "nazev": "Epizeuxis a opakování",
+          "priklad": "Vilémovo opakované „nic“ při úvahách o tom, co čeká po smrti."
+        },
+        {
+          "nazev": "Řečnické otázky",
+          "priklad": "Vilémovy otázky ve vězení – co je po smrti, proč musí trpět on."
+        },
+        {
+          "nazev": "Apostrofa",
+          "priklad": "Vilémovo loučení s krásnou zemí ve 3. zpěvu, oslovení v závěru 4. zpěvu."
+        },
+        {
+          "nazev": "Metafora a symbol",
+          "priklad": "Máj jako symbol lásky a mládí, jezero a noc jako obraz smutku a smrti."
+        }
+      ]
+    }
+  },
+  "postavy": [
+    {
+      "jmeno": "Vilém",
+      "role": "hlavni",
+      "popis": "Obávaný vůdce loupežníků, „strašný lesů pán“. Jako dítě ho otec vyhnal z domu a vyrostl mezi lupiči.",
+      "povaha": "Romantický hrdina – vyděděnec a vzbouřenec. Vášnivý, hrdý a osamělý. Ve vězení ale přemýšlí o smyslu života a smrti a lituje, že musí opustit krásnou zemi.",
+      "vyvoj": "Zabil svůdce své milé – a pak zjistil, že to byl jeho otec. Ve vězení prožívá úzkost z nicoty, ráno přijme smrt. Je popraven."
+    },
+    {
+      "jmeno": "Jarmila",
+      "role": "hlavni",
+      "popis": "Vilémova milá, mladá dívka, která na něj čeká u jezera.",
+      "povaha": "Něžná, zamilovaná a zranitelná. Nechala se svést jiným mužem, což se Vilém dozvěděl.",
+      "vyvoj": "Když jí plavec řekne, že Vilém zabil jejího svůdce a bude popraven, utopí se v jezeře."
+    },
+    {
+      "jmeno": "Básník (Hynek)",
+      "role": "hlavni",
+      "popis": "Vypravěč, který ve 4. zpěvu sám vstoupí do děje. Po sedmi letech přichází 1. máje na místo popravy.",
+      "povaha": "Smutný, citlivý poutník, který se cítí stejně ztracený jako Vilém.",
+      "vyvoj": "Když vidí ostatky na kole, uvědomí si, že i jeho mládí je pryč. Na konci volá jména Hynek, Vilém, Jarmila – spojuje svůj osud s jejich."
+    },
+    {
+      "jmeno": "Vilémův otec",
+      "role": "vedlejsi",
+      "popis": "Muž, který kdysi vyhnal malého Viléma z domu. Později svedl Jarmilu.",
+      "povaha": "Nevystupuje přímo, dozvídáme se o něm jen z vyprávění.",
+      "vyvoj": "Vilém ho zabije, aniž ví, kdo to je."
+    },
+    {
+      "jmeno": "Plavec",
+      "role": "vedlejsi",
+      "popis": "Člun pluje k Jarmile po jezeře. Jarmila doufá, že je to Vilém.",
+      "povaha": "Posel zlé zprávy.",
+      "vyvoj": "Řekne Jarmile o vraždě a o tom, že Vilém bude ráno popraven."
+    },
+    {
+      "jmeno": "Strážce vězení",
+      "role": "vedlejsi",
+      "popis": "Hlídá Viléma ve věži.",
+      "povaha": "Tichý svědek Vilémova zoufalství.",
+      "vyvoj": "—"
+    },
+    {
+      "jmeno": "Duchové přírody",
+      "role": "vedlejsi",
+      "popis": "Sbor nadpřirozených hlasů v Intermezzu I – duch země, hlasy noci a měsíce.",
+      "povaha": "Truchlí a chystají místo na Vilémovu smrt.",
+      "vyvoj": "—"
+    },
+    {
+      "jmeno": "Lupiči",
+      "role": "vedlejsi",
+      "popis": "Vilémova družina z lesů.",
+      "povaha": "Věrní svému vůdci.",
+      "vyvoj": "V Intermezzu II v noci truchlí nad jeho smrtí."
+    }
+  ],
+  "vztahy": [
+    {
+      "od": "Vilém",
+      "k": "Jarmila",
+      "vztah": "milují se"
+    },
+    {
+      "od": "Otec",
+      "k": "Jarmila",
+      "vztah": "svedl ji"
+    },
+    {
+      "od": "Vilém",
+      "k": "Otec",
+      "vztah": "zabije ho, aniž ví, že je to jeho otec"
+    },
+    {
+      "od": "Otec",
+      "k": "Vilém",
+      "vztah": "vyhnal ho jako dítě z domu"
+    },
+    {
+      "od": "Lupiči",
+      "k": "Vilém",
+      "vztah": "jejich vůdce"
+    },
+    {
+      "od": "Básník",
+      "k": "Vilém",
+      "vztah": "ztotožňuje se s jeho osudem"
+    }
+  ],
+  "dej_uvod": {
+    "text": "Večer 1. máje, krajina s jezerem pod horou s hradem. Mladá Jarmila čeká na břehu na svého milého Viléma, vůdce loupežníků. Ještě neví, co se stalo: Jarmila podlehla jinému muži a Vilém ho ze žárlivosti zabil. Teprve pak zjistil, že to byl jeho vlastní otec, který ho kdysi vyhnal z domu. Teď Vilém sedí ve věži a ráno ho čeká poprava.",
+    "udaje": [
+      {
+        "k": "Kde",
+        "v": "Jezero pod hradem (inspirace krajem u Doks a Bezdězu), vězení ve věži, popraviště na pahorku"
+      },
+      {
+        "k": "Kdy",
+        "v": "Večer 1. máje a následující den; 4. zpěv o sedm let později"
+      },
+      {
+        "k": "Kdo",
+        "v": "Vilém, vůdce lupičů; jeho milá Jarmila; básník-vypravěč"
+      },
+      {
+        "k": "Výchozí situace",
+        "v": "Vilém zabil Jarmilina svůdce, svého otce, a čeká na popravu"
+      },
+      {
+        "k": "O co jde",
+        "v": "Poslední noc a smrt vyděděnce – a otázka, má-li život po smrti nějaký smysl"
+      }
+    ]
+  },
+  "dej_deleni": "Části odpovídají čtyřem zpěvům a dvěma intermezzům básně.",
+  "dej": [
+    {
+      "cast": "1. zpěv – májový večer u jezera",
+      "souhrn": "Jarmila čeká na Viléma, místo něj připluje plavec se zprávou o vraždě. Jarmila se utopí.",
+      "shrnuti": [
+        "Báseň začíná slavným popisem večera 1. máje: kvete strom, voní háj, zpívá slavík a hrdlička volá k lásce.",
+        "Nad jezerem svítí měsíc a hvězdy, v hladině se zrcadlí příroda.",
+        "Na břehu sedí mladá dívka Jarmila a čeká na milého Viléma. Je smutná.",
+        "Po jezeře k ní pluje člun. Jarmila doufá, že je to Vilém.",
+        "Z člunu vystoupí plavec – ale není to Vilém.",
+        "Plavec jí řekne, že Vilém, obávaný pán lesů, je ve vězení a zítra bude popraven.",
+        "Zabil prý jejího svůdce – a ten svůdce byl jeho vlastní otec.",
+        "Jarmila je zdrcená vinou i žalem. Vrhne se do jezera a utopí se."
+      ],
+      "klic": "Expozice a zároveň první tragédie. Kontrast krásné májové přírody s lidským neštěstím. Celá minulost se čtenář dozví jen ze zprávy plavce."
+    },
+    {
+      "cast": "2. zpěv – Vilém ve vězení",
+      "souhrn": "Vilém v noci před popravou vzpomíná na svůj život a přemýšlí o smrti.",
+      "shrnuti": [
+        "Vilém sedí v okovech ve věži. Z vlhkých stěn padají kapky vody a odměřují čas.",
+        "Vzpomíná na dětství: otec ho vyhnal z domu a on vyrostl mezi loupežníky.",
+        "Stal se jejich vůdcem, „strašným pánem lesů“.",
+        "Zamiloval se do Jarmily a zjistil, že ji svedl jiný muž. Ze žárlivosti ho zabil.",
+        "Až potom se dozvěděl, že zabil vlastního otce. Cítí se spíš obětí osudu než zločincem.",
+        "Přemýšlí, co ho čeká po smrti. Bojí se, že nic – žádný ráj ani peklo, jen prázdnota.",
+        "Opakuje si slovo „nic“ a trápí ho, že opustí krásnou zemi a lásku.",
+        "Strážce venku slyší jeho vzdechy a padající kapky."
+      ],
+      "klic": "Filozofické jádro básně: romantická úzkost z nicoty a otázka smyslu života. Vilém je romantický hrdina – vyděděnec, který se bouří proti osudu."
+    },
+    {
+      "cast": "Intermezzo I – půlnoc na popravišti",
+      "souhrn": "O půlnoci se na místě popravy shromáždí duchové přírody.",
+      "shrnuti": [
+        "Je půlnoc. Na pahorku, kde stojí popraviště, se scházejí duchové.",
+        "Promlouvají hlasy přírody – země, noci, měsíce, větru a jezera.",
+        "Chystají místo pro Vilémovu smrt a truchlí nad ním.",
+        "Vilém je pro ně součástí přírody, kterou bude muset opustit.",
+        "Atmosféra je strašidelná a smutná – noc, tma, mlha, měsíc."
+      ],
+      "klic": "Lyrická mezihra: děj se zastaví a příroda sama oplakává člověka. Typicky romantický motiv – noc, nadpřirozeno, smrt."
+    },
+    {
+      "cast": "3. zpěv – poprava",
+      "souhrn": "Ráno vedou Viléma na popraviště. Loučí se se zemí a je popraven.",
+      "shrnuti": [
+        "Ráno se na pahorku u jezera schází zástup lidí.",
+        "Vilém jde na popravu klidný, dívá se na krajinu kolem.",
+        "Naposledy se loučí s krásnou zemí, kterou miluje – s horami, lesy, jezerem a oblaky.",
+        "Prosí oblaka, ať pozdraví jeho zemi a jeho milou.",
+        "Lituje, že ho čeká smrt, zatímco příroda bude kvést dál.",
+        "Vilém je popraven: tělo vpleteno do kola, hlava nabodnuta na kůl.",
+        "Zástup se rozejde a krajina zůstane tichá."
+      ],
+      "klic": "Vrchol děje. Vilémova láska k zemi je i Máchova láska k domovu – jediné „vlastenectví“ básně je vztah ke krajině."
+    },
+    {
+      "cast": "Intermezzo II – lupiči truchlí",
+      "souhrn": "V noci po popravě se u jezera schází Vilémova družina a truchlí nad ním.",
+      "shrnuti": [
+        "Je noc po popravě, nad krajinou svítí měsíc.",
+        "Na místo přicházejí lupiči, Vilémova družina z lesů.",
+        "Truchlí nad smrtí svého vůdce a vzpomínají na něj.",
+        "Jejich zpěv a nářek se nesou nad jezerem.",
+        "Odcházejí a krajina se znovu ponoří do ticha."
+      ],
+      "klic": "Druhá lyrická mezihra – rozloučení s hrdinou. Rytmus a nálada básně se zklidňují."
+    },
+    {
+      "cast": "4. zpěv – básník po sedmi letech",
+      "souhrn": "Básník přijde 1. máje na místo popravy a ve Vilémově osudu vidí svůj vlastní.",
+      "shrnuti": [
+        "O sedm let později přichází na místo poutník – básník sám (Hynek).",
+        "Je opět večer 1. máje a příroda je stejně krásná jako tehdy.",
+        "Na pahorku vidí kolo s kostmi a lebku na kůlu.",
+        "Od místních se dozví příběh Viléma a Jarmily.",
+        "Vrací se na místo i druhý den a dlouho rozjímá.",
+        "Uvědomí si, že i jeho mládí je pryč a nikdy se nevrátí – stejně jako Vilémovo.",
+        "Báseň končí stejně, jak začala – veršem o pozdním večeru prvního máje.",
+        "V posledním verši básník volá jména Hynek, Vilém, Jarmila – spojuje svůj osud s jejich."
+      ],
+      "klic": "Doznění a pointa: příběh se stává zrcadlem básníkova života. Kruhová kompozice – vše se vrací k prvnímu máji, ale mládí už ne."
+    }
+  ],
+  "kontext": {
+    "autor": [
+      "Karel Hynek Mácha (1810–1836), největší básník českého romantismu. Narodil se v Praze na Malé Straně v chudé rodině.",
+      "Vystudoval filozofii a práva v Praze. Rád cestoval pěšky – po Čechách, do Krkonoš i přes Alpy do Itálie. Kreslil zříceniny hradů.",
+      "Vedl tajný deník, který dlouho nebyl zveřejněn kvůli otevřeným intimním pasážím.",
+      "Na podzim 1836 nastoupil jako koncipient v Litoměřicích. Tam zemřel – podle tradice po pomoci při hašení požáru – jen pár dní před svatbou s Lori Šomkovou.",
+      "Pohřben byl v Litoměřicích; roku 1939 byly jeho ostatky převezeny na Vyšehrad."
+    ],
+    "dalsi_dila": [
+      "Cikáni (román)",
+      "Marinka (povídka)",
+      "Křivoklad (povídka z cyklu Obrazy ze života mého)",
+      "Pouť krkonošská (próza)",
+      "Deníky"
+    ],
+    "doba": [
+      "Metternichův absolutismus – cenzura, policejní dohled, útlak.",
+      "Národní obrození: od literatury se čekalo, že bude vlastenecká a poučná. Máj tomu neodpovídal, proto ho kritici odmítli (J. K. Tyl ho zesměšnil v povídce Rozervanec).",
+      "V Evropě vrcholí romantismus – Byron, Puškin, Lermontov, Shelley.",
+      "Teprve další generace Máchu docenila: básníci kolem Nerudy se podle jeho básně nazvali „májovci“ a almanach z roku 1858 se jmenoval Máj."
+    ],
+    "smer": "Romantismus – důraz na cit, osobní prožitek a fantazii. Typický je romantický hrdina (vyděděnec, vzbouřenec), rozpor mezi snem a skutečností, motivy noci, smrti a tajemna a obdiv k přírodě. Mácha přináší do české literatury osobní lyriku a otázky smyslu života.",
+    "podobna_dila": [
+      {
+        "autor": "George Gordon Byron",
+        "dilo": "Childe Haroldova pouť (romantický hrdina)"
+      },
+      {
+        "autor": "A. S. Puškin",
+        "dilo": "Evžen Oněgin"
+      },
+      {
+        "autor": "K. J. Erben",
+        "dilo": "Kytice (romantismus, opačný postoj k řádu)"
+      },
+      {
+        "autor": "Victor Hugo",
+        "dilo": "Chrám Matky Boží v Paříži"
+      },
+      {
+        "autor": "M. J. Lermontov",
+        "dilo": "Démon"
+      }
+    ]
+  },
+  "smysl_dila": "Máj se ptá, jaký smysl má lidský život, když všechno končí smrtí a možná „ničím“. Příroda je věčná a krásná, člověk je v ní jen na chvíli. Básník ve Vilémově osudu vidí i svůj vlastní: ztracené mládí a pomíjivost všeho.",
+  "rychle_opakovani": [
+    "Lyrickoepická báseň, romantismus (1836)",
+    "4 zpěvy + 2 intermezza, kruhová kompozice",
+    "Příběh: Vilém zabil svůdce Jarmily – svého otce; Jarmila se utopí, Vilém je popraven",
+    "Hlavní témata: smysl života, smrt a nicota, láska, vina, příroda, ztracené mládí",
+    "Vilém = romantický hrdina, vyděděnec a vzbouřenec",
+    "Jamb, eufonie, personifikace, kontrast, inverze",
+    "Současníci odmítli, další generace (májovci) obdivovala"
+  ],
+  "kviz": [
+    {
+      "otazka": "Jaký žánr je Máj?",
+      "moznosti": [
+        "Balada",
+        "Lyrickoepická báseň",
+        "Óda",
+        "Román ve verších"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Z kolika částí se Máj skládá?",
+      "moznosti": [
+        "Ze 3 zpěvů",
+        "Ze 4 zpěvů a 2 intermezz",
+        "Z 5 dějství",
+        "Ze 13 balad"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Koho Vilém zabil?",
+      "moznosti": [
+        "Plavce",
+        "Svého bratra",
+        "Svůdce Jarmily, který byl jeho otcem",
+        "Strážce vězení"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jak zemře Jarmila?",
+      "moznosti": [
+        "Je popravena s Vilémem",
+        "Utopí se v jezeře",
+        "Zemře žalem po letech",
+        "Zabije ji otec"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdo vystupuje ve 4. zpěvu?",
+      "moznosti": [
+        "Jarmilin duch",
+        "Vilémův otec",
+        "Básník, který přichází na místo po sedmi letech",
+        "Strážce vězení"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jaký převládá verš?",
+      "moznosti": [
+        "Trochej",
+        "Daktyl",
+        "Jamb",
+        "Volný verš"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Čeho se Vilém ve vězení nejvíc bojí?",
+      "moznosti": [
+        "Pekla",
+        "Nicoty po smrti",
+        "Bolesti",
+        "Pomsty lupičů"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Kdo vystupuje v Intermezzu I?",
+      "moznosti": [
+        "Lupiči",
+        "Duchové přírody",
+        "Jarmila a plavec",
+        "Kat a soudce"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jak Máj přijali současníci?",
+      "moznosti": [
+        "Nadšeně jako vlasteneckou báseň",
+        "Odmítavě – nebyl vlastenecký ani poučný",
+        "Nevšimli si ho",
+        "Byl hned zakázán cenzurou"
+      ],
+      "spravne": 1
+    },
+    {
+      "otazka": "Jaký prostředek je ve verši „O lásce šeptal tichý mech“?",
+      "moznosti": [
+        "Personifikace",
+        "Metonymie",
+        "Hyperbola",
+        "Přirovnání"
+      ],
+      "spravne": 0
+    },
+    {
+      "otazka": "Která skupina básníků se podle Máje pojmenovala?",
+      "moznosti": [
+        "Ruchovci",
+        "Lumírovci",
+        "Májovci",
+        "Moderní revue"
+      ],
+      "spravne": 2
+    },
+    {
+      "otazka": "Jakou kompozici Máj má?",
+      "moznosti": [
+        "Kruhovou – začíná i končí prvním májem",
+        "Řetězovou",
+        "Paralelní",
+        "Retrospektivní bez návratu"
+      ],
+      "spravne": 0
+    }
+  ],
+  "interpretace": {
+    "nazev": "Název díla",
+    "vyklad": "Máj je čas lásky, jara a mládí – a právě v tomhle čase se odehraje tragédie. Název tak vyjadřuje hlavní kontrast básně: krásná, živá příroda proti lidské smrti. Zároveň jde o máj života, tedy mládí, které pomine a už se nevrátí.",
+    "body": [
+      {
+        "tema": "Je Vilém vinen?",
+        "text": "Spáchal otcovraždu, ale nevěděl, koho zabíjí. Sám se cítí obětí osudu: otec ho vyhnal, svedl mu milou. Mácha nechává otázku viny otevřenou."
+      },
+      {
+        "tema": "Co znamená „nic“?",
+        "text": "Vilém nevěří v posmrtný život. Bojí se, že po smrti nebude nic. To byla pro tehdejší čtenáře šokující, skoro rouhavá myšlenka."
+      },
+      {
+        "tema": "Vlastenectví po máchovsku",
+        "text": "Kritici chtěli vlasteneckou báseň. Máchovo vlastenectví je ale láska ke krajině a domovu – Vilémovo loučení s krásnou zemí."
+      },
+      {
+        "tema": "Proč básník vstoupí do děje?",
+        "text": "Ve 4. zpěvu se ukáže, že celý příběh je i o básníkovi. Vilémův osud je obraz každého člověka – mládí a život pomíjejí stejně."
+      }
+    ]
+  },
+  "ukazky": [
+    {
+      "nazev": "Úvod 1. zpěvu – májový večer",
+      "kde": "1. zpěv, začátek – popis večera 1. máje a Jarmily u jezera",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Úplný začátek básně. Vypravěč popisuje májový večer u jezera, než se objeví Jarmila čekající na Viléma. Ještě netušíme, že se stala tragédie."
+        },
+        {
+          "q": "Jaké jazykové prostředky v úryvku najdeš?",
+          "a": "Personifikace (mech šeptá, slavík pěje růži), inverze, eufonie (libozvučné hlásky), epiteta. Vše vytváří obraz lásky a jara."
+        },
+        {
+          "q": "Jaký verš a rým tu je?",
+          "a": "Převážně jambický čtyřstopý verš (přízvuk na sudých slabikách, první slabika nepřízvučná). Rým střídavý i sdružený."
+        },
+        {
+          "q": "Jakou funkci má popis přírody?",
+          "a": "Vytváří kontrast s tragickým dějem, který následuje. Příroda je krásná a lhostejná, lidé v ní trpí."
+        }
+      ]
+    },
+    {
+      "nazev": "Vilémova noc ve vězení",
+      "kde": "2. zpěv – Vilémův monolog o dětství, vině a smrti",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Druhý zpěv. Jarmila se už utopila, Vilém o tom neví. Sedí ve věži a ráno má být popraven."
+        },
+        {
+          "q": "Jaký typ promluvy převažuje?",
+          "a": "Monolog. Vilém mluví sám k sobě, klade řečnické otázky a opakuje slovo „nic“."
+        },
+        {
+          "q": "Jak se v úryvku projevuje romantický hrdina?",
+          "a": "Vilém je vyděděnec vyhnaný otcem, vzbouřenec a vůdce lupičů. Cítí se obětí osudu, je osamělý a pochybuje o smyslu života."
+        },
+        {
+          "q": "Jaká myšlenka je pro úryvek klíčová?",
+          "a": "Strach z nicoty po smrti – Vilém nevěří v posmrtný život. Pro dobu šokující a nevšední myšlenka."
+        }
+      ]
+    },
+    {
+      "nazev": "Závěr 4. zpěvu",
+      "kde": "4. zpěv, konec – básník po sedmi letech na místě popravy",
+      "text": "",
+      "otazky": [
+        {
+          "q": "Zasaď úryvek do kontextu díla.",
+          "a": "Konec básně. O sedm let po Vilémově popravě přichází básník na místo, vidí ostatky a dozví se příběh."
+        },
+        {
+          "q": "Kdo tu promlouvá a čím je to zvláštní?",
+          "a": "Sám básník (Hynek). Vypravěč vstupuje do příběhu jako postava a ztotožňuje se s Vilémem."
+        },
+        {
+          "q": "Jak je úryvek spojený se začátkem básně?",
+          "a": "Kruhová kompozice: opakuje se verš o pozdním večeru prvního máje. Příroda je stejná, ale lidské mládí už pominulo."
+        },
+        {
+          "q": "Jaký prostředek je v posledním verši se jmény?",
+          "a": "Apostrofa (oslovení) a výčet – básník volá Hynka, Viléma a Jarmilu a spojuje svůj osud s jejich."
+        }
+      ]
+    }
+  ],
+  "maturitni_otazky": [
+    {
+      "q": "Jaké znaky romantismu v Máji najdeš?",
+      "a": "Romantický hrdina vyděděnec, osudová vina, noc, smrt, tajemno a duchové, obdiv k přírodě, kontrast snu a skutečnosti, osobní prožitek autora."
+    },
+    {
+      "q": "Proč Máj současníci odmítli?",
+      "a": "Čekali vlasteneckou a poučnou literaturu. Máj byl osobní, pochybující, s hrdinou vrahem a myšlenkou nicoty po smrti."
+    },
+    {
+      "q": "Jakou roli má v Máji příroda?",
+      "a": "Je krásná a věčná, ale lhostejná k lidskému utrpení. Kontrastuje s tragédií a zároveň s člověkem soucítí (duchové v Intermezzu I)."
+    },
+    {
+      "q": "Porovnej Máchu s Erbenem.",
+      "a": "Mácha: vzbouřený hrdina, pochybnosti o Bohu a smyslu života, subjektivní lyrika. Erben: lidová tradice, pevný řád, vina je spravedlivě potrestána."
+    },
+    {
+      "q": "Jak se Máj projevil v další české literatuře?",
+      "a": "Generace Nerudy a Hálka se podle něj nazvala májovci (almanach Máj 1858). Mácha se stal symbolem českého básníka."
+    }
+  ]
+}
